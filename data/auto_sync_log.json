@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T02:21:59Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_57bfdcbe",
+    "artist": "三月のパンタシア",
+    "song": "風の中は走るっきゃないっ！",
+    "type": "orig",
+    "confidence": 1.0,
+    "videoId": "8qdFzDQdjuM",
+    "reason": "既存名義「三月のパンタシア」と照合一致（チャンネル・動画メタデータで根拠確認済み）",
+    "status": "success"
+  },
+  {
     "date": "2026-11-29",
     "timestamp": "2026-11-29T01:47:06Z",
     "action": "auto_added_song",
