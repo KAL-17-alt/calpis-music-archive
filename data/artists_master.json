@@ -17126,293 +17126,9 @@
     }
   },
   {
-    "name": "夢乃ゆき",
-    "cat": 1,
-    "count": 26,
-    "reading": "ゆめのゆき",
-    "kana": "ゆ",
-    "row": "や",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/ytc/AIdro_m92f8FL4kjSB6g0rwcZVGhuDqdDSOf2cdDsTJOwFRH7W4=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "everlasting",
-      "THE APPLE IS CAST!",
-      "Sign",
-      "砂時計",
-      "僕らの記憶",
-      "Minority",
-      "アイを識らない。",
-      "トロイメライ",
-      "Blue Skies",
-      "With Tomorrow",
-      "ラストタイム",
-      "First Time",
-      "二つの光",
-      "BWLAUTE BEIRRD",
-      "夜を飼う",
-      "かなりあ色の星",
-      "Sheepret! - TOKOTOKO（西沢さんP）",
-      "オールユーニードイズオーディナリーズ",
-      "マイルームコレクション",
-      "Twinkle Every Day",
-      "この恋、青春により。ED「Missing",
-      "Activity",
-      "Which is Which",
-      "Utopia or Dystopia",
-      "ウタウタイ",
-      "コントラスト"
-    ],
-    "topSongs": [
-      "夜を飼う",
-      "everlasting",
-      "Missing",
-      "砂時計",
-      "トロイメライ"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "Yuki Yumeno",
-      "Yumeno Yuki",
-      "yumenoyuki",
-      "ユメノユキ"
-    ],
-    "role": "歌手",
-    "imgType": "youtube_official",
-    "sub": 4330,
-    "subBucket": "under10k",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "aESJYWFhpWo",
-      "qCztG5sGKfo",
-      "9p7VHdWrZIg",
-      "qV65UAMNmlM",
-      "kEzBTKioLKE"
-    ],
-    "subDate": "2026-10-27",
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [
-      "FROZEN QUALIA"
-    ],
-    "groupSubRole": "",
-    "roles": [
-      "歌手"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/channel/UCHgrY6Olm3rMvmDn7Z5EKuA",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UCHgrY6Olm3rMvmDn7Z5EKuA",
-    "aid": "a_af866a06",
-    "sc": {
-      "everlasting": {
-        "c": [
-          "東条サダヲ"
-        ],
-        "a": []
-      },
-      "THE APPLE IS CAST!": {
-        "c": [
-          "えびかれー伯爵"
-        ],
-        "a": [
-          "えびかれー伯爵"
-        ]
-      },
-      "Sign": {
-        "c": [
-          "安瀬聖"
-        ],
-        "a": [
-          "安瀬聖"
-        ]
-      },
-      "砂時計": {
-        "c": [
-          "kazuki(FROZEN QUALIA)"
-        ],
-        "a": [
-          "FROZEN QUALIA"
-        ]
-      },
-      "僕らの記憶": {
-        "c": [
-          "Felion Sounds"
-        ],
-        "a": [
-          "Felion Sounds"
-        ]
-      },
-      "Minority": {
-        "c": [
-          "北澤伸一郎"
-        ],
-        "a": []
-      },
-      "アイを識らない。": {
-        "c": [
-          "東条サダヲ"
-        ],
-        "a": [
-          "東条サダヲ"
-        ]
-      },
-      "トロイメライ": {
-        "c": [
-          "bassy(Nyarons)"
-        ],
-        "a": [
-          "bassy(Nyarons)"
-        ]
-      },
-      "Blue Skies": {
-        "c": [
-          "東条サダヲ"
-        ],
-        "a": []
-      },
-      "With Tomorrow": {
-        "c": [
-          "Meis Clauson"
-        ],
-        "a": []
-      },
-      "ラストタイム": {
-        "c": [
-          "北澤伸一郎"
-        ],
-        "a": []
-      },
-      "First Time": {
-        "c": [
-          "東条サダヲ"
-        ],
-        "a": []
-      },
-      "二つの光": {
-        "c": [
-          "水城新人"
-        ],
-        "a": []
-      },
-      "BWLAUTE BEIRRD": {
-        "c": [
-          "おおくまけんいち"
-        ],
-        "a": [
-          "おおくまけんいち"
-        ]
-      },
-      "夜を飼う": {
-        "c": [
-          "TOKOTOKO（西沢さんP）"
-        ],
-        "a": []
-      },
-      "かなりあ色の星": {
-        "c": [
-          "瀬名水紀"
-        ],
-        "a": []
-      },
-      "Sheepret! - TOKOTOKO（西沢さんP）": {
-        "c": [
-          "TOKOTOKO(西沢さんP)"
-        ],
-        "a": [
-          "TOKOTOKO(西沢さんP)"
-        ]
-      },
-      "オールユーニードイズオーディナリーズ": {
-        "c": [
-          "TOKOTOKO"
-        ],
-        "a": []
-      },
-      "マイルームコレクション": {
-        "c": [
-          "TOKOTOKO"
-        ],
-        "a": []
-      },
-      "Twinkle Every Day": {
-        "c": [
-          "岩橋星実(Elements Garden)"
-        ],
-        "a": [
-          "岩橋星実(Elements Garden)"
-        ]
-      },
-      "この恋、青春により。ED「Missing": {
-        "c": [
-          "北澤伸一郎"
-        ],
-        "a": []
-      },
-      "Activity": {
-        "c": [
-          "北澤伸一郎"
-        ],
-        "a": []
-      },
-      "Which is Which": {
-        "c": [
-          "西坂恭平"
-        ],
-        "a": []
-      },
-      "Utopia or Dystopia": {
-        "c": [
-          "えびかれー伯爵"
-        ],
-        "a": [
-          "えびかれー伯爵"
-        ]
-      },
-      "ウタウタイ": {
-        "c": [
-          "のりる"
-        ],
-        "a": []
-      },
-      "コントラスト": {
-        "c": [
-          "佐々木恵梨",
-          "鵜飼大幹",
-          "中村ヒロ"
-        ],
-        "a": [
-          "中村ヒロ"
-        ]
-      },
-      "Missing": {
-        "c": [
-          "北澤伸一郎"
-        ],
-        "a": [
-          "北澤伸一郎"
-        ]
-      }
-    },
-    "songOrigCats": {
-      "砂時計": [
-        "other"
-      ]
-    }
-  },
-  {
     "name": "くろくも",
     "cat": 1,
-    "count": 25,
+    "count": 26,
     "reading": "くろくも",
     "kana": "く",
     "row": "か",
@@ -17443,7 +17159,8 @@
       "クイーンオブハート",
       "切り咲く / 千咲 EP - くろくも",
       "四季折の羽",
-      "雫"
+      "雫",
+      "或る少女と終わらない祈り"
     ],
     "topSongs": [
       "夜明けと蛍",
@@ -17728,7 +17445,297 @@
         "a": [
           "梅とら"
         ]
+      },
+      "或る少女と終わらない祈り": {
+        "c": [
+          "millstones"
+        ],
+        "a": []
       }
+    }
+  },
+  {
+    "name": "夢乃ゆき",
+    "cat": 1,
+    "count": 26,
+    "reading": "ゆめのゆき",
+    "kana": "ゆ",
+    "row": "や",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/ytc/AIdro_m92f8FL4kjSB6g0rwcZVGhuDqdDSOf2cdDsTJOwFRH7W4=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "everlasting",
+      "THE APPLE IS CAST!",
+      "Sign",
+      "砂時計",
+      "僕らの記憶",
+      "Minority",
+      "アイを識らない。",
+      "トロイメライ",
+      "Blue Skies",
+      "With Tomorrow",
+      "ラストタイム",
+      "First Time",
+      "二つの光",
+      "BWLAUTE BEIRRD",
+      "夜を飼う",
+      "かなりあ色の星",
+      "Sheepret! - TOKOTOKO（西沢さんP）",
+      "オールユーニードイズオーディナリーズ",
+      "マイルームコレクション",
+      "Twinkle Every Day",
+      "この恋、青春により。ED「Missing",
+      "Activity",
+      "Which is Which",
+      "Utopia or Dystopia",
+      "ウタウタイ",
+      "コントラスト"
+    ],
+    "topSongs": [
+      "夜を飼う",
+      "everlasting",
+      "Missing",
+      "砂時計",
+      "トロイメライ"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "Yuki Yumeno",
+      "Yumeno Yuki",
+      "yumenoyuki",
+      "ユメノユキ"
+    ],
+    "role": "歌手",
+    "imgType": "youtube_official",
+    "sub": 4330,
+    "subBucket": "under10k",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "aESJYWFhpWo",
+      "qCztG5sGKfo",
+      "9p7VHdWrZIg",
+      "qV65UAMNmlM",
+      "kEzBTKioLKE"
+    ],
+    "subDate": "2026-10-27",
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [
+      "FROZEN QUALIA"
+    ],
+    "groupSubRole": "",
+    "roles": [
+      "歌手"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/channel/UCHgrY6Olm3rMvmDn7Z5EKuA",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UCHgrY6Olm3rMvmDn7Z5EKuA",
+    "aid": "a_af866a06",
+    "sc": {
+      "everlasting": {
+        "c": [
+          "東条サダヲ"
+        ],
+        "a": []
+      },
+      "THE APPLE IS CAST!": {
+        "c": [
+          "えびかれー伯爵"
+        ],
+        "a": [
+          "えびかれー伯爵"
+        ]
+      },
+      "Sign": {
+        "c": [
+          "安瀬聖"
+        ],
+        "a": [
+          "安瀬聖"
+        ]
+      },
+      "砂時計": {
+        "c": [
+          "kazuki(FROZEN QUALIA)"
+        ],
+        "a": [
+          "FROZEN QUALIA"
+        ]
+      },
+      "僕らの記憶": {
+        "c": [
+          "Felion Sounds"
+        ],
+        "a": [
+          "Felion Sounds"
+        ]
+      },
+      "Minority": {
+        "c": [
+          "北澤伸一郎"
+        ],
+        "a": []
+      },
+      "アイを識らない。": {
+        "c": [
+          "東条サダヲ"
+        ],
+        "a": [
+          "東条サダヲ"
+        ]
+      },
+      "トロイメライ": {
+        "c": [
+          "bassy(Nyarons)"
+        ],
+        "a": [
+          "bassy(Nyarons)"
+        ]
+      },
+      "Blue Skies": {
+        "c": [
+          "東条サダヲ"
+        ],
+        "a": []
+      },
+      "With Tomorrow": {
+        "c": [
+          "Meis Clauson"
+        ],
+        "a": []
+      },
+      "ラストタイム": {
+        "c": [
+          "北澤伸一郎"
+        ],
+        "a": []
+      },
+      "First Time": {
+        "c": [
+          "東条サダヲ"
+        ],
+        "a": []
+      },
+      "二つの光": {
+        "c": [
+          "水城新人"
+        ],
+        "a": []
+      },
+      "BWLAUTE BEIRRD": {
+        "c": [
+          "おおくまけんいち"
+        ],
+        "a": [
+          "おおくまけんいち"
+        ]
+      },
+      "夜を飼う": {
+        "c": [
+          "TOKOTOKO（西沢さんP）"
+        ],
+        "a": []
+      },
+      "かなりあ色の星": {
+        "c": [
+          "瀬名水紀"
+        ],
+        "a": []
+      },
+      "Sheepret! - TOKOTOKO（西沢さんP）": {
+        "c": [
+          "TOKOTOKO(西沢さんP)"
+        ],
+        "a": [
+          "TOKOTOKO(西沢さんP)"
+        ]
+      },
+      "オールユーニードイズオーディナリーズ": {
+        "c": [
+          "TOKOTOKO"
+        ],
+        "a": []
+      },
+      "マイルームコレクション": {
+        "c": [
+          "TOKOTOKO"
+        ],
+        "a": []
+      },
+      "Twinkle Every Day": {
+        "c": [
+          "岩橋星実(Elements Garden)"
+        ],
+        "a": [
+          "岩橋星実(Elements Garden)"
+        ]
+      },
+      "この恋、青春により。ED「Missing": {
+        "c": [
+          "北澤伸一郎"
+        ],
+        "a": []
+      },
+      "Activity": {
+        "c": [
+          "北澤伸一郎"
+        ],
+        "a": []
+      },
+      "Which is Which": {
+        "c": [
+          "西坂恭平"
+        ],
+        "a": []
+      },
+      "Utopia or Dystopia": {
+        "c": [
+          "えびかれー伯爵"
+        ],
+        "a": [
+          "えびかれー伯爵"
+        ]
+      },
+      "ウタウタイ": {
+        "c": [
+          "のりる"
+        ],
+        "a": []
+      },
+      "コントラスト": {
+        "c": [
+          "佐々木恵梨",
+          "鵜飼大幹",
+          "中村ヒロ"
+        ],
+        "a": [
+          "中村ヒロ"
+        ]
+      },
+      "Missing": {
+        "c": [
+          "北澤伸一郎"
+        ],
+        "a": [
+          "北澤伸一郎"
+        ]
+      }
+    },
+    "songOrigCats": {
+      "砂時計": [
+        "other"
+      ]
     }
   },
   {
@@ -48694,6 +48701,134 @@
     }
   },
   {
+    "name": "朱音リゼ",
+    "cat": 1,
+    "count": 7,
+    "reading": "あかねりぜ",
+    "kana": "あ",
+    "row": "あ",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/Qg1w7-AfnapCDTGj9IAjAMqVA_klyc7fEfHm-7oxepHeyCXgn63aafVUWFo1gXIraLNePMYvDA=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "シャンティ",
+      "끝나지 않은 노래",
+      "Viva La Vida",
+      "Drowning",
+      "Golden",
+      "선잠 (Leina)",
+      "しわあわせ"
+    ],
+    "topSongs": [
+      "シャンティ",
+      "끝나지 않은 노래",
+      "Viva La Vida",
+      "Drowning",
+      "Golden"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "akanerize"
+    ],
+    "role": "Vsinger",
+    "imgType": "youtube_official",
+    "sub": 373000,
+    "subBucket": "100kTo1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "fTqvR0U0EC4",
+      "q2uHl6EJh-k",
+      "rRvumOvx21Y",
+      "090EFw_FDjU",
+      "dxsiVSbpm8k"
+    ],
+    "subDate": "2026-10-28",
+    "youtubeChannelUrl": "https://www.youtube.com/@AkaneLize",
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "Vsinger"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/@AkaneLize",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "aid": "a_d417a437",
+    "sc": {
+      "シャンティ": {
+        "c": [
+          "wotaku"
+        ],
+        "a": []
+      },
+      "끝나지 않은 노래": {
+        "c": [
+          "Adam Gubman"
+        ],
+        "a": []
+      },
+      "Viva La Vida": {
+        "c": [
+          "Coldplay"
+        ],
+        "a": [
+          "Coldplay"
+        ]
+      },
+      "Drowning": {
+        "c": [
+          "WOODZ",
+          "NATHAN",
+          "HOHO"
+        ],
+        "a": [
+          "NATHAN",
+          "HOHO"
+        ]
+      },
+      "Golden": {
+        "c": [
+          "EJAE",
+          "Mark Sonnenblick"
+        ],
+        "a": [
+          "24",
+          "IDO",
+          "TEDDY"
+        ]
+      },
+      "선잠 (Leina)": {
+        "c": [
+          "Leina"
+        ],
+        "a": [
+          "Leina"
+        ]
+      },
+      "しわあわせ": {
+        "c": [
+          "Vaundy"
+        ],
+        "a": []
+      }
+    },
+    "songOrigCats": {
+      "Golden": [
+        "other"
+      ]
+    }
+  },
+  {
     "name": "安月名莉子",
     "cat": 1,
     "count": 7,
@@ -53505,127 +53640,6 @@
     }
   },
   {
-    "name": "朱音リゼ",
-    "cat": 1,
-    "count": 6,
-    "reading": "あかねりぜ",
-    "kana": "あ",
-    "row": "あ",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/Qg1w7-AfnapCDTGj9IAjAMqVA_klyc7fEfHm-7oxepHeyCXgn63aafVUWFo1gXIraLNePMYvDA=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "シャンティ",
-      "끝나지 않은 노래",
-      "Viva La Vida",
-      "Drowning",
-      "Golden",
-      "선잠 (Leina)"
-    ],
-    "topSongs": [
-      "シャンティ",
-      "끝나지 않은 노래",
-      "Viva La Vida",
-      "Drowning",
-      "Golden"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "akanerize"
-    ],
-    "role": "Vsinger",
-    "imgType": "youtube_official",
-    "sub": 373000,
-    "subBucket": "100kTo1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "fTqvR0U0EC4",
-      "q2uHl6EJh-k",
-      "rRvumOvx21Y",
-      "090EFw_FDjU",
-      "dxsiVSbpm8k"
-    ],
-    "subDate": "2026-10-28",
-    "youtubeChannelUrl": "https://www.youtube.com/@AkaneLize",
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "Vsinger"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/@AkaneLize",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "aid": "a_d417a437",
-    "sc": {
-      "シャンティ": {
-        "c": [
-          "wotaku"
-        ],
-        "a": []
-      },
-      "끝나지 않은 노래": {
-        "c": [
-          "Adam Gubman"
-        ],
-        "a": []
-      },
-      "Viva La Vida": {
-        "c": [
-          "Coldplay"
-        ],
-        "a": [
-          "Coldplay"
-        ]
-      },
-      "Drowning": {
-        "c": [
-          "WOODZ",
-          "NATHAN",
-          "HOHO"
-        ],
-        "a": [
-          "NATHAN",
-          "HOHO"
-        ]
-      },
-      "Golden": {
-        "c": [
-          "EJAE",
-          "Mark Sonnenblick"
-        ],
-        "a": [
-          "24",
-          "IDO",
-          "TEDDY"
-        ]
-      },
-      "선잠 (Leina)": {
-        "c": [
-          "Leina"
-        ],
-        "a": [
-          "Leina"
-        ]
-      }
-    },
-    "songOrigCats": {
-      "Golden": [
-        "other"
-      ]
-    }
-  },
-  {
     "name": "雨夜リズ",
     "cat": 1,
     "count": 6,
@@ -55862,6 +55876,153 @@
       "あなたは魔法": {
         "c": [
           "UgokuBall"
+        ],
+        "a": []
+      }
+    }
+  },
+  {
+    "name": "柚葉莉子 (유즈하 리코 YUZUHA RIKO)",
+    "cat": 1,
+    "count": 6,
+    "reading": "ゆずはりこ",
+    "kana": "ゆずはりこ",
+    "row": "や",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/6udVaS--18zwdLbH87AzU5Sg3NpuOTdx6umdvMkO8Y8uGqWzcxdhSjPgcH5-8octS_zwIKzAqw=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "Henceforth",
+      "경화수월(鏡花水月)",
+      "Beyond the way",
+      "주름맞추기 (しわあわせ",
+      "절대적대완전싫어",
+      "ERROR"
+    ],
+    "topSongs": [
+      "Henceforth",
+      "주름맞추기 (しわあわせ)",
+      "ヒロイン",
+      "ライラック",
+      "怪獣の花唄"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "yuzuhariko",
+      "StelLive (스텔라이브)",
+      "柚葉莉子"
+    ],
+    "role": "Vtuber",
+    "imgType": "youtube_official",
+    "sub": 238000,
+    "subBucket": "100kTo1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "apj5_-osMd4",
+      "cGjgCLuyAro",
+      "qao2gYtY7bs",
+      "yuxa6o1_scc",
+      "CtXv2_NBBOU"
+    ],
+    "subDate": "2026-10-28",
+    "youtubeChannelUrl": "https://www.youtube.com/@YuzuhaRiko",
+    "agency": "StelLive (스텔라이브)",
+    "agencyGroup": "StelLive",
+    "vocalParts": [],
+    "agencyGroupCount": 8,
+    "agencyClickable": true,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "Vtuber"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/@YuzuhaRiko",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "aid": "a_830b3e28",
+    "sc": {
+      "Henceforth": {
+        "c": [
+          "Orangestar"
+        ],
+        "a": [
+          "Orangestar"
+        ]
+      },
+      "경화수월(鏡花水月)": {
+        "c": [
+          "まふまふ"
+        ],
+        "a": [
+          "まふまふ"
+        ]
+      },
+      "Beyond the way": {
+        "c": [
+          "Giga"
+        ],
+        "a": [
+          "Giga"
+        ]
+      },
+      "주름맞추기 (しわあわせ": {
+        "c": [
+          "Vaundy"
+        ],
+        "a": [
+          "Vaundy"
+        ]
+      },
+      "절대적대완전싫어": {
+        "c": [
+          "メドミア"
+        ],
+        "a": [
+          "メドミア"
+        ]
+      },
+      "주름맞추기 (しわあわせ)": {
+        "c": [
+          "Vaundy"
+        ],
+        "a": [
+          "Vaundy"
+        ]
+      },
+      "ヒロイン": {
+        "c": [
+          "加藤冴人"
+        ],
+        "a": [
+          "加藤冴人"
+        ]
+      },
+      "ライラック": {
+        "c": [
+          "大森元貴"
+        ],
+        "a": [
+          "久保田真悟(Jazzin'park)",
+          "大森元貴"
+        ]
+      },
+      "怪獣の花唄": {
+        "c": [
+          "Vaundy"
+        ],
+        "a": [
+          "Vaundy"
+        ]
+      },
+      "ERROR": {
+        "c": [
+          "niki"
         ],
         "a": []
       }
@@ -60883,146 +61044,6 @@
     }
   },
   {
-    "name": "柚葉莉子 (유즈하 리코 YUZUHA RIKO)",
-    "cat": 1,
-    "count": 5,
-    "reading": "ゆずはりこ",
-    "kana": "ゆずはりこ",
-    "row": "や",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/6udVaS--18zwdLbH87AzU5Sg3NpuOTdx6umdvMkO8Y8uGqWzcxdhSjPgcH5-8octS_zwIKzAqw=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "Henceforth",
-      "경화수월(鏡花水月)",
-      "Beyond the way",
-      "주름맞추기 (しわあわせ",
-      "절대적대완전싫어"
-    ],
-    "topSongs": [
-      "Henceforth",
-      "주름맞추기 (しわあわせ)",
-      "ヒロイン",
-      "ライラック",
-      "怪獣の花唄"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "yuzuhariko",
-      "StelLive (스텔라이브)",
-      "柚葉莉子"
-    ],
-    "role": "Vtuber",
-    "imgType": "youtube_official",
-    "sub": 238000,
-    "subBucket": "100kTo1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "apj5_-osMd4",
-      "cGjgCLuyAro",
-      "qao2gYtY7bs",
-      "yuxa6o1_scc",
-      "CtXv2_NBBOU"
-    ],
-    "subDate": "2026-10-28",
-    "youtubeChannelUrl": "https://www.youtube.com/@YuzuhaRiko",
-    "agency": "StelLive (스텔라이브)",
-    "agencyGroup": "StelLive",
-    "vocalParts": [],
-    "agencyGroupCount": 8,
-    "agencyClickable": true,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "Vtuber"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/@YuzuhaRiko",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "aid": "a_830b3e28",
-    "sc": {
-      "Henceforth": {
-        "c": [
-          "Orangestar"
-        ],
-        "a": [
-          "Orangestar"
-        ]
-      },
-      "경화수월(鏡花水月)": {
-        "c": [
-          "まふまふ"
-        ],
-        "a": [
-          "まふまふ"
-        ]
-      },
-      "Beyond the way": {
-        "c": [
-          "Giga"
-        ],
-        "a": [
-          "Giga"
-        ]
-      },
-      "주름맞추기 (しわあわせ": {
-        "c": [
-          "Vaundy"
-        ],
-        "a": [
-          "Vaundy"
-        ]
-      },
-      "절대적대완전싫어": {
-        "c": [
-          "メドミア"
-        ],
-        "a": [
-          "メドミア"
-        ]
-      },
-      "주름맞추기 (しわあわせ)": {
-        "c": [
-          "Vaundy"
-        ],
-        "a": [
-          "Vaundy"
-        ]
-      },
-      "ヒロイン": {
-        "c": [
-          "加藤冴人"
-        ],
-        "a": [
-          "加藤冴人"
-        ]
-      },
-      "ライラック": {
-        "c": [
-          "大森元貴"
-        ],
-        "a": [
-          "久保田真悟(Jazzin'park)",
-          "大森元貴"
-        ]
-      },
-      "怪獣の花唄": {
-        "c": [
-          "Vaundy"
-        ],
-        "a": [
-          "Vaundy"
-        ]
-      }
-    }
-  },
-  {
     "name": "リゼ・ヘルエスタ",
     "cat": 1,
     "count": 5,
@@ -64956,6 +64977,142 @@
         "a": [
           "玉屋2060%(Wienners)"
         ]
+      }
+    }
+  },
+  {
+    "name": "猫汰つな",
+    "cat": 1,
+    "count": 4,
+    "reading": "ねこたつな",
+    "kana": "ね",
+    "row": "な",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/t8oKW3u3BqieOUZ4j3d_qxV2fBEypIpVkq3vY2SYlOD2gblH-4fSjBOGW9O5eiOagOhhuUzA=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "再会 (produced by Ayase)",
+      "STAR TRAIN",
+      "Tulip",
+      "しわあわせ"
+    ],
+    "topSongs": [
+      "再会",
+      "ただ君に晴れ",
+      "ヒロイン",
+      "ステラ",
+      "すきっ!〜超ver〜"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "nekotatsuna",
+      "nekotatuna",
+      "ぶいすぽっ！"
+    ],
+    "role": "Vtuber",
+    "imgType": "youtube_official",
+    "sub": 670000,
+    "subBucket": "100kTo1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "",
+      "tWyVbSKfzfU",
+      "",
+      "_ewzhDLGpZY",
+      "BNxf5_bLZh4"
+    ],
+    "subDate": "2026-10-27",
+    "agency": "ぶいすぽっ！",
+    "agencyGroup": "ぶいすぽっ！",
+    "vocalParts": [],
+    "agencyGroupCount": 19,
+    "agencyClickable": true,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "Vtuber"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/channel/UCIjdfjcSaEgdjwbgjxC3ZWg",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UCIjdfjcSaEgdjwbgjxC3ZWg",
+    "aid": "a_7aaf8a37",
+    "sc": {
+      "再会 (produced by Ayase)": {
+        "c": [
+          "Ayase"
+        ],
+        "a": [
+          "Ayase"
+        ]
+      },
+      "STAR TRAIN": {
+        "c": [
+          "中田ヤスタカ"
+        ],
+        "a": [
+          "中田ヤスタカ"
+        ]
+      },
+      "Tulip": {
+        "c": [
+          "石濱翔(MONACA)"
+        ],
+        "a": [
+          "石濱翔(MONACA)"
+        ]
+      },
+      "再会": {
+        "c": [
+          "カンザキイオリ"
+        ],
+        "a": [
+          "カンザキイオリ"
+        ]
+      },
+      "ただ君に晴れ": {
+        "c": [
+          "n-buna"
+        ],
+        "a": [
+          "n-buna"
+        ]
+      },
+      "ヒロイン": {
+        "c": [
+          "加藤冴人"
+        ],
+        "a": [
+          "加藤冴人"
+        ]
+      },
+      "ステラ": {
+        "c": [
+          "じん"
+        ],
+        "a": [
+          "じん"
+        ]
+      },
+      "すきっ!〜超ver〜": {
+        "c": [
+          "中村瑛彦"
+        ],
+        "a": [
+          "中村瑛彦"
+        ]
+      },
+      "しわあわせ": {
+        "c": [
+          "Vaundy"
+        ],
+        "a": []
       }
     }
   },
@@ -71569,135 +71726,6 @@
         ],
         "a": [
           "照井順政"
-        ]
-      }
-    }
-  },
-  {
-    "name": "猫汰つな",
-    "cat": 1,
-    "count": 3,
-    "reading": "ねこたつな",
-    "kana": "ね",
-    "row": "な",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/t8oKW3u3BqieOUZ4j3d_qxV2fBEypIpVkq3vY2SYlOD2gblH-4fSjBOGW9O5eiOagOhhuUzA=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "再会 (produced by Ayase)",
-      "STAR TRAIN",
-      "Tulip"
-    ],
-    "topSongs": [
-      "再会",
-      "ただ君に晴れ",
-      "ヒロイン",
-      "ステラ",
-      "すきっ!〜超ver〜"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "nekotatsuna",
-      "nekotatuna",
-      "ぶいすぽっ！"
-    ],
-    "role": "Vtuber",
-    "imgType": "youtube_official",
-    "sub": 670000,
-    "subBucket": "100kTo1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "",
-      "tWyVbSKfzfU",
-      "",
-      "_ewzhDLGpZY",
-      "BNxf5_bLZh4"
-    ],
-    "subDate": "2026-10-27",
-    "agency": "ぶいすぽっ！",
-    "agencyGroup": "ぶいすぽっ！",
-    "vocalParts": [],
-    "agencyGroupCount": 19,
-    "agencyClickable": true,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "Vtuber"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/channel/UCIjdfjcSaEgdjwbgjxC3ZWg",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UCIjdfjcSaEgdjwbgjxC3ZWg",
-    "aid": "a_7aaf8a37",
-    "sc": {
-      "再会 (produced by Ayase)": {
-        "c": [
-          "Ayase"
-        ],
-        "a": [
-          "Ayase"
-        ]
-      },
-      "STAR TRAIN": {
-        "c": [
-          "中田ヤスタカ"
-        ],
-        "a": [
-          "中田ヤスタカ"
-        ]
-      },
-      "Tulip": {
-        "c": [
-          "石濱翔(MONACA)"
-        ],
-        "a": [
-          "石濱翔(MONACA)"
-        ]
-      },
-      "再会": {
-        "c": [
-          "カンザキイオリ"
-        ],
-        "a": [
-          "カンザキイオリ"
-        ]
-      },
-      "ただ君に晴れ": {
-        "c": [
-          "n-buna"
-        ],
-        "a": [
-          "n-buna"
-        ]
-      },
-      "ヒロイン": {
-        "c": [
-          "加藤冴人"
-        ],
-        "a": [
-          "加藤冴人"
-        ]
-      },
-      "ステラ": {
-        "c": [
-          "じん"
-        ],
-        "a": [
-          "じん"
-        ]
-      },
-      "すきっ!〜超ver〜": {
-        "c": [
-          "中村瑛彦"
-        ],
-        "a": [
-          "中村瑛彦"
         ]
       }
     }
@@ -86023,109 +86051,6 @@
         ],
         "a": [
           "伊藤直樹"
-        ]
-      }
-    }
-  },
-  {
-    "name": "neko",
-    "cat": 1,
-    "count": 1,
-    "reading": "neko",
-    "kana": "",
-    "row": "",
-    "alpha": "N",
-    "img": "https://yt3.googleusercontent.com/ZPU97T0vyE5xtfUb1hqf3cUoSZg9biEaWLTRxbFbweWeoucNPAk_bANUegAhB49Z9kXeZQjfSEE=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "Skyfall"
-    ],
-    "topSongs": [
-      "Skyfall",
-      "火炎(FLAME)",
-      "Ludens",
-      "Destiny:RE",
-      "BLUE LIGHT"
-    ],
-    "topStatus": "completed_5_songs",
-    "role": "Vsinger",
-    "imgType": "youtube_official",
-    "sub": 2670,
-    "subBucket": "under10k",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "3OY2x6Xa_7o",
-      "NbzMn9sLTJk",
-      "mT8-N3B3A8E",
-      "Cgp_T2WZeUg",
-      "LxD6L_ZPak8"
-    ],
-    "subDate": "2026-10-28",
-    "youtubeChannelUrl": "https://www.youtube.com/@nekoofficialchannel",
-    "al": [],
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "Vsinger"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/@nekoofficialchannel",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "aid": "a_3ca26628",
-    "sc": {
-      "Skyfall": {
-        "c": [
-          "Adele",
-          "Paul Epworth"
-        ],
-        "a": [
-          "Paul Epworth"
-        ]
-      },
-      "火炎(FLAME)": {
-        "c": [
-          "女王蜂"
-        ],
-        "a": [
-          "女王蜂",
-          "塚田耕司"
-        ]
-      },
-      "Ludens": {
-        "c": [
-          "Oliver Sykes",
-          "Jordan Fish"
-        ],
-        "a": [
-          "Oliver Sykes",
-          "Jordan Fish"
-        ]
-      },
-      "Destiny:RE": {
-        "c": [
-          "neko"
-        ],
-        "a": [
-          "neko"
-        ]
-      },
-      "BLUE LIGHT": {
-        "c": [
-          "Ike Eveland"
-        ],
-        "a": [
-          "Ike Eveland"
         ]
       }
     }
@@ -111197,6 +111122,112 @@
         ]
       }
     }
+  },
+  {
+    "name": "neko",
+    "cat": 1,
+    "count": 0,
+    "reading": "neko",
+    "kana": "",
+    "row": "",
+    "alpha": "N",
+    "img": "https://yt3.googleusercontent.com/ZPU97T0vyE5xtfUb1hqf3cUoSZg9biEaWLTRxbFbweWeoucNPAk_bANUegAhB49Z9kXeZQjfSEE=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "Skyfall"
+    ],
+    "topSongs": [
+      "Skyfall",
+      "火炎(FLAME)",
+      "Ludens",
+      "Destiny:RE",
+      "BLUE LIGHT"
+    ],
+    "topStatus": "completed_5_songs",
+    "role": "Vsinger",
+    "imgType": "youtube_official",
+    "sub": 2670,
+    "subBucket": "under10k",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "3OY2x6Xa_7o",
+      "NbzMn9sLTJk",
+      "mT8-N3B3A8E",
+      "Cgp_T2WZeUg",
+      "LxD6L_ZPak8"
+    ],
+    "subDate": "2026-10-28",
+    "youtubeChannelUrl": "https://www.youtube.com/@nekoofficialchannel",
+    "al": [],
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "Vsinger"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/@nekoofficialchannel",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "aid": "a_3ca26628",
+    "sc": {
+      "Skyfall": {
+        "c": [
+          "Adele",
+          "Paul Epworth"
+        ],
+        "a": [
+          "Paul Epworth"
+        ]
+      },
+      "火炎(FLAME)": {
+        "c": [
+          "女王蜂"
+        ],
+        "a": [
+          "女王蜂",
+          "塚田耕司"
+        ]
+      },
+      "Ludens": {
+        "c": [
+          "Oliver Sykes",
+          "Jordan Fish"
+        ],
+        "a": [
+          "Oliver Sykes",
+          "Jordan Fish"
+        ]
+      },
+      "Destiny:RE": {
+        "c": [
+          "neko"
+        ],
+        "a": [
+          "neko"
+        ]
+      },
+      "BLUE LIGHT": {
+        "c": [
+          "Ike Eveland"
+        ],
+        "a": [
+          "Ike Eveland"
+        ]
+      }
+    },
+    "mugen2HiddenSongs": [
+      "Skyfall"
+    ]
   },
   {
     "name": "rivera",
