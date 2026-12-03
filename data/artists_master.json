@@ -21500,256 +21500,6 @@
     }
   },
   {
-    "name": "nyamura",
-    "cat": 1,
-    "count": 21,
-    "reading": "nyamura",
-    "kana": "",
-    "row": "",
-    "alpha": "N",
-    "img": "https://yt3.googleusercontent.com/S2FqERo1hL4W6T1IGZb5csJ2nJ8EuC0qSgguiK64RGCjjgScC6PdYssKSdScq1dlDdeplCQJ8w=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "you are my curse",
-      "罰して光",
-      "あくむのひかり",
-      "八月のレイニー",
-      "MONOCHROME",
-      "ラプラスショコラ",
-      "初恋日記",
-      "my crush",
-      "ツナギアイ",
-      "melt down",
-      "ディナーベル",
-      "はーどもーどかのじょ",
-      "冬がすぎたら",
-      "lilbeshnyamcore",
-      "いつまでたっても",
-      "正反対ーず♡",
-      "リナリアが咲いて",
-      "運命のふりをして",
-      "超デジタル超デトックス",
-      "きみのためのうた",
-      "正しさのゆくえ"
-    ],
-    "topSongs": [
-      "you are my curse",
-      "隷獣",
-      "S.O.S.G.A.L (feat. rinahamu)",
-      "your princess",
-      "5月17日"
-    ],
-    "topStatus": "completed_5_songs",
-    "role": "歌手",
-    "imgType": "youtube_official",
-    "sub": 133000,
-    "subBucket": "100kTo1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "Ug5PEHr-SxQ",
-      "8xmk8lyc7qA",
-      "csA2YOQ7tP8",
-      "RtambRLMNks",
-      "jm7TGImUMPw"
-    ],
-    "subDate": "2026-10-28",
-    "youtubeChannelUrl": "https://www.youtube.com/@nyamura_",
-    "al": [],
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "歌手"
-    ],
-    "profileBio": "nyamuraは、繊細な感情表現と伸びやかなボーカルワークを持ち味とする女性シンガー。『you are my curse』『隷獣』『S.O.S.G.A.L』などの楽曲で印象的な歌声を響かせ、ポップスからバラード、カバー歌唱まで幅広い音楽シーンで親しまれている。",
-    "ytChannelUrl": "https://www.youtube.com/@nyamura_",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "aid": "a_2794748b",
-    "sc": {
-      "you are my curse": {
-        "c": [
-          "nyamura"
-        ],
-        "a": [
-          "nyamura"
-        ]
-      },
-      "隷獣": {
-        "c": [
-          "nyamura"
-        ],
-        "a": [
-          "nyamura"
-        ]
-      },
-      "S.O.S.G.A.L (feat. rinahamu)": {
-        "c": [
-          "nyamura"
-        ],
-        "a": [
-          "nyamura"
-        ]
-      },
-      "your princess": {
-        "c": [
-          "nyamura"
-        ],
-        "a": [
-          "nyamura"
-        ]
-      },
-      "5月17日": {
-        "c": [
-          "nyamura"
-        ],
-        "a": [
-          "nyamura"
-        ]
-      },
-      "罰して光": {
-        "c": [
-          "なきそ"
-        ],
-        "a": []
-      },
-      "あくむのひかり": {
-        "c": [
-          "香椎モイミ"
-        ],
-        "a": []
-      },
-      "八月のレイニー": {
-        "c": [
-          "はるまきごはん"
-        ],
-        "a": []
-      },
-      "MONOCHROME": {
-        "c": [
-          "水槽"
-        ],
-        "a": []
-      },
-      "ラプラスショコラ": {
-        "c": [
-          "Kai"
-        ],
-        "a": []
-      },
-      "初恋日記": {
-        "c": [
-          "香椎モイミ"
-        ],
-        "a": []
-      },
-      "my crush": {
-        "c": [
-          "香椎モイミ"
-        ],
-        "a": []
-      },
-      "ツナギアイ": {
-        "c": [
-          "Neo"
-        ],
-        "a": []
-      },
-      "melt down": {
-        "c": [
-          "air6174"
-        ],
-        "a": []
-      },
-      "ディナーベル": {
-        "c": [
-          "はるまきごはん"
-        ],
-        "a": []
-      },
-      "はーどもーどかのじょ": {
-        "c": [
-          "nyamura"
-        ],
-        "a": []
-      },
-      "冬がすぎたら": {
-        "c": [
-          "nyamura"
-        ],
-        "a": [
-          "lazydoll"
-        ]
-      },
-      "いつまでたっても": {
-        "c": [
-          "nyamura"
-        ],
-        "a": [
-          "びっぐどっぐ"
-        ]
-      },
-      "正反対ーず♡": {
-        "c": [
-          "nyamura"
-        ],
-        "a": [
-          "ちばけんいち"
-        ]
-      },
-      "リナリアが咲いて": {
-        "c": [
-          "nyamura"
-        ],
-        "a": [
-          "Haruhi"
-        ]
-      },
-      "運命のふりをして": {
-        "c": [
-          "nyamura"
-        ],
-        "a": [
-          "びっぐどっぐ"
-        ]
-      },
-      "超デジタル超デトックス": {
-        "c": [
-          "nyamura"
-        ],
-        "a": [
-          "原口沙輔"
-        ]
-      },
-      "きみのためのうた": {
-        "c": [
-          "nyamura",
-          "内緒のピアス"
-        ],
-        "a": [
-          "内緒のピアス"
-        ]
-      },
-      "正しさのゆくえ": {
-        "c": [
-          "nyamura",
-          "takaryu",
-          "水槽"
-        ],
-        "a": []
-      }
-    }
-  },
-  {
     "name": "RAISE A SUILEN",
     "cat": 1,
     "count": 21,
@@ -23646,6 +23396,259 @@
         ]
       }
     }
+  },
+  {
+    "name": "nyamura",
+    "cat": 1,
+    "count": 20,
+    "reading": "nyamura",
+    "kana": "",
+    "row": "",
+    "alpha": "N",
+    "img": "https://yt3.googleusercontent.com/S2FqERo1hL4W6T1IGZb5csJ2nJ8EuC0qSgguiK64RGCjjgScC6PdYssKSdScq1dlDdeplCQJ8w=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "you are my curse",
+      "罰して光",
+      "あくむのひかり",
+      "八月のレイニー",
+      "MONOCHROME",
+      "ラプラスショコラ",
+      "初恋日記",
+      "my crush",
+      "ツナギアイ",
+      "melt down",
+      "ディナーベル",
+      "はーどもーどかのじょ",
+      "冬がすぎたら",
+      "lilbeshnyamcore",
+      "いつまでたっても",
+      "正反対ーず♡",
+      "リナリアが咲いて",
+      "運命のふりをして",
+      "超デジタル超デトックス",
+      "きみのためのうた",
+      "正しさのゆくえ"
+    ],
+    "topSongs": [
+      "you are my curse",
+      "隷獣",
+      "S.O.S.G.A.L (feat. rinahamu)",
+      "your princess",
+      "5月17日"
+    ],
+    "topStatus": "completed_5_songs",
+    "role": "歌手",
+    "imgType": "youtube_official",
+    "sub": 133000,
+    "subBucket": "100kTo1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "Ug5PEHr-SxQ",
+      "8xmk8lyc7qA",
+      "csA2YOQ7tP8",
+      "RtambRLMNks",
+      "jm7TGImUMPw"
+    ],
+    "subDate": "2026-10-28",
+    "youtubeChannelUrl": "https://www.youtube.com/@nyamura_",
+    "al": [],
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "歌手"
+    ],
+    "profileBio": "nyamuraは、繊細な感情表現と伸びやかなボーカルワークを持ち味とする女性シンガー。『you are my curse』『隷獣』『S.O.S.G.A.L』などの楽曲で印象的な歌声を響かせ、ポップスからバラード、カバー歌唱まで幅広い音楽シーンで親しまれている。",
+    "ytChannelUrl": "https://www.youtube.com/@nyamura_",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "aid": "a_2794748b",
+    "sc": {
+      "you are my curse": {
+        "c": [
+          "nyamura"
+        ],
+        "a": [
+          "nyamura"
+        ]
+      },
+      "隷獣": {
+        "c": [
+          "nyamura"
+        ],
+        "a": [
+          "nyamura"
+        ]
+      },
+      "S.O.S.G.A.L (feat. rinahamu)": {
+        "c": [
+          "nyamura"
+        ],
+        "a": [
+          "nyamura"
+        ]
+      },
+      "your princess": {
+        "c": [
+          "nyamura"
+        ],
+        "a": [
+          "nyamura"
+        ]
+      },
+      "5月17日": {
+        "c": [
+          "nyamura"
+        ],
+        "a": [
+          "nyamura"
+        ]
+      },
+      "罰して光": {
+        "c": [
+          "なきそ"
+        ],
+        "a": []
+      },
+      "あくむのひかり": {
+        "c": [
+          "香椎モイミ"
+        ],
+        "a": []
+      },
+      "八月のレイニー": {
+        "c": [
+          "はるまきごはん"
+        ],
+        "a": []
+      },
+      "MONOCHROME": {
+        "c": [
+          "水槽"
+        ],
+        "a": []
+      },
+      "ラプラスショコラ": {
+        "c": [
+          "Kai"
+        ],
+        "a": []
+      },
+      "初恋日記": {
+        "c": [
+          "香椎モイミ"
+        ],
+        "a": []
+      },
+      "my crush": {
+        "c": [
+          "香椎モイミ"
+        ],
+        "a": []
+      },
+      "ツナギアイ": {
+        "c": [
+          "Neo"
+        ],
+        "a": []
+      },
+      "melt down": {
+        "c": [
+          "air6174"
+        ],
+        "a": []
+      },
+      "ディナーベル": {
+        "c": [
+          "はるまきごはん"
+        ],
+        "a": []
+      },
+      "はーどもーどかのじょ": {
+        "c": [
+          "nyamura"
+        ],
+        "a": []
+      },
+      "冬がすぎたら": {
+        "c": [
+          "nyamura"
+        ],
+        "a": [
+          "lazydoll"
+        ]
+      },
+      "いつまでたっても": {
+        "c": [
+          "nyamura"
+        ],
+        "a": [
+          "びっぐどっぐ"
+        ]
+      },
+      "正反対ーず♡": {
+        "c": [
+          "nyamura"
+        ],
+        "a": [
+          "ちばけんいち"
+        ]
+      },
+      "リナリアが咲いて": {
+        "c": [
+          "nyamura"
+        ],
+        "a": [
+          "Haruhi"
+        ]
+      },
+      "運命のふりをして": {
+        "c": [
+          "nyamura"
+        ],
+        "a": [
+          "びっぐどっぐ"
+        ]
+      },
+      "超デジタル超デトックス": {
+        "c": [
+          "nyamura"
+        ],
+        "a": [
+          "原口沙輔"
+        ]
+      },
+      "きみのためのうた": {
+        "c": [
+          "nyamura",
+          "内緒のピアス"
+        ],
+        "a": [
+          "内緒のピアス"
+        ]
+      },
+      "正しさのゆくえ": {
+        "c": [
+          "nyamura",
+          "takaryu",
+          "水槽"
+        ],
+        "a": []
+      }
+    },
+    "mugen2HiddenSongs": [
+      "lilbeshnyamcore"
+    ]
   },
   {
     "name": "shallm",
