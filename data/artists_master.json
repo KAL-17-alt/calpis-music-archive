@@ -10590,6 +10590,424 @@
     }
   },
   {
+    "name": "花たん",
+    "cat": 1,
+    "count": 36,
+    "reading": "はなたん",
+    "kana": "は",
+    "row": "は",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/ZQ9L8ZdfimDtpfrI6Nm39_lhdYasUTfWisbtb60z4ZZm7awODL9pH5qJfVNix_FA54EQ3A_pPA=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "飴か夢",
+      "Niwaka Ame",
+      "pale",
+      "「笹舟」PV【*＊Flower✿Drops＊*】",
+      "歌に形はないけれど",
+      "glow",
+      "君と僕",
+      "生花",
+      "Flower Rail",
+      "凍る花",
+      "TRUE MAGIC.....",
+      "蕚 - Utena -",
+      "Linaria (vocal ver)",
+      "栞",
+      "Savior of Cross",
+      "上海幻想曲",
+      "カラフル",
+      "HEARTSTRINGS",
+      "ときめきの導火線",
+      "CRITICAL ERROR",
+      "Paranoia (Original Mix)",
+      "恋ノ蟲",
+      "Brand New Voice",
+      "言葉繋ぎ",
+      "gradation",
+      "冷たいぬくもり",
+      "Hajimete no Oto",
+      "Planetarium",
+      "Little Traveler",
+      "Ray of Light",
+      "Orange",
+      "不夜城",
+      "カスミソウ",
+      "心影 -Music Video-",
+      "Birthday",
+      "終わりゆく星のように"
+    ],
+    "topSongs": [
+      "ロミオとシンデレラ",
+      "歌に形はないけれど",
+      "心做し",
+      "自傷無色",
+      "ゴーストルール"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "Hanatan",
+      "YURiCa",
+      "hanatan",
+      "ハナタン"
+    ],
+    "role": "歌い手",
+    "imgType": "youtube_official",
+    "sub": 251000,
+    "subBucket": "100kTo1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "feYqEPmPR9A",
+      "Re6JJ_njYR4",
+      "ynQRuBu_-2U",
+      "iXmQ2gNzGn0",
+      "flugA1Kit_g"
+    ],
+    "subDate": "2026-10-28",
+    "youtubeChannelUrl": "https://www.youtube.com/@HaNaTaN_MUSiC",
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "歌い手",
+      "Vtuber"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/@HaNaTaN_MUSiC",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "aid": "a_70ad5e32",
+    "sc": {
+      "飴か夢": {
+        "c": [
+          "doriko"
+        ],
+        "a": [
+          "doriko"
+        ]
+      },
+      "Niwaka Ame": {
+        "c": [
+          "天野月"
+        ],
+        "a": [
+          "天野月"
+        ]
+      },
+      "pale": {
+        "c": [
+          "ダルビッシュP"
+        ],
+        "a": [
+          "ダルビッシュP"
+        ]
+      },
+      "「笹舟」PV【*＊Flower✿Drops＊*】": {
+        "c": [
+          "doriko"
+        ],
+        "a": [
+          "F☆T"
+        ]
+      },
+      "歌に形はないけれど": {
+        "c": [
+          "doriko"
+        ],
+        "a": [
+          "doriko"
+        ]
+      },
+      "glow": {
+        "c": [
+          "keeno"
+        ],
+        "a": [
+          "keeno"
+        ]
+      },
+      "君と僕": {
+        "c": [
+          "rian"
+        ],
+        "a": [
+          "山下航生"
+        ]
+      },
+      "生花": {
+        "c": [
+          "ATOLS"
+        ],
+        "a": [
+          "ATOLS"
+        ]
+      },
+      "Flower Rail": {
+        "c": [
+          "OSTER project"
+        ],
+        "a": [
+          "OSTER project"
+        ]
+      },
+      "凍る花": {
+        "c": [
+          "bermei.inazawa"
+        ],
+        "a": [
+          "bermei.inazawa"
+        ]
+      },
+      "TRUE MAGIC.....": {
+        "c": [
+          "HoneyWorks"
+        ],
+        "a": [
+          "HoneyWorks"
+        ]
+      },
+      "蕚 - Utena -": {
+        "c": [
+          "ZUN"
+        ],
+        "a": [
+          "katsu"
+        ]
+      },
+      "Linaria (vocal ver)": {
+        "c": [
+          "まらしぃ"
+        ],
+        "a": []
+      },
+      "栞": {
+        "c": [
+          "天野月"
+        ],
+        "a": [
+          "天野月"
+        ]
+      },
+      "Savior of Cross": {
+        "c": [
+          "ZUN"
+        ],
+        "a": [
+          "平茸"
+        ]
+      },
+      "上海幻想曲": {
+        "c": [
+          "ZUN"
+        ],
+        "a": []
+      },
+      "カラフル": {
+        "c": [
+          "渡辺翔"
+        ],
+        "a": [
+          "湯浅篤"
+        ]
+      },
+      "HEARTSTRINGS": {
+        "c": [
+          "ZUN"
+        ],
+        "a": []
+      },
+      "ときめきの導火線": {
+        "c": [
+          "家原正嗣"
+        ],
+        "a": [
+          "山中紀昌"
+        ]
+      },
+      "CRITICAL ERROR": {
+        "c": [
+          "天野月"
+        ],
+        "a": [
+          "天野月"
+        ]
+      },
+      "Paranoia (Original Mix)": {
+        "c": [
+          "majiko"
+        ],
+        "a": [
+          "majiko",
+          "木下哲"
+        ]
+      },
+      "恋ノ蟲": {
+        "c": [
+          "ZUN"
+        ],
+        "a": []
+      },
+      "Brand New Voice": {
+        "c": [
+          "ダルビッシュP",
+          "花たん"
+        ],
+        "a": [
+          "ダルビッシュP"
+        ]
+      },
+      "言葉繋ぎ": {
+        "c": [
+          "冨田敦"
+        ],
+        "a": [
+          "冨田敦"
+        ]
+      },
+      "gradation": {
+        "c": [
+          "小野寺祐輔"
+        ],
+        "a": [
+          "脇 眞富"
+        ]
+      },
+      "冷たいぬくもり": {
+        "c": [
+          "OSTER project"
+        ],
+        "a": []
+      },
+      "Hajimete no Oto": {
+        "c": [
+          "malo"
+        ],
+        "a": [
+          "malo"
+        ]
+      },
+      "Planetarium": {
+        "c": [
+          "夏代孝明"
+        ],
+        "a": [
+          "渡辺拓也"
+        ]
+      },
+      "Little Traveler": {
+        "c": [
+          "ジミーサムP"
+        ],
+        "a": [
+          "ジミーサムP"
+        ]
+      },
+      "Ray of Light": {
+        "c": [
+          "うたたね歌菜"
+        ],
+        "a": []
+      },
+      "Orange": {
+        "c": [
+          "トーマ"
+        ],
+        "a": [
+          "トーマ"
+        ]
+      },
+      "不夜城": {
+        "c": [
+          "doriko"
+        ],
+        "a": []
+      },
+      "カスミソウ": {
+        "c": [
+          "doriko"
+        ],
+        "a": [
+          "doriko"
+        ]
+      },
+      "心影 -Music Video-": {
+        "c": [
+          "doriko"
+        ],
+        "a": []
+      },
+      "Birthday": {
+        "c": [
+          "堀江晶太"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "ロミオとシンデレラ": {
+        "c": [
+          "doriko"
+        ],
+        "a": [
+          "doriko"
+        ]
+      },
+      "心做し": {
+        "c": [
+          "蝶々P"
+        ],
+        "a": [
+          "蝶々P"
+        ]
+      },
+      "自傷無色": {
+        "c": [
+          "ねこぼーろ"
+        ],
+        "a": [
+          "ねこぼーろ"
+        ]
+      },
+      "ゴーストルール": {
+        "c": [
+          "DECO*27"
+        ],
+        "a": [
+          "Naoki Itai"
+        ]
+      },
+      "終わりゆく星のように": {
+        "c": [
+          "myu"
+        ],
+        "a": []
+      }
+    },
+    "songOrigCats": {
+      "glow": [
+        "vocaloid"
+      ],
+      "Orange": [
+        "vocaloid"
+      ],
+      "カスミソウ": [
+        "other"
+      ],
+      "言葉繋ぎ": [
+        "game"
+      ]
+    }
+  },
+  {
     "name": "常闇トワ",
     "cat": 1,
     "count": 35,
@@ -10978,417 +11396,6 @@
           "niki"
         ]
       }
-    }
-  },
-  {
-    "name": "花たん",
-    "cat": 1,
-    "count": 35,
-    "reading": "はなたん",
-    "kana": "は",
-    "row": "は",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/ZQ9L8ZdfimDtpfrI6Nm39_lhdYasUTfWisbtb60z4ZZm7awODL9pH5qJfVNix_FA54EQ3A_pPA=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "飴か夢",
-      "Niwaka Ame",
-      "pale",
-      "「笹舟」PV【*＊Flower✿Drops＊*】",
-      "歌に形はないけれど",
-      "glow",
-      "君と僕",
-      "生花",
-      "Flower Rail",
-      "凍る花",
-      "TRUE MAGIC.....",
-      "蕚 - Utena -",
-      "Linaria (vocal ver)",
-      "栞",
-      "Savior of Cross",
-      "上海幻想曲",
-      "カラフル",
-      "HEARTSTRINGS",
-      "ときめきの導火線",
-      "CRITICAL ERROR",
-      "Paranoia (Original Mix)",
-      "恋ノ蟲",
-      "Brand New Voice",
-      "言葉繋ぎ",
-      "gradation",
-      "冷たいぬくもり",
-      "Hajimete no Oto",
-      "Planetarium",
-      "Little Traveler",
-      "Ray of Light",
-      "Orange",
-      "不夜城",
-      "カスミソウ",
-      "心影 -Music Video-",
-      "Birthday"
-    ],
-    "topSongs": [
-      "ロミオとシンデレラ",
-      "歌に形はないけれど",
-      "心做し",
-      "自傷無色",
-      "ゴーストルール"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "Hanatan",
-      "YURiCa",
-      "hanatan",
-      "ハナタン"
-    ],
-    "role": "歌い手",
-    "imgType": "youtube_official",
-    "sub": 251000,
-    "subBucket": "100kTo1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "feYqEPmPR9A",
-      "Re6JJ_njYR4",
-      "ynQRuBu_-2U",
-      "iXmQ2gNzGn0",
-      "flugA1Kit_g"
-    ],
-    "subDate": "2026-10-28",
-    "youtubeChannelUrl": "https://www.youtube.com/@HaNaTaN_MUSiC",
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "歌い手",
-      "Vtuber"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/@HaNaTaN_MUSiC",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "aid": "a_70ad5e32",
-    "sc": {
-      "飴か夢": {
-        "c": [
-          "doriko"
-        ],
-        "a": [
-          "doriko"
-        ]
-      },
-      "Niwaka Ame": {
-        "c": [
-          "天野月"
-        ],
-        "a": [
-          "天野月"
-        ]
-      },
-      "pale": {
-        "c": [
-          "ダルビッシュP"
-        ],
-        "a": [
-          "ダルビッシュP"
-        ]
-      },
-      "「笹舟」PV【*＊Flower✿Drops＊*】": {
-        "c": [
-          "doriko"
-        ],
-        "a": [
-          "F☆T"
-        ]
-      },
-      "歌に形はないけれど": {
-        "c": [
-          "doriko"
-        ],
-        "a": [
-          "doriko"
-        ]
-      },
-      "glow": {
-        "c": [
-          "keeno"
-        ],
-        "a": [
-          "keeno"
-        ]
-      },
-      "君と僕": {
-        "c": [
-          "rian"
-        ],
-        "a": [
-          "山下航生"
-        ]
-      },
-      "生花": {
-        "c": [
-          "ATOLS"
-        ],
-        "a": [
-          "ATOLS"
-        ]
-      },
-      "Flower Rail": {
-        "c": [
-          "OSTER project"
-        ],
-        "a": [
-          "OSTER project"
-        ]
-      },
-      "凍る花": {
-        "c": [
-          "bermei.inazawa"
-        ],
-        "a": [
-          "bermei.inazawa"
-        ]
-      },
-      "TRUE MAGIC.....": {
-        "c": [
-          "HoneyWorks"
-        ],
-        "a": [
-          "HoneyWorks"
-        ]
-      },
-      "蕚 - Utena -": {
-        "c": [
-          "ZUN"
-        ],
-        "a": [
-          "katsu"
-        ]
-      },
-      "Linaria (vocal ver)": {
-        "c": [
-          "まらしぃ"
-        ],
-        "a": []
-      },
-      "栞": {
-        "c": [
-          "天野月"
-        ],
-        "a": [
-          "天野月"
-        ]
-      },
-      "Savior of Cross": {
-        "c": [
-          "ZUN"
-        ],
-        "a": [
-          "平茸"
-        ]
-      },
-      "上海幻想曲": {
-        "c": [
-          "ZUN"
-        ],
-        "a": []
-      },
-      "カラフル": {
-        "c": [
-          "渡辺翔"
-        ],
-        "a": [
-          "湯浅篤"
-        ]
-      },
-      "HEARTSTRINGS": {
-        "c": [
-          "ZUN"
-        ],
-        "a": []
-      },
-      "ときめきの導火線": {
-        "c": [
-          "家原正嗣"
-        ],
-        "a": [
-          "山中紀昌"
-        ]
-      },
-      "CRITICAL ERROR": {
-        "c": [
-          "天野月"
-        ],
-        "a": [
-          "天野月"
-        ]
-      },
-      "Paranoia (Original Mix)": {
-        "c": [
-          "majiko"
-        ],
-        "a": [
-          "majiko",
-          "木下哲"
-        ]
-      },
-      "恋ノ蟲": {
-        "c": [
-          "ZUN"
-        ],
-        "a": []
-      },
-      "Brand New Voice": {
-        "c": [
-          "ダルビッシュP",
-          "花たん"
-        ],
-        "a": [
-          "ダルビッシュP"
-        ]
-      },
-      "言葉繋ぎ": {
-        "c": [
-          "冨田敦"
-        ],
-        "a": [
-          "冨田敦"
-        ]
-      },
-      "gradation": {
-        "c": [
-          "小野寺祐輔"
-        ],
-        "a": [
-          "脇 眞富"
-        ]
-      },
-      "冷たいぬくもり": {
-        "c": [
-          "OSTER project"
-        ],
-        "a": []
-      },
-      "Hajimete no Oto": {
-        "c": [
-          "malo"
-        ],
-        "a": [
-          "malo"
-        ]
-      },
-      "Planetarium": {
-        "c": [
-          "夏代孝明"
-        ],
-        "a": [
-          "渡辺拓也"
-        ]
-      },
-      "Little Traveler": {
-        "c": [
-          "ジミーサムP"
-        ],
-        "a": [
-          "ジミーサムP"
-        ]
-      },
-      "Ray of Light": {
-        "c": [
-          "うたたね歌菜"
-        ],
-        "a": []
-      },
-      "Orange": {
-        "c": [
-          "トーマ"
-        ],
-        "a": [
-          "トーマ"
-        ]
-      },
-      "不夜城": {
-        "c": [
-          "doriko"
-        ],
-        "a": []
-      },
-      "カスミソウ": {
-        "c": [
-          "doriko"
-        ],
-        "a": [
-          "doriko"
-        ]
-      },
-      "心影 -Music Video-": {
-        "c": [
-          "doriko"
-        ],
-        "a": []
-      },
-      "Birthday": {
-        "c": [
-          "堀江晶太"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "ロミオとシンデレラ": {
-        "c": [
-          "doriko"
-        ],
-        "a": [
-          "doriko"
-        ]
-      },
-      "心做し": {
-        "c": [
-          "蝶々P"
-        ],
-        "a": [
-          "蝶々P"
-        ]
-      },
-      "自傷無色": {
-        "c": [
-          "ねこぼーろ"
-        ],
-        "a": [
-          "ねこぼーろ"
-        ]
-      },
-      "ゴーストルール": {
-        "c": [
-          "DECO*27"
-        ],
-        "a": [
-          "Naoki Itai"
-        ]
-      }
-    },
-    "songOrigCats": {
-      "glow": [
-        "vocaloid"
-      ],
-      "Orange": [
-        "vocaloid"
-      ],
-      "カスミソウ": [
-        "other"
-      ],
-      "言葉繋ぎ": [
-        "game"
-      ]
     }
   },
   {
@@ -38866,179 +38873,6 @@
     }
   },
   {
-    "name": "伊月知世",
-    "cat": 1,
-    "count": 10,
-    "reading": "いつきちせ",
-    "kana": "い",
-    "row": "あ",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/vH54rhQlrjhCiRbyQXvHrOao3E5nWOCme9Rablx3m598jpu8F6PRI2ZQlfOEkaOwERKU9pKEIGs=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "夜のピエロ",
-      "Here",
-      "Bitter",
-      "オレンジ(Orange)",
-      "モノクロのキス",
-      "OUR UNIVERSE",
-      "イラティクオシー",
-      "初恋",
-      "レイメイ",
-      "Beat Eater"
-    ],
-    "topSongs": [
-      "夜のピエロ",
-      "ザムザ",
-      "Bitter",
-      "オレンジ(Orange)",
-      "モノクロのキス"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "Itsuki Chise",
-      "itsukichise",
-      "itukitise",
-      "イツキチセ",
-      "RIOT MUSIC (無原唱レコード)"
-    ],
-    "role": "Vsinger",
-    "imgType": "youtube_official",
-    "sub": 35000,
-    "subBucket": "10kTo100k",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "SR_WL6Qymgo",
-      "IWIB82SG5L0",
-      "LS4lDsryiSk",
-      "d8y89dRRgBU",
-      "hfTcRumDlMw"
-    ],
-    "subDate": "2026-10-27",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UC1FnOvfv5G6EkFIdUmbGGPg",
-    "agency": "RIOT MUSIC (無原唱レコード)",
-    "agencyGroup": "RIOT MUSIC",
-    "vocalParts": [],
-    "agencyGroupCount": 15,
-    "agencyClickable": true,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "Vsinger"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/channel/UC1FnOvfv5G6EkFIdUmbGGPg",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "aid": "a_29a35bd8",
-    "sc": {
-      "夜のピエロ": {
-        "c": [
-          "biz"
-        ],
-        "a": [
-          "biz"
-        ]
-      },
-      "Here": {
-        "c": [
-          "白戸佑輔"
-        ],
-        "a": [
-          "白戸佑輔"
-        ]
-      },
-      "Bitter": {
-        "c": [
-          "ロス"
-        ],
-        "a": [
-          "100回嘔吐"
-        ]
-      },
-      "オレンジ(Orange)": {
-        "c": [
-          "UZ"
-        ],
-        "a": [
-          "UZ"
-        ]
-      },
-      "モノクロのキス": {
-        "c": [
-          "Shinji"
-        ],
-        "a": [
-          "シド",
-          "西平彰"
-        ]
-      },
-      "OUR UNIVERSE": {
-        "c": [
-          "Getty"
-        ],
-        "a": [
-          "Getty"
-        ]
-      },
-      "初恋": {
-        "c": [
-          "柳田周作",
-          "吉田喜一"
-        ],
-        "a": [
-          "n-buna"
-        ]
-      },
-      "レイメイ": {
-        "c": [
-          "さユり",
-          "Sho"
-        ],
-        "a": [
-          "MY FIRST STORY"
-        ]
-      },
-      "Beat Eater": {
-        "c": [
-          "ポリスピカデリー"
-        ],
-        "a": [
-          "ポリスピカデリー"
-        ]
-      },
-      "ザムザ": {
-        "c": [
-          "てにをは"
-        ],
-        "a": [
-          "てにをは"
-        ]
-      },
-      "イラティクオシー": {
-        "c": [
-          "矢野達也"
-        ],
-        "a": [
-          "矢野達也"
-        ]
-      }
-    },
-    "songOrigCats": {
-      "オレンジ(Orange)": [
-        "anime"
-      ],
-      "初恋": [
-        "other"
-      ]
-    }
-  },
-  {
     "name": "厄倫蒂兒 (Earendel エアレンデル)",
     "cat": 1,
     "count": 10,
@@ -41872,6 +41706,182 @@
         ]
       }
     }
+  },
+  {
+    "name": "伊月知世",
+    "cat": 1,
+    "count": 9,
+    "reading": "いつきちせ",
+    "kana": "い",
+    "row": "あ",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/vH54rhQlrjhCiRbyQXvHrOao3E5nWOCme9Rablx3m598jpu8F6PRI2ZQlfOEkaOwERKU9pKEIGs=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "夜のピエロ",
+      "Here",
+      "Bitter",
+      "オレンジ(Orange)",
+      "モノクロのキス",
+      "OUR UNIVERSE",
+      "イラティクオシー",
+      "初恋",
+      "レイメイ",
+      "Beat Eater"
+    ],
+    "topSongs": [
+      "夜のピエロ",
+      "ザムザ",
+      "Bitter",
+      "オレンジ(Orange)",
+      "モノクロのキス"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "Itsuki Chise",
+      "itsukichise",
+      "itukitise",
+      "イツキチセ",
+      "RIOT MUSIC (無原唱レコード)"
+    ],
+    "role": "Vsinger",
+    "imgType": "youtube_official",
+    "sub": 35000,
+    "subBucket": "10kTo100k",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "SR_WL6Qymgo",
+      "IWIB82SG5L0",
+      "LS4lDsryiSk",
+      "d8y89dRRgBU",
+      "hfTcRumDlMw"
+    ],
+    "subDate": "2026-10-27",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UC1FnOvfv5G6EkFIdUmbGGPg",
+    "agency": "RIOT MUSIC (無原唱レコード)",
+    "agencyGroup": "RIOT MUSIC",
+    "vocalParts": [],
+    "agencyGroupCount": 15,
+    "agencyClickable": true,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "Vsinger"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/channel/UC1FnOvfv5G6EkFIdUmbGGPg",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "aid": "a_29a35bd8",
+    "sc": {
+      "夜のピエロ": {
+        "c": [
+          "biz"
+        ],
+        "a": [
+          "biz"
+        ]
+      },
+      "Here": {
+        "c": [
+          "白戸佑輔"
+        ],
+        "a": [
+          "白戸佑輔"
+        ]
+      },
+      "Bitter": {
+        "c": [
+          "ロス"
+        ],
+        "a": [
+          "100回嘔吐"
+        ]
+      },
+      "オレンジ(Orange)": {
+        "c": [
+          "UZ"
+        ],
+        "a": [
+          "UZ"
+        ]
+      },
+      "モノクロのキス": {
+        "c": [
+          "Shinji"
+        ],
+        "a": [
+          "シド",
+          "西平彰"
+        ]
+      },
+      "OUR UNIVERSE": {
+        "c": [
+          "Getty"
+        ],
+        "a": [
+          "Getty"
+        ]
+      },
+      "初恋": {
+        "c": [
+          "柳田周作",
+          "吉田喜一"
+        ],
+        "a": [
+          "n-buna"
+        ]
+      },
+      "レイメイ": {
+        "c": [
+          "さユり",
+          "Sho"
+        ],
+        "a": [
+          "MY FIRST STORY"
+        ]
+      },
+      "Beat Eater": {
+        "c": [
+          "ポリスピカデリー"
+        ],
+        "a": [
+          "ポリスピカデリー"
+        ]
+      },
+      "ザムザ": {
+        "c": [
+          "てにをは"
+        ],
+        "a": [
+          "てにをは"
+        ]
+      },
+      "イラティクオシー": {
+        "c": [
+          "矢野達也"
+        ],
+        "a": [
+          "矢野達也"
+        ]
+      }
+    },
+    "songOrigCats": {
+      "オレンジ(Orange)": [
+        "anime"
+      ],
+      "初恋": [
+        "other"
+      ]
+    },
+    "mugen2HiddenSongs": [
+      "Here"
+    ]
   },
   {
     "name": "おもちゃ菓子",
@@ -127740,6 +127750,140 @@
     }
   },
   {
+    "name": "美波",
+    "cat": 2,
+    "count": 5,
+    "reading": "みなみ",
+    "kana": "み",
+    "row": "ま",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/ytc/AIdro_mg8G57UPeFbhYzFQ2g09bMiRdI7_nYW-NDvii941VH31c=s900-c-k-c0x00ffffff-no-rj",
+    "imgType": "youtube_official",
+    "songs": [
+      "Hollowness",
+      "Kawakiwoameku",
+      "GOOD LUCKER",
+      "Good Morning",
+      "The Lost Seasons"
+    ],
+    "topSongs": [
+      "カワキヲアメク",
+      "ライラック",
+      "Hollowness",
+      "Kawakiwoameku",
+      "GOOD LUCKER"
+    ],
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "gxp3R7l1iSk",
+      "0YF8vecQWYs",
+      "iHGam9itjyk",
+      "",
+      ""
+    ],
+    "topStatus": "completed_4_songs",
+    "role": "歌手",
+    "sub": 1510000,
+    "subBucket": "over1m",
+    "subDate": "2026-10-29",
+    "vocal": "",
+    "al": [
+      "minami"
+    ],
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [
+      "MAISONdes"
+    ],
+    "groupSubRole": "",
+    "roles": [
+      "歌手"
+    ],
+    "profileBio": "透明感と芯のある表現力を兼ね備えた女性シンガー。『カワキヲアメク』や『ライラック』をはじめ、楽曲の情景を鮮やかに浮かび上がらせる丁寧なボーカルワークが持ち味。繊細な息遣いから伸びやかな高音まで自在に操り、聴き手の心に深く寄り添う音楽を届けている。",
+    "ytChannelUrl": "https://www.youtube.com/@373OFF",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/@373OFF",
+    "aid": "a_36f481f9",
+    "sc": {
+      "Hollowness": {
+        "c": [
+          "美波"
+        ],
+        "a": [
+          "美波",
+          "真船勝博",
+          "大塚巧"
+        ]
+      },
+      "Kawakiwoameku": {
+        "c": [
+          "美波"
+        ],
+        "a": [
+          "美波",
+          "真船勝博",
+          "大塚巧"
+        ]
+      },
+      "GOOD LUCKER": {
+        "c": [
+          "美波"
+        ],
+        "a": [
+          "美波",
+          "真船勝博",
+          "大塚巧"
+        ]
+      },
+      "Good Morning": {
+        "c": [
+          "美波"
+        ],
+        "a": [
+          "美波",
+          "真船勝博",
+          "大塚巧"
+        ]
+      },
+      "カワキヲアメク": {
+        "c": [
+          "美波"
+        ],
+        "a": [
+          "美波"
+        ]
+      },
+      "ライラック": {
+        "c": [
+          "大森元貴"
+        ],
+        "a": [
+          "久保田真悟(Jazzin'park)",
+          "大森元貴"
+        ]
+      },
+      "The Lost Seasons": {
+        "c": [
+          "美波"
+        ],
+        "a": [
+          "美波",
+          "真船勝博"
+        ]
+      }
+    }
+  },
+  {
     "name": "monet",
     "cat": 2,
     "count": 5,
@@ -129936,130 +130080,6 @@
         ],
         "a": [
           "若G"
-        ]
-      }
-    }
-  },
-  {
-    "name": "美波",
-    "cat": 2,
-    "count": 4,
-    "reading": "みなみ",
-    "kana": "み",
-    "row": "ま",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/ytc/AIdro_mg8G57UPeFbhYzFQ2g09bMiRdI7_nYW-NDvii941VH31c=s900-c-k-c0x00ffffff-no-rj",
-    "imgType": "youtube_official",
-    "songs": [
-      "Hollowness",
-      "Kawakiwoameku",
-      "GOOD LUCKER",
-      "Good Morning"
-    ],
-    "topSongs": [
-      "カワキヲアメク",
-      "ライラック",
-      "Hollowness",
-      "Kawakiwoameku",
-      "GOOD LUCKER"
-    ],
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "gxp3R7l1iSk",
-      "0YF8vecQWYs",
-      "iHGam9itjyk",
-      "",
-      ""
-    ],
-    "topStatus": "completed_4_songs",
-    "role": "歌手",
-    "sub": 1510000,
-    "subBucket": "over1m",
-    "subDate": "2026-10-29",
-    "vocal": "",
-    "al": [
-      "minami"
-    ],
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [
-      "MAISONdes"
-    ],
-    "groupSubRole": "",
-    "roles": [
-      "歌手"
-    ],
-    "profileBio": "透明感と芯のある表現力を兼ね備えた女性シンガー。『カワキヲアメク』や『ライラック』をはじめ、楽曲の情景を鮮やかに浮かび上がらせる丁寧なボーカルワークが持ち味。繊細な息遣いから伸びやかな高音まで自在に操り、聴き手の心に深く寄り添う音楽を届けている。",
-    "ytChannelUrl": "https://www.youtube.com/@373OFF",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/@373OFF",
-    "aid": "a_36f481f9",
-    "sc": {
-      "Hollowness": {
-        "c": [
-          "美波"
-        ],
-        "a": [
-          "美波",
-          "真船勝博",
-          "大塚巧"
-        ]
-      },
-      "Kawakiwoameku": {
-        "c": [
-          "美波"
-        ],
-        "a": [
-          "美波",
-          "真船勝博",
-          "大塚巧"
-        ]
-      },
-      "GOOD LUCKER": {
-        "c": [
-          "美波"
-        ],
-        "a": [
-          "美波",
-          "真船勝博",
-          "大塚巧"
-        ]
-      },
-      "Good Morning": {
-        "c": [
-          "美波"
-        ],
-        "a": [
-          "美波",
-          "真船勝博",
-          "大塚巧"
-        ]
-      },
-      "カワキヲアメク": {
-        "c": [
-          "美波"
-        ],
-        "a": [
-          "美波"
-        ]
-      },
-      "ライラック": {
-        "c": [
-          "大森元貴"
-        ],
-        "a": [
-          "久保田真悟(Jazzin'park)",
-          "大森元貴"
         ]
       }
     }

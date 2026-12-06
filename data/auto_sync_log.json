@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-06",
+    "timestamp": "2026-12-06T01:59:27Z",
+    "action": "hidden_by_mugen2_deletion",
+    "aid": "a_29a35bd8",
+    "artist": "伊月知世",
+    "song": "Here",
+    "videoIds": [
+      "RPLiYZTE6Oc"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "timestamp": "2026-12-06T01:59:27Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_70ad5e32",
+    "artist": "花たん",
+    "song": "終わりゆく星のように",
+    "type": "orig",
+    "confidence": 0.99,
+    "videoId": "EO-R2Gv75Ao",
+    "reason": "既存名義「花たん」と照合一致（チャンネル・動画メタデータで根拠確認済み）",
+    "status": "success"
+  },
+  {
+    "date": "2026-12-06",
+    "timestamp": "2026-12-06T01:59:27Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_36f481f9",
+    "artist": "美波",
+    "song": "The Lost Seasons",
+    "type": "orig",
+    "confidence": 0.99,
+    "videoId": "nI3Js2JBofE",
+    "reason": "既存名義「美波」と照合一致（チャンネル・動画メタデータで根拠確認済み）",
+    "status": "success"
+  },
+  {
     "date": "2026-12-03",
     "timestamp": "2026-12-03T20:49:40Z",
     "action": "hidden_by_mugen2_deletion",
