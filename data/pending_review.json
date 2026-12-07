@@ -12625,5 +12625,35 @@
     "img": "https://yt3.ggpht.com/4eNoZ3izogRHDyK8Bsoaz8rQwOGqCn6oumnmOr9GJ5RW4aD_lD03FSAnm7XNdmDFbuqM9mje=s800-c-k-c0x00ffffff-no-rj",
     "profileBio": "",
     "reason": "サイト未登録の新規名義候補（響咲リオナ）のため要確認 (YouTubeの動画タイトル、概要欄の記載（Vocal：響咲リオナ）および公式チャンネル「Riona Ch. 響咲リオナ - FLOW GLOW」から、歌唱者を響咲リオナ、曲名をReverberate、オリジナル楽曲であると特定した。)"
+  },
+  {
+    "approved": false,
+    "skip": false,
+    "date": "2026-12-07",
+    "isNewArtist": true,
+    "confidence": 0.95,
+    "videoId": "AYiRs2LLUnk",
+    "videoUrl": "https://www.youtube.com/watch?v=AYiRs2LLUnk",
+    "rawVideoTitle": "ばかまじめ / 七乃羽すず・ 赤彩みあ cover【Creepy Nuts×Ayase×幾田りら】",
+    "rawChannelTitle": "七乃羽すず / Nanoha Suzu Ch. 【すずみあ】",
+    "artistName": "七乃羽すず",
+    "vocalists": [
+      "七乃羽すず",
+      "赤彩みあ"
+    ],
+    "songTitle": "ばかまじめ",
+    "songType": "cover",
+    "role": "Vtuber",
+    "groupSubRole": "",
+    "agency": "",
+    "agencyGroup": "",
+    "reading": "なのはすず あかさいみあ",
+    "kana": "な",
+    "alpha": "N",
+    "ytChannelUrl": "https://www.youtube.com/channel/UCo3zRhsnXIieauvm6c-xwkA",
+    "sub": 15600,
+    "img": "https://yt3.ggpht.com/KzR8Zh0B2A3610sIue8k1fouJVQWvRup1BKFdXOniqVuM8OiQtPxB7h8fkJT9EohxJZFz2VZRQ=s800-c-k-c0x00ffffff-no-rj",
+    "profileBio": "",
+    "reason": "コラボ参加者の一部（七乃羽すず）が既存名義と照合できないため要確認（一致済み：赤彩みあ） (動画タイトルおよび概要欄の記載から、七乃羽すずと赤彩みあによるコラボ歌唱カバー曲であると特定。)"
   }
 ]

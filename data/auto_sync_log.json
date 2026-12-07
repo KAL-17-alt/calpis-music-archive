@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-07",
+    "timestamp": "2026-12-07T02:11:43Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_c06e0ae1",
+    "artist": "初星学園",
+    "song": "アンバランス",
+    "type": "orig",
+    "confidence": 0.95,
+    "videoId": "mh3EvzdBlnE",
+    "reason": "既存名義「初星学園」と照合一致（チャンネル・動画メタデータで根拠確認済み）",
+    "status": "success"
+  },
+  {
     "date": "2026-12-06",
     "timestamp": "2026-12-06T01:59:27Z",
     "action": "hidden_by_mugen2_deletion",
