@@ -118312,219 +118312,6 @@
     }
   },
   {
-    "name": "さくらみこ",
-    "cat": 2,
-    "count": 15,
-    "reading": "さくらみこ",
-    "kana": "さ",
-    "row": "さ",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/b8EKl_i-e2dinoparyhUJEaRhInlSWwm-dZX0oIq-x1mUvQga530G_PIdutlSNkGKEAyX9aaBQ=s240-c-k-c0x00ffffff-no-rj",
-    "imgType": "youtube_official",
-    "songs": [
-      "サキミダレアッパレード♪",
-      "Sakuraful March",
-      "ファッションビート",
-      "PON-DERFUL!!!",
-      "咲き誇れアイドル",
-      "Mosh Race",
-      "ハートオンライン",
-      "花月ノ夢",
-      "アワーツリー",
-      "SUNAO",
-      "サクラカゼ",
-      "シュガーラッシュ",
-      "光になれ！",
-      "Re:flection",
-      "flower rhapsody",
-      "僕らと君のうた。"
-    ],
-    "topSongs": [
-      "サキミダレアッパレード♪",
-      "咲き誇れアイドル",
-      "Sakuraful March",
-      "ファッションビート",
-      "PON-DERFUL!!!"
-    ],
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "gF4UwqAvFOE",
-      "Vui-Eor7H2Y",
-      "bKJefYPsJdk",
-      "zP9ieFhlgcQ",
-      "9d-TpebqYfc"
-    ],
-    "topStatus": "completed_5_songs",
-    "role": "Vtuber",
-    "sub": 2310000,
-    "subBucket": "over1m",
-    "subDate": "2026-10-29",
-    "vocal": "",
-    "al": [
-      "Sakura Miko",
-      "sakuramiko",
-      "みこち",
-      "ホロライブ",
-      "hololive"
-    ],
-    "agency": "ホロライブ",
-    "agencyGroup": "ホロライブ",
-    "vocalParts": [],
-    "agencyGroupCount": 43,
-    "agencyClickable": true,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "Vtuber"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/@SakuraMiko",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/@SakuraMiko",
-    "aid": "a_3b38c4fa",
-    "sc": {
-      "サキミダレアッパレード♪": {
-        "c": [
-          "まろん(IOSYS)"
-        ],
-        "a": [
-          "まろん(IOSYS)"
-        ]
-      },
-      "Sakuraful March": {
-        "c": [
-          "本多友紀(Arte Refact)"
-        ],
-        "a": [
-          "本多友紀(Arte Refact)"
-        ]
-      },
-      "ファッションビート": {
-        "c": [
-          "ピノキオピー"
-        ],
-        "a": [
-          "ピノキオピー"
-        ]
-      },
-      "PON-DERFUL!!!": {
-        "c": [
-          "ナユタン星人"
-        ],
-        "a": [
-          "ナユタン星人"
-        ]
-      },
-      "咲き誇れアイドル": {
-        "c": [
-          "HoneyWorks"
-        ],
-        "a": [
-          "HoneyWorks"
-        ]
-      },
-      "Mosh Race": {
-        "c": [
-          "じん"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "ハートオンライン": {
-        "c": [
-          "キノシタ"
-        ],
-        "a": [
-          "キノシタ"
-        ]
-      },
-      "花月ノ夢": {
-        "c": [
-          "ゆうゆ"
-        ],
-        "a": [
-          "ゆうゆ"
-        ]
-      },
-      "アワーツリー": {
-        "c": [
-          "ハム"
-        ],
-        "a": [
-          "ハム"
-        ]
-      },
-      "SUNAO": {
-        "c": [
-          "水野良樹"
-        ],
-        "a": [
-          "中野領太",
-          "田中ユウスケ"
-        ]
-      },
-      "サクラカゼ": {
-        "c": [
-          "ハム"
-        ],
-        "a": [
-          "ハム"
-        ]
-      },
-      "シュガーラッシュ": {
-        "c": [
-          "DECO*27"
-        ],
-        "a": [
-          "tepe"
-        ]
-      },
-      "光になれ！": {
-        "c": [
-          "田淵智也"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "Re:flection": {
-        "c": [
-          "40mP"
-        ],
-        "a": [
-          "40mP"
-        ]
-      },
-      "flower rhapsody": {
-        "c": [
-          "堀江晶太"
-        ],
-        "a": [
-          "神田ジョン"
-        ]
-      },
-      "僕らと君のうた。": {
-        "c": [
-          "40mP"
-        ],
-        "a": [
-          "40mP"
-        ]
-      }
-    },
-    "mugen2HiddenSongs": [
-      "花月ノ夢"
-    ]
-  },
-  {
     "name": "月詠み",
     "cat": 2,
     "count": 15,
@@ -119094,6 +118881,220 @@
         "anime"
       ]
     }
+  },
+  {
+    "name": "さくらみこ",
+    "cat": 2,
+    "count": 14,
+    "reading": "さくらみこ",
+    "kana": "さ",
+    "row": "さ",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/b8EKl_i-e2dinoparyhUJEaRhInlSWwm-dZX0oIq-x1mUvQga530G_PIdutlSNkGKEAyX9aaBQ=s240-c-k-c0x00ffffff-no-rj",
+    "imgType": "youtube_official",
+    "songs": [
+      "サキミダレアッパレード♪",
+      "Sakuraful March",
+      "ファッションビート",
+      "PON-DERFUL!!!",
+      "咲き誇れアイドル",
+      "Mosh Race",
+      "ハートオンライン",
+      "花月ノ夢",
+      "アワーツリー",
+      "SUNAO",
+      "サクラカゼ",
+      "シュガーラッシュ",
+      "光になれ！",
+      "Re:flection",
+      "flower rhapsody",
+      "僕らと君のうた。"
+    ],
+    "topSongs": [
+      "サキミダレアッパレード♪",
+      "咲き誇れアイドル",
+      "Sakuraful March",
+      "ファッションビート",
+      "PON-DERFUL!!!"
+    ],
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "gF4UwqAvFOE",
+      "Vui-Eor7H2Y",
+      "bKJefYPsJdk",
+      "zP9ieFhlgcQ",
+      "9d-TpebqYfc"
+    ],
+    "topStatus": "completed_5_songs",
+    "role": "Vtuber",
+    "sub": 2310000,
+    "subBucket": "over1m",
+    "subDate": "2026-10-29",
+    "vocal": "",
+    "al": [
+      "Sakura Miko",
+      "sakuramiko",
+      "みこち",
+      "ホロライブ",
+      "hololive"
+    ],
+    "agency": "ホロライブ",
+    "agencyGroup": "ホロライブ",
+    "vocalParts": [],
+    "agencyGroupCount": 43,
+    "agencyClickable": true,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "Vtuber"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/@SakuraMiko",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/@SakuraMiko",
+    "aid": "a_3b38c4fa",
+    "sc": {
+      "サキミダレアッパレード♪": {
+        "c": [
+          "まろん(IOSYS)"
+        ],
+        "a": [
+          "まろん(IOSYS)"
+        ]
+      },
+      "Sakuraful March": {
+        "c": [
+          "本多友紀(Arte Refact)"
+        ],
+        "a": [
+          "本多友紀(Arte Refact)"
+        ]
+      },
+      "ファッションビート": {
+        "c": [
+          "ピノキオピー"
+        ],
+        "a": [
+          "ピノキオピー"
+        ]
+      },
+      "PON-DERFUL!!!": {
+        "c": [
+          "ナユタン星人"
+        ],
+        "a": [
+          "ナユタン星人"
+        ]
+      },
+      "咲き誇れアイドル": {
+        "c": [
+          "HoneyWorks"
+        ],
+        "a": [
+          "HoneyWorks"
+        ]
+      },
+      "Mosh Race": {
+        "c": [
+          "じん"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "ハートオンライン": {
+        "c": [
+          "キノシタ"
+        ],
+        "a": [
+          "キノシタ"
+        ]
+      },
+      "花月ノ夢": {
+        "c": [
+          "ゆうゆ"
+        ],
+        "a": [
+          "ゆうゆ"
+        ]
+      },
+      "アワーツリー": {
+        "c": [
+          "ハム"
+        ],
+        "a": [
+          "ハム"
+        ]
+      },
+      "SUNAO": {
+        "c": [
+          "水野良樹"
+        ],
+        "a": [
+          "中野領太",
+          "田中ユウスケ"
+        ]
+      },
+      "サクラカゼ": {
+        "c": [
+          "ハム"
+        ],
+        "a": [
+          "ハム"
+        ]
+      },
+      "シュガーラッシュ": {
+        "c": [
+          "DECO*27"
+        ],
+        "a": [
+          "tepe"
+        ]
+      },
+      "光になれ！": {
+        "c": [
+          "田淵智也"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "Re:flection": {
+        "c": [
+          "40mP"
+        ],
+        "a": [
+          "40mP"
+        ]
+      },
+      "flower rhapsody": {
+        "c": [
+          "堀江晶太"
+        ],
+        "a": [
+          "神田ジョン"
+        ]
+      },
+      "僕らと君のうた。": {
+        "c": [
+          "40mP"
+        ],
+        "a": [
+          "40mP"
+        ]
+      }
+    },
+    "mugen2HiddenSongs": [
+      "花月ノ夢",
+      "サキミダレアッパレード♪"
+    ]
   },
   {
     "name": "ChouCho",
