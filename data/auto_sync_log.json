@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-10",
+    "timestamp": "2026-12-10T09:09:20Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_90992207",
+    "artist": "星街すいせい",
+    "song": "だって僕は",
+    "type": "orig",
+    "confidence": 1.0,
+    "videoId": "-kJi9bWZXIk",
+    "reason": "既存名義「星街すいせい」と照合一致（チャンネル・動画メタデータで根拠確認済み）",
+    "status": "success"
+  },
+  {
     "date": "2026-12-09",
     "timestamp": "2026-12-09T05:15:36Z",
     "action": "hidden_by_mugen2_deletion",

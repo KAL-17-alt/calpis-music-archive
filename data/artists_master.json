@@ -5608,6 +5608,611 @@
     }
   },
   {
+    "name": "星街すいせい",
+    "cat": 1,
+    "count": 54,
+    "reading": "ほしまちすいせい",
+    "kana": "ほ",
+    "row": "は",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/ytc/AIdro_kLDBK5ksSvk5-XJ6S8e0kWfjy7mVl3jyUkgDeMQ7rlCpU=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "Orbital Period",
+      "もうどうなってもいいや - Movie edition -",
+      "ビーナスバグ",
+      "ビビデバ",
+      "AWAKE",
+      "ムーンライト",
+      "ジュビリー (M@STER Version)",
+      "ザイオン",
+      "ソワレ",
+      "Planetarium",
+      "Stellar Stellar",
+      "灼熱にて純情 (wii-wii-woo)",
+      "レクイエム (星街すいせい ver.)",
+      "GHOST （Still Still Stellar ver.）",
+      "みちづれ",
+      "駆けろ （Still Still Stellar ver.）",
+      "スイちゃんのメンテナンスソング",
+      "先駆者",
+      "Starry Jet",
+      "褪せたハナミドリ",
+      "デビュタントボール",
+      "7days",
+      "Damn Good Day",
+      "Newton",
+      "放送室",
+      "NEXT COLOR PLANET （Still Still Stellar ver.）",
+      "Andromeda",
+      "TEMPLATE",
+      "Je t'aime。",
+      "バイバイレイニー （Still Still Stellar ver.）",
+      "天球、彗星は夜を跨いで （Still Still Stellar ver.）",
+      "Bluerose",
+      "自分勝手Dazzling",
+      "comet",
+      "Wicked",
+      "GUM&DROP",
+      "Caramel Pain",
+      "プリマドンナ",
+      "綺麗事",
+      "彗星",
+      "星をみる少女",
+      "DEADPOOL",
+      "夜に咲く",
+      "Golden Time Rubber",
+      "繭と心",
+      "TRUE GIRL SHOW",
+      "教室に青",
+      "OUT OF FRAME",
+      "story time",
+      "GET THE CROWN",
+      "月に向かって撃て",
+      "Crazy:B「Honeycomb Summer」",
+      "ゾンビゾンビゾンビ",
+      "CapSule",
+      "だって僕は"
+    ],
+    "topSongs": [
+      "ビビデバ",
+      "Stellar Stellar",
+      "フォニイ",
+      "みちづれ",
+      "灼熱にて純情(wii-wii-woo)"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "Hoshimachi Suisei",
+      "Hosimati Suisei",
+      "Suisei Hoshimachi",
+      "hoshimachisuisei",
+      "hosimatisuisei",
+      "ホシマチスイセイ",
+      "ホロライブ"
+    ],
+    "role": "Vsinger",
+    "imgType": "youtube_official",
+    "sub": 2920000,
+    "subBucket": "over1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "x44TdvQ1OJs",
+      "a51VH9BYzZA",
+      "N029UUlH1Dc",
+      "4uqONJT6G-M",
+      "r1ZVPTCOCSQ"
+    ],
+    "subDate": "2026-10-27",
+    "agency": "ホロライブ",
+    "agencyGroup": "ホロライブ",
+    "vocalParts": [],
+    "agencyGroupCount": 43,
+    "agencyClickable": true,
+    "memberOf": [
+      "MAISONdes",
+      "Midnight Grand Orchestra"
+    ],
+    "groupSubRole": "",
+    "roles": [
+      "Vsinger"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/channel/UC5CwaMl1eIgY8h02uZw7u8A",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UC5CwaMl1eIgY8h02uZw7u8A",
+    "aid": "a_90992207",
+    "mugen2HiddenSongs": [
+      "Golden Time Rubber"
+    ],
+    "sc": {
+      "Orbital Period": {
+        "c": [
+          "古川本舗"
+        ],
+        "a": [
+          "古川本舗",
+          "和音正人"
+        ]
+      },
+      "もうどうなってもいいや - Movie edition -": {
+        "c": [
+          "Yuki Tsujimura",
+          "Naoki Itai"
+        ],
+        "a": [
+          "Naoki Itai"
+        ]
+      },
+      "ビーナスバグ": {
+        "c": [
+          "川谷絵音"
+        ],
+        "a": [
+          "川谷絵音"
+        ]
+      },
+      "ビビデバ": {
+        "c": [
+          "ツミキ"
+        ],
+        "a": [
+          "ツミキ"
+        ]
+      },
+      "AWAKE": {
+        "c": [
+          "Giga",
+          "TeddyLoid"
+        ],
+        "a": [
+          "Giga",
+          "TeddyLoid"
+        ]
+      },
+      "ムーンライト": {
+        "c": [
+          "なとり"
+        ],
+        "a": [
+          "なとり"
+        ]
+      },
+      "ジュビリー (M@STER Version)": {
+        "c": [
+          "TAKU INOUE"
+        ],
+        "a": [
+          "TAKU INOUE"
+        ]
+      },
+      "ザイオン": {
+        "c": [
+          "下村陽子"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "ソワレ": {
+        "c": [
+          "岩見陸"
+        ],
+        "a": [
+          "ナナホシ管弦楽団"
+        ]
+      },
+      "Planetarium": {
+        "c": [
+          "夏代孝明"
+        ],
+        "a": [
+          "渡辺拓也"
+        ]
+      },
+      "Stellar Stellar": {
+        "c": [
+          "TAKU INOUE"
+        ],
+        "a": [
+          "TAKU INOUE"
+        ]
+      },
+      "灼熱にて純情 (wii-wii-woo)": {
+        "c": [
+          "田淵智也"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "レクイエム (星街すいせい ver.)": {
+        "c": [
+          "Kanaria"
+        ],
+        "a": [
+          "Kanaria"
+        ]
+      },
+      "GHOST （Still Still Stellar ver.）": {
+        "c": [
+          "佐藤厚仁(Dream Monster)"
+        ],
+        "a": [
+          "佐藤厚仁(Dream Monster)"
+        ]
+      },
+      "みちづれ": {
+        "c": [
+          "Ayase"
+        ],
+        "a": [
+          "Ayase"
+        ]
+      },
+      "駆けろ （Still Still Stellar ver.）": {
+        "c": [
+          "みきとP"
+        ],
+        "a": [
+          "みきとP"
+        ]
+      },
+      "スイちゃんのメンテナンスソング": {
+        "c": [
+          "ササキトモコ"
+        ],
+        "a": [
+          "ササキトモコ"
+        ]
+      },
+      "先駆者": {
+        "c": [
+          "山内総一郎"
+        ],
+        "a": [
+          "山内総一郎"
+        ]
+      },
+      "Starry Jet": {
+        "c": [
+          "齋藤大(Hifumi,inc.)",
+          "櫻澤ヒカル(Hifumi,inc.)"
+        ],
+        "a": [
+          "齋藤大(Hifumi,inc.)",
+          "櫻澤ヒカル(Hifumi,inc.)"
+        ]
+      },
+      "褪せたハナミドリ": {
+        "c": [
+          "宮田'レフティ'リョウ"
+        ],
+        "a": [
+          "宮田'レフティ'リョウ"
+        ]
+      },
+      "デビュタントボール": {
+        "c": [
+          "にお"
+        ],
+        "a": [
+          "にお"
+        ]
+      },
+      "7days": {
+        "c": [
+          "郡陽介"
+        ],
+        "a": [
+          "郡陽介"
+        ]
+      },
+      "Damn Good Day": {
+        "c": [
+          "ポリスピカデリー"
+        ],
+        "a": [
+          "ポリスピカデリー"
+        ]
+      },
+      "Newton": {
+        "c": [
+          "じん"
+        ],
+        "a": [
+          "じん"
+        ]
+      },
+      "放送室": {
+        "c": [
+          "MI8k"
+        ],
+        "a": [
+          "MI8k"
+        ]
+      },
+      "NEXT COLOR PLANET （Still Still Stellar ver.）": {
+        "c": [
+          "酒井拓也(Arte Refact)"
+        ],
+        "a": [
+          "酒井拓也(Arte Refact)"
+        ]
+      },
+      "Andromeda": {
+        "c": [
+          "ナノウ"
+        ],
+        "a": [
+          "ナノウ"
+        ]
+      },
+      "TEMPLATE": {
+        "c": [
+          "キタニタツヤ"
+        ],
+        "a": [
+          "キタニタツヤ"
+        ]
+      },
+      "Je t'aime。": {
+        "c": [
+          "櫻澤ヒカル(Hifumi,inc.)"
+        ],
+        "a": [
+          "櫻澤ヒカル(Hifumi,inc.)"
+        ]
+      },
+      "バイバイレイニー （Still Still Stellar ver.）": {
+        "c": [
+          "堀江晶太"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "天球、彗星は夜を跨いで （Still Still Stellar ver.）": {
+        "c": [
+          "キタニタツヤ"
+        ],
+        "a": [
+          "キタニタツヤ"
+        ]
+      },
+      "Bluerose": {
+        "c": [
+          "夏代孝明"
+        ],
+        "a": [
+          "夏代孝明"
+        ]
+      },
+      "自分勝手Dazzling": {
+        "c": [
+          "酒井拓也(Arte Refact)"
+        ],
+        "a": [
+          "酒井拓也(Arte Refact)"
+        ]
+      },
+      "comet": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "Wicked": {
+        "c": [
+          "Giga"
+        ],
+        "a": [
+          "Giga"
+        ]
+      },
+      "GUM&DROP": {
+        "c": [
+          "Kyler Niko",
+          "Geek Boy Al Swettenham"
+        ],
+        "a": [
+          "Geek Boy Al Swettenham"
+        ]
+      },
+      "Caramel Pain": {
+        "c": [
+          "Deu"
+        ],
+        "a": [
+          "Deu",
+          "Hajime Taguchi"
+        ]
+      },
+      "プリマドンナ": {
+        "c": [
+          "SHOW(Digz, Inc. Group)",
+          "酒井拓也(Arte Refact)"
+        ],
+        "a": [
+          "酒井拓也(Arte Refact)"
+        ]
+      },
+      "綺麗事": {
+        "c": [
+          "星街すいせい"
+        ],
+        "a": [
+          "TAKU INOUE"
+        ]
+      },
+      "彗星": {
+        "c": [
+          "tuki."
+        ],
+        "a": [
+          "野間康介(agehasprings)",
+          "KOHD(agehasprings)"
+        ]
+      },
+      "星をみる少女": {
+        "c": [
+          "はるまきごはん"
+        ],
+        "a": [
+          "はるまきごはん"
+        ]
+      },
+      "DEADPOOL": {
+        "c": [
+          "春野"
+        ],
+        "a": [
+          "春野"
+        ]
+      },
+      "夜に咲く": {
+        "c": [
+          "sakuma.",
+          "野口大志"
+        ],
+        "a": [
+          "野口大志"
+        ]
+      },
+      "Golden Time Rubber": {
+        "c": [
+          "大橋卓弥",
+          "常田真太郎"
+        ],
+        "a": [
+          "スキマスイッチ"
+        ]
+      },
+      "繭と心": {
+        "c": [
+          "高橋諒"
+        ],
+        "a": [
+          "高橋諒"
+        ]
+      },
+      "TRUE GIRL SHOW": {
+        "c": [
+          "ケンカイヨシ"
+        ],
+        "a": [
+          "ケンカイヨシ"
+        ]
+      },
+      "教室に青": {
+        "c": [
+          "HoneyWorks"
+        ],
+        "a": [
+          "HoneyWorks",
+          "MARUMOCHI"
+        ]
+      },
+      "OUT OF FRAME": {
+        "c": [
+          "桑原聖(Arte Refact)"
+        ],
+        "a": [
+          "酒井拓也(Arte Refact)"
+        ]
+      },
+      "story time": {
+        "c": [
+          "山田高弘"
+        ],
+        "a": [
+          "齋藤真也"
+        ]
+      },
+      "GET THE CROWN": {
+        "c": [
+          "酒井拓也(Arte Refact)"
+        ],
+        "a": [
+          "酒井拓也(Arte Refact)"
+        ]
+      },
+      "月に向かって撃て": {
+        "c": [
+          "岩見陸"
+        ],
+        "a": [
+          "ナナホシ管弦楽団"
+        ]
+      },
+      "Crazy:B「Honeycomb Summer」": {
+        "c": [
+          "C.ON"
+        ],
+        "a": [
+          "C.ON"
+        ]
+      },
+      "ゾンビゾンビゾンビ": {
+        "c": [
+          "なとり"
+        ],
+        "a": [
+          "なとり"
+        ]
+      },
+      "CapSule": {
+        "c": [
+          "DECO*27"
+        ],
+        "a": [
+          "Rockwell"
+        ]
+      },
+      "フォニイ": {
+        "c": [
+          "ツミキ"
+        ],
+        "a": [
+          "ツミキ"
+        ]
+      },
+      "灼熱にて純情(wii-wii-woo)": {
+        "c": [
+          "田淵智也"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "GHOST": {
+        "c": [
+          "佐藤厚仁(Dream Monster)"
+        ],
+        "a": [
+          "佐藤厚仁(Dream Monster)"
+        ]
+      },
+      "だって僕は": {
+        "c": [
+          "TAKU INOUE"
+        ],
+        "a": [
+          "TAKU INOUE",
+          "Hironao Nagayama"
+        ]
+      }
+    }
+  },
+  {
     "name": "幸祜",
     "cat": 1,
     "count": 53,
@@ -6147,601 +6752,6 @@
         ],
         "a": [
           "Sho from MY FIRST STORY"
-        ]
-      }
-    }
-  },
-  {
-    "name": "星街すいせい",
-    "cat": 1,
-    "count": 53,
-    "reading": "ほしまちすいせい",
-    "kana": "ほ",
-    "row": "は",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/ytc/AIdro_kLDBK5ksSvk5-XJ6S8e0kWfjy7mVl3jyUkgDeMQ7rlCpU=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "Orbital Period",
-      "もうどうなってもいいや - Movie edition -",
-      "ビーナスバグ",
-      "ビビデバ",
-      "AWAKE",
-      "ムーンライト",
-      "ジュビリー (M@STER Version)",
-      "ザイオン",
-      "ソワレ",
-      "Planetarium",
-      "Stellar Stellar",
-      "灼熱にて純情 (wii-wii-woo)",
-      "レクイエム (星街すいせい ver.)",
-      "GHOST （Still Still Stellar ver.）",
-      "みちづれ",
-      "駆けろ （Still Still Stellar ver.）",
-      "スイちゃんのメンテナンスソング",
-      "先駆者",
-      "Starry Jet",
-      "褪せたハナミドリ",
-      "デビュタントボール",
-      "7days",
-      "Damn Good Day",
-      "Newton",
-      "放送室",
-      "NEXT COLOR PLANET （Still Still Stellar ver.）",
-      "Andromeda",
-      "TEMPLATE",
-      "Je t'aime。",
-      "バイバイレイニー （Still Still Stellar ver.）",
-      "天球、彗星は夜を跨いで （Still Still Stellar ver.）",
-      "Bluerose",
-      "自分勝手Dazzling",
-      "comet",
-      "Wicked",
-      "GUM&DROP",
-      "Caramel Pain",
-      "プリマドンナ",
-      "綺麗事",
-      "彗星",
-      "星をみる少女",
-      "DEADPOOL",
-      "夜に咲く",
-      "Golden Time Rubber",
-      "繭と心",
-      "TRUE GIRL SHOW",
-      "教室に青",
-      "OUT OF FRAME",
-      "story time",
-      "GET THE CROWN",
-      "月に向かって撃て",
-      "Crazy:B「Honeycomb Summer」",
-      "ゾンビゾンビゾンビ",
-      "CapSule"
-    ],
-    "topSongs": [
-      "ビビデバ",
-      "Stellar Stellar",
-      "フォニイ",
-      "みちづれ",
-      "灼熱にて純情(wii-wii-woo)"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "Hoshimachi Suisei",
-      "Hosimati Suisei",
-      "Suisei Hoshimachi",
-      "hoshimachisuisei",
-      "hosimatisuisei",
-      "ホシマチスイセイ",
-      "ホロライブ"
-    ],
-    "role": "Vsinger",
-    "imgType": "youtube_official",
-    "sub": 2920000,
-    "subBucket": "over1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "x44TdvQ1OJs",
-      "a51VH9BYzZA",
-      "N029UUlH1Dc",
-      "4uqONJT6G-M",
-      "r1ZVPTCOCSQ"
-    ],
-    "subDate": "2026-10-27",
-    "agency": "ホロライブ",
-    "agencyGroup": "ホロライブ",
-    "vocalParts": [],
-    "agencyGroupCount": 43,
-    "agencyClickable": true,
-    "memberOf": [
-      "MAISONdes",
-      "Midnight Grand Orchestra"
-    ],
-    "groupSubRole": "",
-    "roles": [
-      "Vsinger"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/channel/UC5CwaMl1eIgY8h02uZw7u8A",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UC5CwaMl1eIgY8h02uZw7u8A",
-    "aid": "a_90992207",
-    "mugen2HiddenSongs": [
-      "Golden Time Rubber"
-    ],
-    "sc": {
-      "Orbital Period": {
-        "c": [
-          "古川本舗"
-        ],
-        "a": [
-          "古川本舗",
-          "和音正人"
-        ]
-      },
-      "もうどうなってもいいや - Movie edition -": {
-        "c": [
-          "Yuki Tsujimura",
-          "Naoki Itai"
-        ],
-        "a": [
-          "Naoki Itai"
-        ]
-      },
-      "ビーナスバグ": {
-        "c": [
-          "川谷絵音"
-        ],
-        "a": [
-          "川谷絵音"
-        ]
-      },
-      "ビビデバ": {
-        "c": [
-          "ツミキ"
-        ],
-        "a": [
-          "ツミキ"
-        ]
-      },
-      "AWAKE": {
-        "c": [
-          "Giga",
-          "TeddyLoid"
-        ],
-        "a": [
-          "Giga",
-          "TeddyLoid"
-        ]
-      },
-      "ムーンライト": {
-        "c": [
-          "なとり"
-        ],
-        "a": [
-          "なとり"
-        ]
-      },
-      "ジュビリー (M@STER Version)": {
-        "c": [
-          "TAKU INOUE"
-        ],
-        "a": [
-          "TAKU INOUE"
-        ]
-      },
-      "ザイオン": {
-        "c": [
-          "下村陽子"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "ソワレ": {
-        "c": [
-          "岩見陸"
-        ],
-        "a": [
-          "ナナホシ管弦楽団"
-        ]
-      },
-      "Planetarium": {
-        "c": [
-          "夏代孝明"
-        ],
-        "a": [
-          "渡辺拓也"
-        ]
-      },
-      "Stellar Stellar": {
-        "c": [
-          "TAKU INOUE"
-        ],
-        "a": [
-          "TAKU INOUE"
-        ]
-      },
-      "灼熱にて純情 (wii-wii-woo)": {
-        "c": [
-          "田淵智也"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "レクイエム (星街すいせい ver.)": {
-        "c": [
-          "Kanaria"
-        ],
-        "a": [
-          "Kanaria"
-        ]
-      },
-      "GHOST （Still Still Stellar ver.）": {
-        "c": [
-          "佐藤厚仁(Dream Monster)"
-        ],
-        "a": [
-          "佐藤厚仁(Dream Monster)"
-        ]
-      },
-      "みちづれ": {
-        "c": [
-          "Ayase"
-        ],
-        "a": [
-          "Ayase"
-        ]
-      },
-      "駆けろ （Still Still Stellar ver.）": {
-        "c": [
-          "みきとP"
-        ],
-        "a": [
-          "みきとP"
-        ]
-      },
-      "スイちゃんのメンテナンスソング": {
-        "c": [
-          "ササキトモコ"
-        ],
-        "a": [
-          "ササキトモコ"
-        ]
-      },
-      "先駆者": {
-        "c": [
-          "山内総一郎"
-        ],
-        "a": [
-          "山内総一郎"
-        ]
-      },
-      "Starry Jet": {
-        "c": [
-          "齋藤大(Hifumi,inc.)",
-          "櫻澤ヒカル(Hifumi,inc.)"
-        ],
-        "a": [
-          "齋藤大(Hifumi,inc.)",
-          "櫻澤ヒカル(Hifumi,inc.)"
-        ]
-      },
-      "褪せたハナミドリ": {
-        "c": [
-          "宮田'レフティ'リョウ"
-        ],
-        "a": [
-          "宮田'レフティ'リョウ"
-        ]
-      },
-      "デビュタントボール": {
-        "c": [
-          "にお"
-        ],
-        "a": [
-          "にお"
-        ]
-      },
-      "7days": {
-        "c": [
-          "郡陽介"
-        ],
-        "a": [
-          "郡陽介"
-        ]
-      },
-      "Damn Good Day": {
-        "c": [
-          "ポリスピカデリー"
-        ],
-        "a": [
-          "ポリスピカデリー"
-        ]
-      },
-      "Newton": {
-        "c": [
-          "じん"
-        ],
-        "a": [
-          "じん"
-        ]
-      },
-      "放送室": {
-        "c": [
-          "MI8k"
-        ],
-        "a": [
-          "MI8k"
-        ]
-      },
-      "NEXT COLOR PLANET （Still Still Stellar ver.）": {
-        "c": [
-          "酒井拓也(Arte Refact)"
-        ],
-        "a": [
-          "酒井拓也(Arte Refact)"
-        ]
-      },
-      "Andromeda": {
-        "c": [
-          "ナノウ"
-        ],
-        "a": [
-          "ナノウ"
-        ]
-      },
-      "TEMPLATE": {
-        "c": [
-          "キタニタツヤ"
-        ],
-        "a": [
-          "キタニタツヤ"
-        ]
-      },
-      "Je t'aime。": {
-        "c": [
-          "櫻澤ヒカル(Hifumi,inc.)"
-        ],
-        "a": [
-          "櫻澤ヒカル(Hifumi,inc.)"
-        ]
-      },
-      "バイバイレイニー （Still Still Stellar ver.）": {
-        "c": [
-          "堀江晶太"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "天球、彗星は夜を跨いで （Still Still Stellar ver.）": {
-        "c": [
-          "キタニタツヤ"
-        ],
-        "a": [
-          "キタニタツヤ"
-        ]
-      },
-      "Bluerose": {
-        "c": [
-          "夏代孝明"
-        ],
-        "a": [
-          "夏代孝明"
-        ]
-      },
-      "自分勝手Dazzling": {
-        "c": [
-          "酒井拓也(Arte Refact)"
-        ],
-        "a": [
-          "酒井拓也(Arte Refact)"
-        ]
-      },
-      "comet": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "Wicked": {
-        "c": [
-          "Giga"
-        ],
-        "a": [
-          "Giga"
-        ]
-      },
-      "GUM&DROP": {
-        "c": [
-          "Kyler Niko",
-          "Geek Boy Al Swettenham"
-        ],
-        "a": [
-          "Geek Boy Al Swettenham"
-        ]
-      },
-      "Caramel Pain": {
-        "c": [
-          "Deu"
-        ],
-        "a": [
-          "Deu",
-          "Hajime Taguchi"
-        ]
-      },
-      "プリマドンナ": {
-        "c": [
-          "SHOW(Digz, Inc. Group)",
-          "酒井拓也(Arte Refact)"
-        ],
-        "a": [
-          "酒井拓也(Arte Refact)"
-        ]
-      },
-      "綺麗事": {
-        "c": [
-          "星街すいせい"
-        ],
-        "a": [
-          "TAKU INOUE"
-        ]
-      },
-      "彗星": {
-        "c": [
-          "tuki."
-        ],
-        "a": [
-          "野間康介(agehasprings)",
-          "KOHD(agehasprings)"
-        ]
-      },
-      "星をみる少女": {
-        "c": [
-          "はるまきごはん"
-        ],
-        "a": [
-          "はるまきごはん"
-        ]
-      },
-      "DEADPOOL": {
-        "c": [
-          "春野"
-        ],
-        "a": [
-          "春野"
-        ]
-      },
-      "夜に咲く": {
-        "c": [
-          "sakuma.",
-          "野口大志"
-        ],
-        "a": [
-          "野口大志"
-        ]
-      },
-      "Golden Time Rubber": {
-        "c": [
-          "大橋卓弥",
-          "常田真太郎"
-        ],
-        "a": [
-          "スキマスイッチ"
-        ]
-      },
-      "繭と心": {
-        "c": [
-          "高橋諒"
-        ],
-        "a": [
-          "高橋諒"
-        ]
-      },
-      "TRUE GIRL SHOW": {
-        "c": [
-          "ケンカイヨシ"
-        ],
-        "a": [
-          "ケンカイヨシ"
-        ]
-      },
-      "教室に青": {
-        "c": [
-          "HoneyWorks"
-        ],
-        "a": [
-          "HoneyWorks",
-          "MARUMOCHI"
-        ]
-      },
-      "OUT OF FRAME": {
-        "c": [
-          "桑原聖(Arte Refact)"
-        ],
-        "a": [
-          "酒井拓也(Arte Refact)"
-        ]
-      },
-      "story time": {
-        "c": [
-          "山田高弘"
-        ],
-        "a": [
-          "齋藤真也"
-        ]
-      },
-      "GET THE CROWN": {
-        "c": [
-          "酒井拓也(Arte Refact)"
-        ],
-        "a": [
-          "酒井拓也(Arte Refact)"
-        ]
-      },
-      "月に向かって撃て": {
-        "c": [
-          "岩見陸"
-        ],
-        "a": [
-          "ナナホシ管弦楽団"
-        ]
-      },
-      "Crazy:B「Honeycomb Summer」": {
-        "c": [
-          "C.ON"
-        ],
-        "a": [
-          "C.ON"
-        ]
-      },
-      "ゾンビゾンビゾンビ": {
-        "c": [
-          "なとり"
-        ],
-        "a": [
-          "なとり"
-        ]
-      },
-      "CapSule": {
-        "c": [
-          "DECO*27"
-        ],
-        "a": [
-          "Rockwell"
-        ]
-      },
-      "フォニイ": {
-        "c": [
-          "ツミキ"
-        ],
-        "a": [
-          "ツミキ"
-        ]
-      },
-      "灼熱にて純情(wii-wii-woo)": {
-        "c": [
-          "田淵智也"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "GHOST": {
-        "c": [
-          "佐藤厚仁(Dream Monster)"
-        ],
-        "a": [
-          "佐藤厚仁(Dream Monster)"
         ]
       }
     }
