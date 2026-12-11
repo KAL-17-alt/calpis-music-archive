@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-11",
+    "timestamp": "2026-12-11T10:45:10Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_4d4111fd",
+    "artist": "AZKi",
+    "song": "RE:iGN",
+    "type": "orig",
+    "confidence": 1.0,
+    "videoId": "z9mvEimUiKg",
+    "reason": "既存名義「AZKi」と照合一致（チャンネル・動画メタデータで根拠確認済み）",
+    "status": "success"
+  },
+  {
     "date": "2026-12-10",
     "timestamp": "2026-12-10T09:09:20Z",
     "action": "auto_added_song",

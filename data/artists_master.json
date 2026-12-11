@@ -2,7 +2,7 @@
   {
     "name": "AZKi",
     "cat": 1,
-    "count": 82,
+    "count": 83,
     "reading": "azki",
     "kana": "",
     "row": "",
@@ -91,7 +91,8 @@
       "ディーヴァフィーバー",
       "Going My Way",
       "午後8時のコーラスソング",
-      "画面の中と向こうの君へ"
+      "画面の中と向こうの君へ",
+      "RE:iGN"
     ],
     "topSongs": [
       "いのち",
@@ -840,6 +841,12 @@
         "a": [
           "Wataru Sena(SOVA)"
         ]
+      },
+      "RE:iGN": {
+        "c": [
+          "Takashige Tsukada"
+        ],
+        "a": []
       }
     }
   },
