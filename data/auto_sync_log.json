@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-12",
+    "timestamp": "2026-12-12T10:51:18Z",
+    "action": "hidden_by_mugen2_deletion",
+    "aid": "a_1e37ee7e",
+    "artist": "水槽",
+    "song": "ハルシネイション",
+    "videoIds": [
+      "rOdFCaV1K3Q"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "timestamp": "2026-12-12T10:51:18Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_2711c7fa",
+    "artist": "ねんね",
+    "song": "浮遊",
+    "type": "cover",
+    "confidence": 0.98,
+    "videoId": "quvBzebedD4",
+    "reason": "既存名義「ねんね」と照合一致（チャンネル・動画メタデータで根拠確認済み）",
+    "status": "success"
+  },
+  {
+    "date": "2026-12-12",
+    "timestamp": "2026-12-12T10:51:18Z",
+    "action": "auto_skipped_non_target",
+    "videoId": "jn6K0gED8Ds",
+    "rawVideoTitle": "結想は花となる",
+    "reason": "男性ボーカル（ウォルピスカーター）の楽曲であるためスキップ。"
+  },
+  {
+    "date": "2026-12-12",
+    "timestamp": "2026-12-12T10:51:18Z",
+    "action": "auto_skipped_non_target",
+    "videoId": "8MCbIi8dbM8",
+    "rawVideoTitle": "anemoi キャラクターソング 『Echo』試聴動画",
+    "reason": "ゲーム『anemoi』のキャラクターソングアルバムの試聴動画であり、複数キャラの歌唱が含まれるが単曲のフル歌唱動画ではないためスキップ。"
+  },
+  {
     "date": "2026-12-11",
     "timestamp": "2026-12-11T10:45:10Z",
     "action": "auto_added_song",

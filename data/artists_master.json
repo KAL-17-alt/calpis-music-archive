@@ -7891,7 +7891,7 @@
   {
     "name": "ねんね",
     "cat": 1,
-    "count": 48,
+    "count": 49,
     "reading": "ねんね",
     "kana": "ね",
     "row": "な",
@@ -7945,7 +7945,8 @@
       "ミステリーワールド",
       "輝き",
       "旅人の森",
-      "隣り合わせ"
+      "隣り合わせ",
+      "浮遊"
     ],
     "topSongs": [
       "ミライ=テレポート",
@@ -8223,6 +8224,12 @@
       "隣り合わせ": {
         "c": [
           "ねんね"
+        ],
+        "a": []
+      },
+      "浮遊": {
+        "c": [
+          "瀬名航"
         ],
         "a": []
       }
@@ -20723,288 +20730,6 @@
     }
   },
   {
-    "name": "水槽",
-    "cat": 1,
-    "count": 22,
-    "reading": "すいそう",
-    "kana": "す",
-    "row": "さ",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/fwBoQ6QK6bIBCguNyBYt8aND68lyOY0F7Hw70dRCxFihfuT-NddClHy78dYdy1r12FOgeAllnk8=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "SWITCH",
-      "心音賛歌",
-      "Bluenote",
-      "点滴",
-      "報酬系",
-      "36°C",
-      "Afterwards",
-      "カルチュラル・オートマティカ・フィーディング",
-      "Vivid at 5am",
-      "ランタノイド",
-      "ロリポップ・バレット",
-      "カンフルショット",
-      "Suicide",
-      "MONOCHROME",
-      "Introduction",
-      "README",
-      "Vacant",
-      "文学講義",
-      "CERAMIC SKIN",
-      "はやく夜へ MV [YouTube ver.]",
-      "ハルシネイション",
-      "正しさのゆくえ"
-    ],
-    "topSongs": [
-      "MONOCHROME",
-      "文学講義 (feat.相沢)",
-      "スードニム",
-      "SWITCH",
-      "点滴"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "suisoh",
-      "suisou",
-      "スイソウ"
-    ],
-    "role": "歌手",
-    "imgType": "youtube_official",
-    "sub": 212000,
-    "subBucket": "100kTo1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "PvEz-mDsQeI",
-      "xC4s0HesFx0",
-      "tb9KzEx0ZGk",
-      "5VJrxle47lk",
-      "kZgphpPdvX8"
-    ],
-    "subDate": "2026-10-27",
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "歌手"
-    ],
-    "profileBio": "水槽は、シンガー・トラックメイカーとして活動するマルチクリエイター。2020年頃よりネットミュージックシーンで本格的な活動を開始し、エレクトロニカやヒップホップ、オルタナティブR&Bを横断する緻密なトラックメイクと、クールかつ湿度を帯びたボーカルワークを融合させた独自の音楽性で高い支持を得ている。",
-    "ytChannelUrl": "https://www.youtube.com/@suisoh",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/@suisoh",
-    "aid": "a_1e37ee7e",
-    "sc": {
-      "SWITCH": {
-        "c": [
-          "水槽",
-          "Such"
-        ],
-        "a": [
-          "水槽"
-        ]
-      },
-      "心音賛歌": {
-        "c": [
-          "水槽",
-          "r-906"
-        ],
-        "a": [
-          "r-906"
-        ]
-      },
-      "Bluenote": {
-        "c": [
-          "水槽"
-        ],
-        "a": [
-          "水槽"
-        ]
-      },
-      "点滴": {
-        "c": [
-          "水槽"
-        ],
-        "a": [
-          "水槽"
-        ]
-      },
-      "報酬系": {
-        "c": [
-          "水槽",
-          "lilbesh ramko"
-        ],
-        "a": [
-          "水槽"
-        ]
-      },
-      "36°C": {
-        "c": [
-          "水槽"
-        ],
-        "a": [
-          "水槽"
-        ]
-      },
-      "Afterwards": {
-        "c": [
-          "水槽"
-        ],
-        "a": [
-          "水槽"
-        ]
-      },
-      "カルチュラル・オートマティカ・フィーディング": {
-        "c": [
-          "水槽",
-          "たなか"
-        ],
-        "a": [
-          "水槽"
-        ]
-      },
-      "Vivid at 5am": {
-        "c": [
-          "水槽",
-          "Such"
-        ],
-        "a": [
-          "水槽"
-        ]
-      },
-      "ランタノイド": {
-        "c": [
-          "水槽"
-        ],
-        "a": [
-          "水槽"
-        ]
-      },
-      "ロリポップ・バレット": {
-        "c": [
-          "水槽"
-        ],
-        "a": [
-          "水槽"
-        ]
-      },
-      "カンフルショット": {
-        "c": [
-          "水槽"
-        ],
-        "a": [
-          "水槽"
-        ]
-      },
-      "Suicide": {
-        "c": [
-          "水槽"
-        ],
-        "a": [
-          "水槽"
-        ]
-      },
-      "MONOCHROME": {
-        "c": [
-          "水槽"
-        ],
-        "a": [
-          "水槽"
-        ]
-      },
-      "Introduction": {
-        "c": [
-          "水槽"
-        ],
-        "a": [
-          "水槽"
-        ]
-      },
-      "README": {
-        "c": [
-          "水槽",
-          "TAKU INOUE"
-        ],
-        "a": [
-          "TAKU INOUE"
-        ]
-      },
-      "Vacant": {
-        "c": [
-          "水槽"
-        ],
-        "a": [
-          "水槽"
-        ]
-      },
-      "文学講義": {
-        "c": [
-          "水槽"
-        ],
-        "a": [
-          "水槽"
-        ]
-      },
-      "CERAMIC SKIN": {
-        "c": [
-          "水槽"
-        ],
-        "a": [
-          "水槽"
-        ]
-      },
-      "はやく夜へ MV [YouTube ver.]": {
-        "c": [
-          "水槽"
-        ],
-        "a": [
-          "水槽"
-        ]
-      },
-      "ハルシネイション": {
-        "c": [
-          "水槽"
-        ],
-        "a": [
-          "水槽"
-        ]
-      },
-      "文学講義 (feat.相沢)": {
-        "c": [
-          "水槽"
-        ],
-        "a": [
-          "水槽"
-        ]
-      },
-      "スードニム": {
-        "c": [
-          "水槽"
-        ],
-        "a": [
-          "水槽"
-        ]
-      },
-      "正しさのゆくえ": {
-        "c": [
-          "nyamura",
-          "takaryu",
-          "水槽"
-        ],
-        "a": []
-      }
-    }
-  },
-  {
     "name": "蓮ノ空女学院スクールアイドルクラブ",
     "cat": 1,
     "count": 22,
@@ -22345,6 +22070,291 @@
         ]
       }
     }
+  },
+  {
+    "name": "水槽",
+    "cat": 1,
+    "count": 21,
+    "reading": "すいそう",
+    "kana": "す",
+    "row": "さ",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/fwBoQ6QK6bIBCguNyBYt8aND68lyOY0F7Hw70dRCxFihfuT-NddClHy78dYdy1r12FOgeAllnk8=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "SWITCH",
+      "心音賛歌",
+      "Bluenote",
+      "点滴",
+      "報酬系",
+      "36°C",
+      "Afterwards",
+      "カルチュラル・オートマティカ・フィーディング",
+      "Vivid at 5am",
+      "ランタノイド",
+      "ロリポップ・バレット",
+      "カンフルショット",
+      "Suicide",
+      "MONOCHROME",
+      "Introduction",
+      "README",
+      "Vacant",
+      "文学講義",
+      "CERAMIC SKIN",
+      "はやく夜へ MV [YouTube ver.]",
+      "ハルシネイション",
+      "正しさのゆくえ"
+    ],
+    "topSongs": [
+      "MONOCHROME",
+      "文学講義 (feat.相沢)",
+      "スードニム",
+      "SWITCH",
+      "点滴"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "suisoh",
+      "suisou",
+      "スイソウ"
+    ],
+    "role": "歌手",
+    "imgType": "youtube_official",
+    "sub": 212000,
+    "subBucket": "100kTo1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "PvEz-mDsQeI",
+      "xC4s0HesFx0",
+      "tb9KzEx0ZGk",
+      "5VJrxle47lk",
+      "kZgphpPdvX8"
+    ],
+    "subDate": "2026-10-27",
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "歌手"
+    ],
+    "profileBio": "水槽は、シンガー・トラックメイカーとして活動するマルチクリエイター。2020年頃よりネットミュージックシーンで本格的な活動を開始し、エレクトロニカやヒップホップ、オルタナティブR&Bを横断する緻密なトラックメイクと、クールかつ湿度を帯びたボーカルワークを融合させた独自の音楽性で高い支持を得ている。",
+    "ytChannelUrl": "https://www.youtube.com/@suisoh",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/@suisoh",
+    "aid": "a_1e37ee7e",
+    "sc": {
+      "SWITCH": {
+        "c": [
+          "水槽",
+          "Such"
+        ],
+        "a": [
+          "水槽"
+        ]
+      },
+      "心音賛歌": {
+        "c": [
+          "水槽",
+          "r-906"
+        ],
+        "a": [
+          "r-906"
+        ]
+      },
+      "Bluenote": {
+        "c": [
+          "水槽"
+        ],
+        "a": [
+          "水槽"
+        ]
+      },
+      "点滴": {
+        "c": [
+          "水槽"
+        ],
+        "a": [
+          "水槽"
+        ]
+      },
+      "報酬系": {
+        "c": [
+          "水槽",
+          "lilbesh ramko"
+        ],
+        "a": [
+          "水槽"
+        ]
+      },
+      "36°C": {
+        "c": [
+          "水槽"
+        ],
+        "a": [
+          "水槽"
+        ]
+      },
+      "Afterwards": {
+        "c": [
+          "水槽"
+        ],
+        "a": [
+          "水槽"
+        ]
+      },
+      "カルチュラル・オートマティカ・フィーディング": {
+        "c": [
+          "水槽",
+          "たなか"
+        ],
+        "a": [
+          "水槽"
+        ]
+      },
+      "Vivid at 5am": {
+        "c": [
+          "水槽",
+          "Such"
+        ],
+        "a": [
+          "水槽"
+        ]
+      },
+      "ランタノイド": {
+        "c": [
+          "水槽"
+        ],
+        "a": [
+          "水槽"
+        ]
+      },
+      "ロリポップ・バレット": {
+        "c": [
+          "水槽"
+        ],
+        "a": [
+          "水槽"
+        ]
+      },
+      "カンフルショット": {
+        "c": [
+          "水槽"
+        ],
+        "a": [
+          "水槽"
+        ]
+      },
+      "Suicide": {
+        "c": [
+          "水槽"
+        ],
+        "a": [
+          "水槽"
+        ]
+      },
+      "MONOCHROME": {
+        "c": [
+          "水槽"
+        ],
+        "a": [
+          "水槽"
+        ]
+      },
+      "Introduction": {
+        "c": [
+          "水槽"
+        ],
+        "a": [
+          "水槽"
+        ]
+      },
+      "README": {
+        "c": [
+          "水槽",
+          "TAKU INOUE"
+        ],
+        "a": [
+          "TAKU INOUE"
+        ]
+      },
+      "Vacant": {
+        "c": [
+          "水槽"
+        ],
+        "a": [
+          "水槽"
+        ]
+      },
+      "文学講義": {
+        "c": [
+          "水槽"
+        ],
+        "a": [
+          "水槽"
+        ]
+      },
+      "CERAMIC SKIN": {
+        "c": [
+          "水槽"
+        ],
+        "a": [
+          "水槽"
+        ]
+      },
+      "はやく夜へ MV [YouTube ver.]": {
+        "c": [
+          "水槽"
+        ],
+        "a": [
+          "水槽"
+        ]
+      },
+      "ハルシネイション": {
+        "c": [
+          "水槽"
+        ],
+        "a": [
+          "水槽"
+        ]
+      },
+      "文学講義 (feat.相沢)": {
+        "c": [
+          "水槽"
+        ],
+        "a": [
+          "水槽"
+        ]
+      },
+      "スードニム": {
+        "c": [
+          "水槽"
+        ],
+        "a": [
+          "水槽"
+        ]
+      },
+      "正しさのゆくえ": {
+        "c": [
+          "nyamura",
+          "takaryu",
+          "水槽"
+        ],
+        "a": []
+      }
+    },
+    "mugen2HiddenSongs": [
+      "ハルシネイション"
+    ]
   },
   {
     "name": "鷹嶺ルイ",
