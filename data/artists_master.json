@@ -38042,6 +38042,183 @@
     }
   },
   {
+    "name": "HIMEHINA",
+    "cat": 1,
+    "count": 11,
+    "reading": "ひめひな",
+    "kana": "ひ",
+    "row": "は",
+    "alpha": "H",
+    "img": "https://yt3.googleusercontent.com/nPHRhyl-fq_XwruRR5btA8_lafZKoc86TZBBDx6XjiclwI1qU51ejBG_wwj69CdWKyDyDmLM=s900-c-k-c0x00ffffff-no-rj",
+    "imgType": "youtube_official",
+    "songs": [
+      "LADY CRAZY",
+      "アスノヨゾラ哨戒班",
+      "Mr.VIRTUALIZER",
+      "フリコドウル",
+      "うたかたよいかないで (Message-In)",
+      "ヒビカセ",
+      "愛包ダンスホール",
+      "魂にひそむ",
+      "Lemonade",
+      "流れ行く命",
+      "VAMPY"
+    ],
+    "topSongs": [
+      "愛包ダンスホール",
+      "LADY CRAZY",
+      "ヒトガタ",
+      "アスノヨゾラ哨戒班",
+      "Mr.VIRTUALIZER"
+    ],
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "bnofYmfKLeo",
+      "WTBycStPfJM",
+      "",
+      "",
+      ""
+    ],
+    "topStatus": "completed_5_songs",
+    "role": "Vsinger",
+    "sub": 1140000,
+    "subBucket": "over1m",
+    "subDate": "2026-10-29",
+    "vocal": "田中ヒメ・鈴木ヒナ",
+    "al": [
+      "Studio LaRa"
+    ],
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [
+      {
+        "text": "田中ヒメ",
+        "target": "田中ヒメ"
+      },
+      {
+        "text": "・鈴木ヒナ",
+        "target": null
+      }
+    ],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "Vsinger"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/@HIMEHINA",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/@HIMEHINA",
+    "aid": "a_772543f7",
+    "sc": {
+      "LADY CRAZY": {
+        "c": [
+          "Gohgo"
+        ],
+        "a": [
+          "Gohgo"
+        ]
+      },
+      "アスノヨゾラ哨戒班": {
+        "c": [
+          "Orangestar"
+        ],
+        "a": [
+          "Orangestar"
+        ]
+      },
+      "Mr.VIRTUALIZER": {
+        "c": [
+          "Gohgo"
+        ],
+        "a": [
+          "Gohgo"
+        ]
+      },
+      "フリコドウル": {
+        "c": [
+          "Gohgo"
+        ],
+        "a": [
+          "Gohgo"
+        ]
+      },
+      "うたかたよいかないで (Message-In)": {
+        "c": [
+          "Gohgo"
+        ],
+        "a": [
+          "Gohgo"
+        ]
+      },
+      "ヒビカセ": {
+        "c": [
+          "Giga"
+        ],
+        "a": [
+          "Giga"
+        ]
+      },
+      "愛包ダンスホール": {
+        "c": [
+          "Gohgo"
+        ],
+        "a": [
+          "南田健吾"
+        ]
+      },
+      "魂にひそむ": {
+        "c": [
+          "Gohgo"
+        ],
+        "a": [
+          "Gohgo"
+        ]
+      },
+      "Lemonade": {
+        "c": [
+          "Gohgo"
+        ],
+        "a": [
+          "Gohgo"
+        ]
+      },
+      "流れ行く命": {
+        "c": [
+          "Gohgo"
+        ],
+        "a": [
+          "Gohgo"
+        ]
+      },
+      "ヒトガタ": {
+        "c": [
+          "Gohgo"
+        ],
+        "a": [
+          "南田健吾"
+        ]
+      },
+      "VAMPY": {
+        "c": [
+          "Hidehiro Kawai"
+        ],
+        "a": [
+          "Hidehiro Kawai"
+        ]
+      }
+    }
+  },
+  {
     "name": "米倉千尋",
     "cat": 1,
     "count": 11,
@@ -40161,174 +40338,6 @@
     }
   },
   {
-    "name": "HIMEHINA",
-    "cat": 1,
-    "count": 10,
-    "reading": "ひめひな",
-    "kana": "ひ",
-    "row": "は",
-    "alpha": "H",
-    "img": "https://yt3.googleusercontent.com/nPHRhyl-fq_XwruRR5btA8_lafZKoc86TZBBDx6XjiclwI1qU51ejBG_wwj69CdWKyDyDmLM=s900-c-k-c0x00ffffff-no-rj",
-    "imgType": "youtube_official",
-    "songs": [
-      "LADY CRAZY",
-      "アスノヨゾラ哨戒班",
-      "Mr.VIRTUALIZER",
-      "フリコドウル",
-      "うたかたよいかないで (Message-In)",
-      "ヒビカセ",
-      "愛包ダンスホール",
-      "魂にひそむ",
-      "Lemonade",
-      "流れ行く命"
-    ],
-    "topSongs": [
-      "愛包ダンスホール",
-      "LADY CRAZY",
-      "ヒトガタ",
-      "アスノヨゾラ哨戒班",
-      "Mr.VIRTUALIZER"
-    ],
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "bnofYmfKLeo",
-      "WTBycStPfJM",
-      "",
-      "",
-      ""
-    ],
-    "topStatus": "completed_5_songs",
-    "role": "Vsinger",
-    "sub": 1140000,
-    "subBucket": "over1m",
-    "subDate": "2026-10-29",
-    "vocal": "田中ヒメ・鈴木ヒナ",
-    "al": [
-      "Studio LaRa"
-    ],
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [
-      {
-        "text": "田中ヒメ",
-        "target": "田中ヒメ"
-      },
-      {
-        "text": "・鈴木ヒナ",
-        "target": null
-      }
-    ],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "Vsinger"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/@HIMEHINA",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/@HIMEHINA",
-    "aid": "a_772543f7",
-    "sc": {
-      "LADY CRAZY": {
-        "c": [
-          "Gohgo"
-        ],
-        "a": [
-          "Gohgo"
-        ]
-      },
-      "アスノヨゾラ哨戒班": {
-        "c": [
-          "Orangestar"
-        ],
-        "a": [
-          "Orangestar"
-        ]
-      },
-      "Mr.VIRTUALIZER": {
-        "c": [
-          "Gohgo"
-        ],
-        "a": [
-          "Gohgo"
-        ]
-      },
-      "フリコドウル": {
-        "c": [
-          "Gohgo"
-        ],
-        "a": [
-          "Gohgo"
-        ]
-      },
-      "うたかたよいかないで (Message-In)": {
-        "c": [
-          "Gohgo"
-        ],
-        "a": [
-          "Gohgo"
-        ]
-      },
-      "ヒビカセ": {
-        "c": [
-          "Giga"
-        ],
-        "a": [
-          "Giga"
-        ]
-      },
-      "愛包ダンスホール": {
-        "c": [
-          "Gohgo"
-        ],
-        "a": [
-          "南田健吾"
-        ]
-      },
-      "魂にひそむ": {
-        "c": [
-          "Gohgo"
-        ],
-        "a": [
-          "Gohgo"
-        ]
-      },
-      "Lemonade": {
-        "c": [
-          "Gohgo"
-        ],
-        "a": [
-          "Gohgo"
-        ]
-      },
-      "流れ行く命": {
-        "c": [
-          "Gohgo"
-        ],
-        "a": [
-          "Gohgo"
-        ]
-      },
-      "ヒトガタ": {
-        "c": [
-          "Gohgo"
-        ],
-        "a": [
-          "南田健吾"
-        ]
-      }
-    }
-  },
-  {
     "name": "町田ちま",
     "cat": 1,
     "count": 10,
@@ -42027,168 +42036,6 @@
         ],
         "a": [
           "すりぃ"
-        ]
-      }
-    }
-  },
-  {
-    "name": "風真いろは",
-    "cat": 1,
-    "count": 9,
-    "reading": "かざまいろは",
-    "kana": "か",
-    "row": "か",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/gq-oA6rRB25b8hLDHhsLqcU1ZSmuuEtIDQabDoaZV1NS-rwAzOit4RdQHz5Afh3mN4FwYnPIPg=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "風を仰ぎし麗容な",
-      "ハードモード",
-      "風向きエントロピー",
-      "いろはすてっぷ！",
-      "Dreamy Sky",
-      "Dream Shower",
-      "ドリームキャッチピュアいろは！",
-      "ホントノワタシ",
-      "君にしか読めない手紙"
-    ],
-    "topSongs": [
-      "いろはすてっぷ!",
-      "風を仰ぎし麗容な",
-      "魔法少女まじかる☆ござる",
-      "ハードモード",
-      "風向きエントロピー"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "Iroha Kazama",
-      "Kazama Iroha",
-      "kazamairoha",
-      "カザマイロハ",
-      "ホロライブ"
-    ],
-    "role": "Vtuber",
-    "imgType": "youtube_official",
-    "sub": 1150000,
-    "subBucket": "over1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "LO8TO2kdftE",
-      "er-8qqxSpiE",
-      "0djtKywzvsw",
-      "ibQgoUhw5vs",
-      "fDiqCHyUmvE"
-    ],
-    "subDate": "2026-10-27",
-    "agency": "ホロライブ",
-    "agencyGroup": "ホロライブ",
-    "vocalParts": [],
-    "agencyGroupCount": 43,
-    "agencyClickable": true,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "Vtuber"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/channel/UC_vMYWcDjmfdpH6r4TTn1MQ",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UC_vMYWcDjmfdpH6r4TTn1MQ",
-    "aid": "a_02d24e1c",
-    "sc": {
-      "風を仰ぎし麗容な": {
-        "c": [
-          "牛肉",
-          "雄之助"
-        ],
-        "a": [
-          "雄之助"
-        ]
-      },
-      "ハードモード": {
-        "c": [
-          "みきとP"
-        ],
-        "a": [
-          "みきとP"
-        ]
-      },
-      "風向きエントロピー": {
-        "c": [
-          "まふまふ"
-        ],
-        "a": [
-          "まふまふ"
-        ]
-      },
-      "いろはすてっぷ！": {
-        "c": [
-          "40mP"
-        ],
-        "a": [
-          "40mP"
-        ]
-      },
-      "Dreamy Sky": {
-        "c": [
-          "本多友紀(Arte Refact)"
-        ],
-        "a": [
-          "本多友紀(Arte Refact)"
-        ]
-      },
-      "Dream Shower": {
-        "c": [
-          "ハム"
-        ],
-        "a": [
-          "ハム"
-        ]
-      },
-      "ドリームキャッチピュアいろは！": {
-        "c": [
-          "キノシタ"
-        ],
-        "a": [
-          "キノシタ"
-        ]
-      },
-      "ホントノワタシ": {
-        "c": [
-          "傘村トータ"
-        ],
-        "a": [
-          "傘村トータ"
-        ]
-      },
-      "君にしか読めない手紙": {
-        "c": [
-          "40mP"
-        ],
-        "a": [
-          "40mP"
-        ]
-      },
-      "いろはすてっぷ!": {
-        "c": [
-          "40mP"
-        ],
-        "a": [
-          "40mP"
-        ]
-      },
-      "魔法少女まじかる☆ござる": {
-        "c": [
-          "まろん(IOSYS)"
-        ],
-        "a": [
-          "まろん(IOSYS)"
         ]
       }
     }
@@ -45452,6 +45299,171 @@
         ]
       }
     }
+  },
+  {
+    "name": "風真いろは",
+    "cat": 1,
+    "count": 8,
+    "reading": "かざまいろは",
+    "kana": "か",
+    "row": "か",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/gq-oA6rRB25b8hLDHhsLqcU1ZSmuuEtIDQabDoaZV1NS-rwAzOit4RdQHz5Afh3mN4FwYnPIPg=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "風を仰ぎし麗容な",
+      "ハードモード",
+      "風向きエントロピー",
+      "いろはすてっぷ！",
+      "Dreamy Sky",
+      "Dream Shower",
+      "ドリームキャッチピュアいろは！",
+      "ホントノワタシ",
+      "君にしか読めない手紙"
+    ],
+    "topSongs": [
+      "いろはすてっぷ!",
+      "風を仰ぎし麗容な",
+      "魔法少女まじかる☆ござる",
+      "ハードモード",
+      "風向きエントロピー"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "Iroha Kazama",
+      "Kazama Iroha",
+      "kazamairoha",
+      "カザマイロハ",
+      "ホロライブ"
+    ],
+    "role": "Vtuber",
+    "imgType": "youtube_official",
+    "sub": 1150000,
+    "subBucket": "over1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "LO8TO2kdftE",
+      "er-8qqxSpiE",
+      "0djtKywzvsw",
+      "ibQgoUhw5vs",
+      "fDiqCHyUmvE"
+    ],
+    "subDate": "2026-10-27",
+    "agency": "ホロライブ",
+    "agencyGroup": "ホロライブ",
+    "vocalParts": [],
+    "agencyGroupCount": 43,
+    "agencyClickable": true,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "Vtuber"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/channel/UC_vMYWcDjmfdpH6r4TTn1MQ",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UC_vMYWcDjmfdpH6r4TTn1MQ",
+    "aid": "a_02d24e1c",
+    "sc": {
+      "風を仰ぎし麗容な": {
+        "c": [
+          "牛肉",
+          "雄之助"
+        ],
+        "a": [
+          "雄之助"
+        ]
+      },
+      "ハードモード": {
+        "c": [
+          "みきとP"
+        ],
+        "a": [
+          "みきとP"
+        ]
+      },
+      "風向きエントロピー": {
+        "c": [
+          "まふまふ"
+        ],
+        "a": [
+          "まふまふ"
+        ]
+      },
+      "いろはすてっぷ！": {
+        "c": [
+          "40mP"
+        ],
+        "a": [
+          "40mP"
+        ]
+      },
+      "Dreamy Sky": {
+        "c": [
+          "本多友紀(Arte Refact)"
+        ],
+        "a": [
+          "本多友紀(Arte Refact)"
+        ]
+      },
+      "Dream Shower": {
+        "c": [
+          "ハム"
+        ],
+        "a": [
+          "ハム"
+        ]
+      },
+      "ドリームキャッチピュアいろは！": {
+        "c": [
+          "キノシタ"
+        ],
+        "a": [
+          "キノシタ"
+        ]
+      },
+      "ホントノワタシ": {
+        "c": [
+          "傘村トータ"
+        ],
+        "a": [
+          "傘村トータ"
+        ]
+      },
+      "君にしか読めない手紙": {
+        "c": [
+          "40mP"
+        ],
+        "a": [
+          "40mP"
+        ]
+      },
+      "いろはすてっぷ!": {
+        "c": [
+          "40mP"
+        ],
+        "a": [
+          "40mP"
+        ]
+      },
+      "魔法少女まじかる☆ござる": {
+        "c": [
+          "まろん(IOSYS)"
+        ],
+        "a": [
+          "まろん(IOSYS)"
+        ]
+      }
+    },
+    "mugen2HiddenSongs": [
+      "ドリームキャッチピュアいろは！"
+    ]
   },
   {
     "name": "綺沙良",
@@ -51124,136 +51136,6 @@
     }
   },
   {
-    "name": "百鬼あやめ",
-    "cat": 1,
-    "count": 7,
-    "reading": "なきりあやめ",
-    "kana": "な",
-    "row": "な",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/3CeLWGYb6cLUywTJzNt-UpITviNxeGNvtjhIqbV-AIybCqCoFw9onWtg91bjwpqvfEP9mfqIR4Q=s900-c-k-c0x00ffffff-no-rj",
-    "imgType": "youtube_official",
-    "songs": [
-      "花吹雪",
-      "宵の余、良い！",
-      "夢花火",
-      "かわ世",
-      "melting",
-      "万歳☆満開",
-      "Sparklers (ヤマトファンタジアver.)"
-    ],
-    "topSongs": [
-      "花吹雪",
-      "宵の余、良い！",
-      "夢花火",
-      "かわ世",
-      "melting"
-    ],
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "ECkxzFgbJqQ",
-      "irMD1KMIYE4",
-      "knUQo3oewfc",
-      "cPzSJiGR6aA",
-      "GDCq9cNnk50"
-    ],
-    "topStatus": "completed_5_songs",
-    "role": "Vtuber",
-    "sub": 1720000,
-    "subBucket": "over1m",
-    "subDate": "2026-10-29",
-    "vocal": "",
-    "al": [
-      "ホロライブ"
-    ],
-    "agency": "ホロライブ",
-    "agencyGroup": "ホロライブ",
-    "vocalParts": [],
-    "agencyGroupCount": 43,
-    "agencyClickable": true,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "Vtuber"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/@NakiriAyame",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/@NakiriAyame",
-    "aid": "a_d5812f2c",
-    "sc": {
-      "花吹雪": {
-        "c": [
-          "本多友紀(Arte Refact)"
-        ],
-        "a": [
-          "脇眞富(Arte Refact)"
-        ]
-      },
-      "宵の余、良い！": {
-        "c": [
-          "烏屋茶房"
-        ],
-        "a": [
-          "烏屋茶房"
-        ]
-      },
-      "夢花火": {
-        "c": [
-          "HaTo"
-        ],
-        "a": [
-          "HaTo"
-        ]
-      },
-      "かわ世": {
-        "c": [
-          "Medansy"
-        ],
-        "a": [
-          "Medansy"
-        ]
-      },
-      "melting": {
-        "c": [
-          "渡辺翔"
-        ],
-        "a": [
-          "星銀乃丈"
-        ]
-      },
-      "万歳☆満開": {
-        "c": [
-          "まろん(IOSYS)"
-        ],
-        "a": [
-          "まろん(IOSYS)"
-        ]
-      },
-      "Sparklers (ヤマトファンタジアver.)": {
-        "c": [
-          "石倉誉之",
-          "YAS"
-        ],
-        "a": [
-          "YAS"
-        ]
-      }
-    },
-    "songOrigCats": {
-      "melting": [
-        "other"
-      ]
-    }
-  },
-  {
     "name": "ベイビーレイズJAPAN",
     "cat": 1,
     "count": 7,
@@ -55333,6 +55215,139 @@
     }
   },
   {
+    "name": "百鬼あやめ",
+    "cat": 1,
+    "count": 6,
+    "reading": "なきりあやめ",
+    "kana": "な",
+    "row": "な",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/3CeLWGYb6cLUywTJzNt-UpITviNxeGNvtjhIqbV-AIybCqCoFw9onWtg91bjwpqvfEP9mfqIR4Q=s900-c-k-c0x00ffffff-no-rj",
+    "imgType": "youtube_official",
+    "songs": [
+      "花吹雪",
+      "宵の余、良い！",
+      "夢花火",
+      "かわ世",
+      "melting",
+      "万歳☆満開",
+      "Sparklers (ヤマトファンタジアver.)"
+    ],
+    "topSongs": [
+      "花吹雪",
+      "宵の余、良い！",
+      "夢花火",
+      "かわ世",
+      "melting"
+    ],
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "ECkxzFgbJqQ",
+      "irMD1KMIYE4",
+      "knUQo3oewfc",
+      "cPzSJiGR6aA",
+      "GDCq9cNnk50"
+    ],
+    "topStatus": "completed_5_songs",
+    "role": "Vtuber",
+    "sub": 1720000,
+    "subBucket": "over1m",
+    "subDate": "2026-10-29",
+    "vocal": "",
+    "al": [
+      "ホロライブ"
+    ],
+    "agency": "ホロライブ",
+    "agencyGroup": "ホロライブ",
+    "vocalParts": [],
+    "agencyGroupCount": 43,
+    "agencyClickable": true,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "Vtuber"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/@NakiriAyame",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/@NakiriAyame",
+    "aid": "a_d5812f2c",
+    "sc": {
+      "花吹雪": {
+        "c": [
+          "本多友紀(Arte Refact)"
+        ],
+        "a": [
+          "脇眞富(Arte Refact)"
+        ]
+      },
+      "宵の余、良い！": {
+        "c": [
+          "烏屋茶房"
+        ],
+        "a": [
+          "烏屋茶房"
+        ]
+      },
+      "夢花火": {
+        "c": [
+          "HaTo"
+        ],
+        "a": [
+          "HaTo"
+        ]
+      },
+      "かわ世": {
+        "c": [
+          "Medansy"
+        ],
+        "a": [
+          "Medansy"
+        ]
+      },
+      "melting": {
+        "c": [
+          "渡辺翔"
+        ],
+        "a": [
+          "星銀乃丈"
+        ]
+      },
+      "万歳☆満開": {
+        "c": [
+          "まろん(IOSYS)"
+        ],
+        "a": [
+          "まろん(IOSYS)"
+        ]
+      },
+      "Sparklers (ヤマトファンタジアver.)": {
+        "c": [
+          "石倉誉之",
+          "YAS"
+        ],
+        "a": [
+          "YAS"
+        ]
+      }
+    },
+    "songOrigCats": {
+      "melting": [
+        "other"
+      ]
+    },
+    "mugen2HiddenSongs": [
+      "かわ世"
+    ]
+  },
+  {
     "name": "凪乃ましろ",
     "cat": 1,
     "count": 6,
@@ -57456,150 +57471,6 @@
           "Sho-P"
         ]
       }
-    }
-  },
-  {
-    "name": "Melody",
-    "cat": 1,
-    "count": 5,
-    "reading": "melody",
-    "kana": "",
-    "row": "",
-    "alpha": "M",
-    "img": "https://i.ytimg.com/vi/oH-SQSoYsxA/hqdefault.jpg",
-    "songs": [
-      "唇がふれあえば",
-      "世界中の微笑み集めてもかなわない",
-      "You are only my love",
-      "GET LOVE",
-      "Oh Please!",
-      "Cherish"
-    ],
-    "topSongs": [
-      "唇がふれあえば",
-      "世界中の微笑み集めてもかなわない",
-      "You are only my love",
-      "GET LOVE",
-      "Oh Please!"
-    ],
-    "topStatus": "completed_5_songs",
-    "role": "音楽グループ",
-    "imgType": "youtube_official",
-    "sub": null,
-    "subBucket": "unknown",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "",
-      "",
-      "",
-      "",
-      ""
-    ],
-    "subDate": "",
-    "vocal": "田中有紀美・望月まゆ・若杉南",
-    "al": [
-      "田中有紀美・望月まゆ・若杉南"
-    ],
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [
-      {
-        "text": "田中有紀美",
-        "target": null
-      },
-      {
-        "text": "・",
-        "target": null
-      },
-      {
-        "text": "望月まゆ",
-        "target": null
-      },
-      {
-        "text": "・",
-        "target": null
-      },
-      {
-        "text": "若杉南",
-        "target": null
-      }
-    ],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "音楽グループ(その他)",
-    "roles": [
-      "音楽グループ"
-    ],
-    "profileBio": "田中有紀・若井友希・プリズムアイドル研究生（山北早紀・澁谷梓希・芹澤優・茜屋日海夏・久保田未夢）らによる音楽ユニット、および90年代ガールズポップグループとして知られる名義。アーカイブ収録曲『ときめきトキメキ』『Step by Step』など、華やかなコーラスワークと弾けるようなポップサウンドで聴き手を明るく彩る。",
-    "ytChannelUrl": "",
-    "ytChannelLabel": "",
-    "ytChannelType": "",
-    "youtubeChannelUrl": "",
-    "aid": "a_448d5097",
-    "mugen2HiddenSongs": [
-      "唇がふれあえば"
-    ],
-    "sc": {
-      "唇がふれあえば": {
-        "c": [
-          "鈴木Daichi秀行"
-        ],
-        "a": [
-          "鈴木Daichi秀行"
-        ]
-      },
-      "世界中の微笑み集めてもかなわない": {
-        "c": [
-          "都倉俊一"
-        ],
-        "a": [
-          "都倉俊一"
-        ]
-      },
-      "You are only my love": {
-        "c": [
-          "大森俊之"
-        ],
-        "a": [
-          "大森俊之"
-        ]
-      },
-      "GET LOVE": {
-        "c": [
-          "タケカワユキヒデ"
-        ],
-        "a": [
-          "タケカワユキヒデ"
-        ]
-      },
-      "Oh Please!": {
-        "c": [
-          "タケカワユキヒデ"
-        ],
-        "a": [
-          "タケカワユキヒデ"
-        ]
-      },
-      "Cherish": {
-        "c": [
-          "羽田一郎"
-        ],
-        "a": [
-          "鈴木雅也"
-        ]
-      }
-    },
-    "songOrigCats": {
-      "Cherish": [
-        "other"
-      ]
     }
   },
   {
@@ -61723,6 +61594,151 @@
           "大久保薫"
         ]
       }
+    }
+  },
+  {
+    "name": "Melody",
+    "cat": 1,
+    "count": 4,
+    "reading": "melody",
+    "kana": "",
+    "row": "",
+    "alpha": "M",
+    "img": "https://i.ytimg.com/vi/oH-SQSoYsxA/hqdefault.jpg",
+    "songs": [
+      "唇がふれあえば",
+      "世界中の微笑み集めてもかなわない",
+      "You are only my love",
+      "GET LOVE",
+      "Oh Please!",
+      "Cherish"
+    ],
+    "topSongs": [
+      "唇がふれあえば",
+      "世界中の微笑み集めてもかなわない",
+      "You are only my love",
+      "GET LOVE",
+      "Oh Please!"
+    ],
+    "topStatus": "completed_5_songs",
+    "role": "音楽グループ",
+    "imgType": "youtube_official",
+    "sub": null,
+    "subBucket": "unknown",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "subDate": "",
+    "vocal": "田中有紀美・望月まゆ・若杉南",
+    "al": [
+      "田中有紀美・望月まゆ・若杉南"
+    ],
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [
+      {
+        "text": "田中有紀美",
+        "target": null
+      },
+      {
+        "text": "・",
+        "target": null
+      },
+      {
+        "text": "望月まゆ",
+        "target": null
+      },
+      {
+        "text": "・",
+        "target": null
+      },
+      {
+        "text": "若杉南",
+        "target": null
+      }
+    ],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "音楽グループ(その他)",
+    "roles": [
+      "音楽グループ"
+    ],
+    "profileBio": "田中有紀・若井友希・プリズムアイドル研究生（山北早紀・澁谷梓希・芹澤優・茜屋日海夏・久保田未夢）らによる音楽ユニット、および90年代ガールズポップグループとして知られる名義。アーカイブ収録曲『ときめきトキメキ』『Step by Step』など、華やかなコーラスワークと弾けるようなポップサウンドで聴き手を明るく彩る。",
+    "ytChannelUrl": "",
+    "ytChannelLabel": "",
+    "ytChannelType": "",
+    "youtubeChannelUrl": "",
+    "aid": "a_448d5097",
+    "mugen2HiddenSongs": [
+      "唇がふれあえば",
+      "Cherish"
+    ],
+    "sc": {
+      "唇がふれあえば": {
+        "c": [
+          "鈴木Daichi秀行"
+        ],
+        "a": [
+          "鈴木Daichi秀行"
+        ]
+      },
+      "世界中の微笑み集めてもかなわない": {
+        "c": [
+          "都倉俊一"
+        ],
+        "a": [
+          "都倉俊一"
+        ]
+      },
+      "You are only my love": {
+        "c": [
+          "大森俊之"
+        ],
+        "a": [
+          "大森俊之"
+        ]
+      },
+      "GET LOVE": {
+        "c": [
+          "タケカワユキヒデ"
+        ],
+        "a": [
+          "タケカワユキヒデ"
+        ]
+      },
+      "Oh Please!": {
+        "c": [
+          "タケカワユキヒデ"
+        ],
+        "a": [
+          "タケカワユキヒデ"
+        ]
+      },
+      "Cherish": {
+        "c": [
+          "羽田一郎"
+        ],
+        "a": [
+          "鈴木雅也"
+        ]
+      }
+    },
+    "songOrigCats": {
+      "Cherish": [
+        "other"
+      ]
     }
   },
   {
@@ -70175,113 +70191,6 @@
     }
   },
   {
-    "name": "鈴花いのり",
-    "cat": 1,
-    "count": 3,
-    "reading": "すずはないのり",
-    "kana": "す",
-    "row": "さ",
-    "alpha": "",
-    "img": "https://i.ytimg.com/vi/31i7VIJKWQk/hqdefault.jpg",
-    "imgType": "youtube_official",
-    "songs": [
-      "ハッピーミルフィーユ",
-      "caramel ribbon cursetard",
-      "メルティランドナイトメア",
-      "いつも二人がいいね"
-    ],
-    "topSongs": [
-      "メルティランドナイトメア",
-      "caramel ribbon cursetard",
-      "いつも二人がいいね",
-      "ハッピーミルフィーユ",
-      "Fantastic future"
-    ],
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "31i7VIJKWQk",
-      "zdtrZxstjSE",
-      "Pmr0hEQv0oE",
-      "CZPneEzlhFE",
-      "CL8DXRw6HNQ"
-    ],
-    "topStatus": "completed_5_songs",
-    "role": "Vsinger",
-    "sub": 11800,
-    "subBucket": "10kTo100k",
-    "subDate": "2026-10-29",
-    "vocal": "",
-    "al": [
-      "Suzuhana Inori",
-      "suzuhanainori",
-      "Re:AcT"
-    ],
-    "agency": "Re:AcT",
-    "agencyGroup": "Re:AcT",
-    "vocalParts": [],
-    "agencyGroupCount": 11,
-    "agencyClickable": true,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "Vsinger"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/channel/UCoY9O-RYuBYHNf41pgQHCnw",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UCoY9O-RYuBYHNf41pgQHCnw",
-    "aid": "a_75d4f1a4",
-    "mugen2HiddenSongs": [
-      "caramel ribbon cursetard"
-    ],
-    "sc": {
-      "ハッピーミルフィーユ": {
-        "c": [
-          "岩見陸"
-        ],
-        "a": [
-          "ナナホシ管弦楽団"
-        ]
-      },
-      "caramel ribbon cursetard": {
-        "c": [
-          "ミト"
-        ],
-        "a": []
-      },
-      "メルティランドナイトメア": {
-        "c": [
-          "はるまきごはん"
-        ],
-        "a": [
-          "はるまきごはん"
-        ]
-      },
-      "いつも二人がいいね": {
-        "c": [
-          "斎藤仁久",
-          "小高光太郎"
-        ],
-        "a": []
-      },
-      "Fantastic future": {
-        "c": [
-          "太田雅友"
-        ],
-        "a": [
-          "太田雅友"
-        ]
-      }
-    }
-  },
-  {
     "name": "鈴湯",
     "cat": 1,
     "count": 3,
@@ -77910,6 +77819,114 @@
         ],
         "a": [
           "40mP"
+        ]
+      }
+    }
+  },
+  {
+    "name": "鈴花いのり",
+    "cat": 1,
+    "count": 2,
+    "reading": "すずはないのり",
+    "kana": "す",
+    "row": "さ",
+    "alpha": "",
+    "img": "https://i.ytimg.com/vi/31i7VIJKWQk/hqdefault.jpg",
+    "imgType": "youtube_official",
+    "songs": [
+      "ハッピーミルフィーユ",
+      "caramel ribbon cursetard",
+      "メルティランドナイトメア",
+      "いつも二人がいいね"
+    ],
+    "topSongs": [
+      "メルティランドナイトメア",
+      "caramel ribbon cursetard",
+      "いつも二人がいいね",
+      "ハッピーミルフィーユ",
+      "Fantastic future"
+    ],
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "31i7VIJKWQk",
+      "zdtrZxstjSE",
+      "Pmr0hEQv0oE",
+      "CZPneEzlhFE",
+      "CL8DXRw6HNQ"
+    ],
+    "topStatus": "completed_5_songs",
+    "role": "Vsinger",
+    "sub": 11800,
+    "subBucket": "10kTo100k",
+    "subDate": "2026-10-29",
+    "vocal": "",
+    "al": [
+      "Suzuhana Inori",
+      "suzuhanainori",
+      "Re:AcT"
+    ],
+    "agency": "Re:AcT",
+    "agencyGroup": "Re:AcT",
+    "vocalParts": [],
+    "agencyGroupCount": 11,
+    "agencyClickable": true,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "Vsinger"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/channel/UCoY9O-RYuBYHNf41pgQHCnw",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UCoY9O-RYuBYHNf41pgQHCnw",
+    "aid": "a_75d4f1a4",
+    "mugen2HiddenSongs": [
+      "caramel ribbon cursetard",
+      "ハッピーミルフィーユ"
+    ],
+    "sc": {
+      "ハッピーミルフィーユ": {
+        "c": [
+          "岩見陸"
+        ],
+        "a": [
+          "ナナホシ管弦楽団"
+        ]
+      },
+      "caramel ribbon cursetard": {
+        "c": [
+          "ミト"
+        ],
+        "a": []
+      },
+      "メルティランドナイトメア": {
+        "c": [
+          "はるまきごはん"
+        ],
+        "a": [
+          "はるまきごはん"
+        ]
+      },
+      "いつも二人がいいね": {
+        "c": [
+          "斎藤仁久",
+          "小高光太郎"
+        ],
+        "a": []
+      },
+      "Fantastic future": {
+        "c": [
+          "太田雅友"
+        ],
+        "a": [
+          "太田雅友"
         ]
       }
     }
@@ -115757,6 +115774,331 @@
     }
   },
   {
+    "name": "ReoNa",
+    "cat": 2,
+    "count": 24,
+    "reading": "reona",
+    "kana": "",
+    "row": "",
+    "alpha": "R",
+    "img": "https://yt3.googleusercontent.com/85mgwXjNxGeUZDAAAfxXalCdU6dKTUqqy5PmEgZqJzMhOcA9YLOi0lwnbHhS6bMFALWa1-UUcw=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "黄金の輝き",
+      "Mosquito",
+      "虹の彼方に - From THE FIRST TAKE",
+      "JAMMER",
+      "Simoom",
+      "じゃあな",
+      "By myself",
+      "R.I.P.",
+      "未完成",
+      "Untitled world",
+      "Amore",
+      "Lv.1 職業：人間",
+      "命という病",
+      "ネリヤカナヤ ～美ら奄美～",
+      "BIRTHDAY",
+      "Alive",
+      "End of Days",
+      "Someday",
+      "Starduster",
+      "テディ",
+      "Debris",
+      "Weaker",
+      "Wake Me Up",
+      "あの頃死んでしまわなくてよかった"
+    ],
+    "topSongs": [
+      "ANIMA",
+      "forget-me-not",
+      "ないない",
+      "シャル・ウィ・ダンス?",
+      "絶望年表"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "れおな",
+      "レオナ"
+    ],
+    "role": "歌手",
+    "imgType": "youtube_official",
+    "sub": 546000,
+    "subBucket": "100kTo1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "JH9zF1wYuaA",
+      "KpzX87czSY4",
+      "M8LwhRkNaSQ",
+      "wr_k36Zmo5g",
+      "NMoqMv2ajsE"
+    ],
+    "subDate": "2026-10-27",
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "歌手"
+    ],
+    "profileBio": "透明感と芯のある表現力を兼ね備えた女性シンガー。『ANIMA』や『forget-me-not』をはじめ、楽曲の情景を鮮やかに浮かび上がらせる丁寧なボーカルワークが持ち味。繊細な息遣いから伸びやかな高音まで自在に操り、聴き手の心に深く寄り添う音楽を届けている。",
+    "ytChannelUrl": "https://www.youtube.com/channel/UCyUhtF50BuUjr2jOhxF3IjQ",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UCyUhtF50BuUjr2jOhxF3IjQ",
+    "aid": "a_0114ca1c",
+    "sc": {
+      "黄金の輝き": {
+        "c": [
+          "毛蟹(LIVE LAB.)"
+        ],
+        "a": [
+          "毛蟹(LIVE LAB.)"
+        ]
+      },
+      "Mosquito": {
+        "c": [
+          "ハヤシケイ(LIVE LAB.)"
+        ],
+        "a": [
+          "ハヤシケイ(LIVE LAB.)"
+        ]
+      },
+      "虹の彼方に - From THE FIRST TAKE": {
+        "c": [
+          "毛蟹(LIVE LAB.)"
+        ],
+        "a": [
+          "毛蟹(LIVE LAB.)"
+        ]
+      },
+      "JAMMER": {
+        "c": [
+          "毛蟹(LIVE LAB.)"
+        ],
+        "a": [
+          "毛蟹(LIVE LAB.)"
+        ]
+      },
+      "Simoom": {
+        "c": [
+          "Pan(LIVE LAB.)"
+        ],
+        "a": [
+          "Pan(LIVE LAB.)"
+        ]
+      },
+      "じゃあな": {
+        "c": [
+          "毛蟹(LIVE LAB.)"
+        ],
+        "a": [
+          "毛蟹(LIVE LAB.)"
+        ]
+      },
+      "By myself": {
+        "c": [
+          "rui(fade)"
+        ],
+        "a": [
+          "ReoNa"
+        ]
+      },
+      "R.I.P.": {
+        "c": [
+          "毛蟹(LIVE LAB.)"
+        ],
+        "a": [
+          "毛蟹(LIVE LAB.)"
+        ]
+      },
+      "未完成": {
+        "c": [
+          "毛蟹(LIVE LAB.)"
+        ],
+        "a": [
+          "毛蟹(LIVE LAB.)"
+        ]
+      },
+      "Untitled world": {
+        "c": [
+          "毛蟹(LIVE LAB.)"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "Amore": {
+        "c": [
+          "毛蟹(LIVE LAB.)"
+        ],
+        "a": [
+          "毛蟹(LIVE LAB.)"
+        ]
+      },
+      "Lv.1 職業：人間": {
+        "c": [
+          "毛蟹(LIVE LAB.)"
+        ],
+        "a": [
+          "毛蟹(LIVE LAB.)"
+        ]
+      },
+      "命という病": {
+        "c": [
+          "堀江晶太"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "ネリヤカナヤ ～美ら奄美～": {
+        "c": [
+          "堀江晶太"
+        ],
+        "a": [
+          "宮野幸子(SHANGRI-LA INC.)"
+        ]
+      },
+      "BIRTHDAY": {
+        "c": [
+          "堀江晶太"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "Alive": {
+        "c": [
+          "Rui"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "End of Days": {
+        "c": [
+          "rui(fade)"
+        ],
+        "a": [
+          "堀江晶太",
+          "宮野幸子(SHANGRI-LA INC.)"
+        ]
+      },
+      "Someday": {
+        "c": [
+          "傘村トータ(LIVE LAB.)"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "Starduster": {
+        "c": [
+          "ジミーサムP"
+        ],
+        "a": [
+          "ジミーサムP"
+        ]
+      },
+      "テディ": {
+        "c": [
+          "傘村トータ(LIVE LAB.)"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "Debris": {
+        "c": [
+          "毛蟹(LIVE LAB.)"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "Weaker": {
+        "c": [
+          "ハヤシケイ(LIVE LAB.)"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "Wake Me Up": {
+        "c": [
+          "毛蟹(LIVE LAB.)"
+        ],
+        "a": [
+          "毛蟹(LIVE LAB.)"
+        ]
+      },
+      "ANIMA": {
+        "c": [
+          "毛蟹(LIVE LAB.)"
+        ],
+        "a": [
+          "毛蟹(LIVE LAB.)"
+        ]
+      },
+      "forget-me-not": {
+        "c": [
+          "KEI(ハヤシケイ)"
+        ],
+        "a": [
+          "毛蟹(LIVE LAB.)"
+        ]
+      },
+      "ないない": {
+        "c": [
+          "毛蟹(LIVE LAB.)"
+        ],
+        "a": [
+          "小松一也",
+          "宮野幸子"
+        ]
+      },
+      "シャル・ウィ・ダンス?": {
+        "c": [
+          "ReoNa",
+          "毛蟹(LIVE LAB.)"
+        ],
+        "a": [
+          "小松一也"
+        ]
+      },
+      "絶望年表": {
+        "c": [
+          "毛蟹(LIVE LAB.)"
+        ],
+        "a": [
+          "毛蟹(LIVE LAB.)"
+        ]
+      },
+      "あの頃死んでしまわなくてよかった": {
+        "c": [
+          "傘村トータ"
+        ],
+        "a": [
+          "傘村トータ"
+        ]
+      }
+    },
+    "songOrigCats": {
+      "Alive": [
+        "anime"
+      ]
+    }
+  },
+  {
     "name": "川田まみ",
     "cat": 2,
     "count": 24,
@@ -116353,322 +116695,6 @@
           "宮崎誠"
         ]
       }
-    }
-  },
-  {
-    "name": "ReoNa",
-    "cat": 2,
-    "count": 23,
-    "reading": "reona",
-    "kana": "",
-    "row": "",
-    "alpha": "R",
-    "img": "https://yt3.googleusercontent.com/85mgwXjNxGeUZDAAAfxXalCdU6dKTUqqy5PmEgZqJzMhOcA9YLOi0lwnbHhS6bMFALWa1-UUcw=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "黄金の輝き",
-      "Mosquito",
-      "虹の彼方に - From THE FIRST TAKE",
-      "JAMMER",
-      "Simoom",
-      "じゃあな",
-      "By myself",
-      "R.I.P.",
-      "未完成",
-      "Untitled world",
-      "Amore",
-      "Lv.1 職業：人間",
-      "命という病",
-      "ネリヤカナヤ ～美ら奄美～",
-      "BIRTHDAY",
-      "Alive",
-      "End of Days",
-      "Someday",
-      "Starduster",
-      "テディ",
-      "Debris",
-      "Weaker",
-      "Wake Me Up"
-    ],
-    "topSongs": [
-      "ANIMA",
-      "forget-me-not",
-      "ないない",
-      "シャル・ウィ・ダンス?",
-      "絶望年表"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "れおな",
-      "レオナ"
-    ],
-    "role": "歌手",
-    "imgType": "youtube_official",
-    "sub": 546000,
-    "subBucket": "100kTo1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "JH9zF1wYuaA",
-      "KpzX87czSY4",
-      "M8LwhRkNaSQ",
-      "wr_k36Zmo5g",
-      "NMoqMv2ajsE"
-    ],
-    "subDate": "2026-10-27",
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "歌手"
-    ],
-    "profileBio": "透明感と芯のある表現力を兼ね備えた女性シンガー。『ANIMA』や『forget-me-not』をはじめ、楽曲の情景を鮮やかに浮かび上がらせる丁寧なボーカルワークが持ち味。繊細な息遣いから伸びやかな高音まで自在に操り、聴き手の心に深く寄り添う音楽を届けている。",
-    "ytChannelUrl": "https://www.youtube.com/channel/UCyUhtF50BuUjr2jOhxF3IjQ",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UCyUhtF50BuUjr2jOhxF3IjQ",
-    "aid": "a_0114ca1c",
-    "sc": {
-      "黄金の輝き": {
-        "c": [
-          "毛蟹(LIVE LAB.)"
-        ],
-        "a": [
-          "毛蟹(LIVE LAB.)"
-        ]
-      },
-      "Mosquito": {
-        "c": [
-          "ハヤシケイ(LIVE LAB.)"
-        ],
-        "a": [
-          "ハヤシケイ(LIVE LAB.)"
-        ]
-      },
-      "虹の彼方に - From THE FIRST TAKE": {
-        "c": [
-          "毛蟹(LIVE LAB.)"
-        ],
-        "a": [
-          "毛蟹(LIVE LAB.)"
-        ]
-      },
-      "JAMMER": {
-        "c": [
-          "毛蟹(LIVE LAB.)"
-        ],
-        "a": [
-          "毛蟹(LIVE LAB.)"
-        ]
-      },
-      "Simoom": {
-        "c": [
-          "Pan(LIVE LAB.)"
-        ],
-        "a": [
-          "Pan(LIVE LAB.)"
-        ]
-      },
-      "じゃあな": {
-        "c": [
-          "毛蟹(LIVE LAB.)"
-        ],
-        "a": [
-          "毛蟹(LIVE LAB.)"
-        ]
-      },
-      "By myself": {
-        "c": [
-          "rui(fade)"
-        ],
-        "a": [
-          "ReoNa"
-        ]
-      },
-      "R.I.P.": {
-        "c": [
-          "毛蟹(LIVE LAB.)"
-        ],
-        "a": [
-          "毛蟹(LIVE LAB.)"
-        ]
-      },
-      "未完成": {
-        "c": [
-          "毛蟹(LIVE LAB.)"
-        ],
-        "a": [
-          "毛蟹(LIVE LAB.)"
-        ]
-      },
-      "Untitled world": {
-        "c": [
-          "毛蟹(LIVE LAB.)"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "Amore": {
-        "c": [
-          "毛蟹(LIVE LAB.)"
-        ],
-        "a": [
-          "毛蟹(LIVE LAB.)"
-        ]
-      },
-      "Lv.1 職業：人間": {
-        "c": [
-          "毛蟹(LIVE LAB.)"
-        ],
-        "a": [
-          "毛蟹(LIVE LAB.)"
-        ]
-      },
-      "命という病": {
-        "c": [
-          "堀江晶太"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "ネリヤカナヤ ～美ら奄美～": {
-        "c": [
-          "堀江晶太"
-        ],
-        "a": [
-          "宮野幸子(SHANGRI-LA INC.)"
-        ]
-      },
-      "BIRTHDAY": {
-        "c": [
-          "堀江晶太"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "Alive": {
-        "c": [
-          "Rui"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "End of Days": {
-        "c": [
-          "rui(fade)"
-        ],
-        "a": [
-          "堀江晶太",
-          "宮野幸子(SHANGRI-LA INC.)"
-        ]
-      },
-      "Someday": {
-        "c": [
-          "傘村トータ(LIVE LAB.)"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "Starduster": {
-        "c": [
-          "ジミーサムP"
-        ],
-        "a": [
-          "ジミーサムP"
-        ]
-      },
-      "テディ": {
-        "c": [
-          "傘村トータ(LIVE LAB.)"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "Debris": {
-        "c": [
-          "毛蟹(LIVE LAB.)"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "Weaker": {
-        "c": [
-          "ハヤシケイ(LIVE LAB.)"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "Wake Me Up": {
-        "c": [
-          "毛蟹(LIVE LAB.)"
-        ],
-        "a": [
-          "毛蟹(LIVE LAB.)"
-        ]
-      },
-      "ANIMA": {
-        "c": [
-          "毛蟹(LIVE LAB.)"
-        ],
-        "a": [
-          "毛蟹(LIVE LAB.)"
-        ]
-      },
-      "forget-me-not": {
-        "c": [
-          "KEI(ハヤシケイ)"
-        ],
-        "a": [
-          "毛蟹(LIVE LAB.)"
-        ]
-      },
-      "ないない": {
-        "c": [
-          "毛蟹(LIVE LAB.)"
-        ],
-        "a": [
-          "小松一也",
-          "宮野幸子"
-        ]
-      },
-      "シャル・ウィ・ダンス?": {
-        "c": [
-          "ReoNa",
-          "毛蟹(LIVE LAB.)"
-        ],
-        "a": [
-          "小松一也"
-        ]
-      },
-      "絶望年表": {
-        "c": [
-          "毛蟹(LIVE LAB.)"
-        ],
-        "a": [
-          "毛蟹(LIVE LAB.)"
-        ]
-      }
-    },
-    "songOrigCats": {
-      "Alive": [
-        "anime"
-      ]
     }
   },
   {
@@ -132734,86 +132760,6 @@
     }
   },
   {
-    "name": "熊田茜音",
-    "cat": 2,
-    "count": 3,
-    "reading": "くまだあかね",
-    "kana": "く",
-    "row": "か",
-    "alpha": "",
-    "img": "https://i.ytimg.com/vi/C9xfKz_5bAw/hqdefault.jpg",
-    "imgType": "youtube_official",
-    "songs": [
-      "Brand new diary",
-      "カコ→イマ→ミライ→?",
-      "いいんだよ"
-    ],
-    "topSongs": [
-      "Brand new diary",
-      "カコ→イマ→ミライ→?",
-      "いいんだよ"
-    ],
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "C9xfKz_5bAw",
-      "UR-9lPGxUmA",
-      ""
-    ],
-    "topStatus": "completed_3_songs",
-    "role": "声優",
-    "sub": 25000,
-    "subBucket": "10kTo100k",
-    "subDate": "2026-10-29",
-    "vocal": "",
-    "al": [
-      "Akane Kumada"
-    ],
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "声優"
-    ],
-    "profileBio": "熊田茜音は、東京都出身の声優・アニソンシンガー。アポロベイ所属。2017年の「ANISONG STARS」でグランプリを受賞し、『織田シナモン信長』尾田市子役や『転生したらスライムだった件 転スラ日記』エレン役（主題歌『Brand new diary』）などを担当。太陽のように明るくエネルギッシュな歌声でアニメ主題歌を歌い上げている。",
-    "ytChannelUrl": "https://www.youtube.com/channel/UCM_5BE5ckx_PQdYcBRkuMhg",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UCM_5BE5ckx_PQdYcBRkuMhg",
-    "aid": "a_d8e21c15",
-    "sc": {
-      "Brand new diary": {
-        "c": [
-          "R・O・N"
-        ],
-        "a": [
-          "R・O・N"
-        ]
-      },
-      "カコ→イマ→ミライ→?": {
-        "c": [
-          "本田光史郎"
-        ],
-        "a": [
-          "本田光史郎"
-        ]
-      },
-      "いいんだよ": {
-        "c": [
-          "園田健太郎"
-        ],
-        "a": []
-      }
-    }
-  },
-  {
     "name": "コメティック",
     "cat": 2,
     "count": 3,
@@ -140090,6 +140036,89 @@
         ]
       }
     }
+  },
+  {
+    "name": "熊田茜音",
+    "cat": 2,
+    "count": 2,
+    "reading": "くまだあかね",
+    "kana": "く",
+    "row": "か",
+    "alpha": "",
+    "img": "https://i.ytimg.com/vi/C9xfKz_5bAw/hqdefault.jpg",
+    "imgType": "youtube_official",
+    "songs": [
+      "Brand new diary",
+      "カコ→イマ→ミライ→?",
+      "いいんだよ"
+    ],
+    "topSongs": [
+      "Brand new diary",
+      "カコ→イマ→ミライ→?",
+      "いいんだよ"
+    ],
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "C9xfKz_5bAw",
+      "UR-9lPGxUmA",
+      ""
+    ],
+    "topStatus": "completed_3_songs",
+    "role": "声優",
+    "sub": 25000,
+    "subBucket": "10kTo100k",
+    "subDate": "2026-10-29",
+    "vocal": "",
+    "al": [
+      "Akane Kumada"
+    ],
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "声優"
+    ],
+    "profileBio": "熊田茜音は、東京都出身の声優・アニソンシンガー。アポロベイ所属。2017年の「ANISONG STARS」でグランプリを受賞し、『織田シナモン信長』尾田市子役や『転生したらスライムだった件 転スラ日記』エレン役（主題歌『Brand new diary』）などを担当。太陽のように明るくエネルギッシュな歌声でアニメ主題歌を歌い上げている。",
+    "ytChannelUrl": "https://www.youtube.com/channel/UCM_5BE5ckx_PQdYcBRkuMhg",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UCM_5BE5ckx_PQdYcBRkuMhg",
+    "aid": "a_d8e21c15",
+    "sc": {
+      "Brand new diary": {
+        "c": [
+          "R・O・N"
+        ],
+        "a": [
+          "R・O・N"
+        ]
+      },
+      "カコ→イマ→ミライ→?": {
+        "c": [
+          "本田光史郎"
+        ],
+        "a": [
+          "本田光史郎"
+        ]
+      },
+      "いいんだよ": {
+        "c": [
+          "園田健太郎"
+        ],
+        "a": []
+      }
+    },
+    "mugen2HiddenSongs": [
+      "カコ→イマ→ミライ→?"
+    ]
   },
   {
     "name": "斉藤朱夏",

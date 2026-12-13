@@ -1,5 +1,88 @@
 [
   {
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T08:57:03Z",
+    "action": "hidden_by_mugen2_deletion",
+    "aid": "a_75d4f1a4",
+    "artist": "鈴花いのり",
+    "song": "ハッピーミルフィーユ",
+    "videoIds": [
+      "CZPneEzlhFE"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T08:57:03Z",
+    "action": "hidden_by_mugen2_deletion",
+    "aid": "a_d5812f2c",
+    "artist": "百鬼あやめ",
+    "song": "かわ世",
+    "videoIds": [
+      "cPzSJiGR6aA"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T08:57:03Z",
+    "action": "hidden_by_mugen2_deletion",
+    "aid": "a_d8e21c15",
+    "artist": "熊田茜音",
+    "song": "カコ→イマ→ミライ→?",
+    "videoIds": [
+      "GqoACxIwfNE"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T08:57:03Z",
+    "action": "hidden_by_mugen2_deletion",
+    "aid": "a_448d5097",
+    "artist": "Melody",
+    "song": "Cherish",
+    "videoIds": [
+      "-DZsfhBLUb4"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T08:57:03Z",
+    "action": "hidden_by_mugen2_deletion",
+    "aid": "a_02d24e1c",
+    "artist": "風真いろは",
+    "song": "ドリームキャッチピュアいろは！",
+    "videoIds": [
+      "qk6DXZq3BKE"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T08:57:03Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_0114ca1c",
+    "artist": "ReoNa",
+    "song": "あの頃死んでしまわなくてよかった",
+    "type": "orig",
+    "confidence": 1.0,
+    "videoId": "4slia7mU1FU",
+    "reason": "既存名義「ReoNa」と照合一致（チャンネル・動画メタデータで根拠確認済み）",
+    "status": "success"
+  },
+  {
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T08:57:03Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_772543f7",
+    "artist": "HIMEHINA",
+    "song": "VAMPY",
+    "type": "orig",
+    "confidence": 1.0,
+    "videoId": "ZwAqe89fhiE",
+    "reason": "既存名義「HIMEHINA」と照合一致（チャンネル・動画メタデータで根拠確認済み）",
+    "status": "success"
+  },
+  {
     "date": "2026-12-12",
     "timestamp": "2026-12-12T10:51:18Z",
     "action": "hidden_by_mugen2_deletion",
