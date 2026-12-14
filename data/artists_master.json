@@ -12236,9 +12236,393 @@
     }
   },
   {
+    "name": "榊原ゆい",
+    "cat": 1,
+    "count": 33,
+    "reading": "さかきばらゆい",
+    "kana": "さ",
+    "row": "さ",
+    "alpha": "",
+    "img": "https://i.ytimg.com/vi/D1NGlzHOuLM/hqdefault.jpg",
+    "songs": [
+      "Trust in me ～E×E Opening Theme～",
+      "Eternal Destiny",
+      "呪文はプリ☆まじ",
+      "恋恋三昧",
+      "煌めき一閃",
+      "Change & Chance!",
+      "Hold on me ～恋の魔法～",
+      "Gregorio",
+      "恋愛0キロメートル 「恋愛0キロメートル OP」",
+      "Explorer World",
+      "まじからっと☆れいでぃあんと",
+      "やがて消える幻でも",
+      "ラブ･パラダイス",
+      "OWN JUSTICE",
+      "Heavenly Kiss",
+      "Till I can see you again",
+      "Judge of a Life",
+      "Einsatz",
+      "ラピスラズリの恋",
+      "Blue mind",
+      "77 〜And, two stars meet again〜 OP STAR LEGEND",
+      "尋ねビト",
+      "夢の罪 -End in childhood-",
+      "evolution 「トキメキファンタジー ラテール」",
+      "聖剣なんていらない 「星刻の竜騎士 OP」",
+      "そして僕は...",
+      "Baby Fantastic!",
+      "“光あれ”と願う心を 「レミニセンス -Recollect- OP」",
+      "Come Home! Princess",
+      "片翼のイカロス",
+      "秘密仕掛けのApple 「キミとボクとエデンの林檎 OP」",
+      "幻想の城「暁の護衛〜罪深き終末論〜 OP」",
+      "Scarlet"
+    ],
+    "topSongs": [
+      "そして僕は... (恋姫†無双)",
+      "片翼のイカロス",
+      "Eternal Destiny",
+      "Love☆Emergency",
+      "Love×2♪Song"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "Sakakibara Yui",
+      "Yui Sakakibara",
+      "sakakibarayui",
+      "サカキバラユイ"
+    ],
+    "role": "声優",
+    "imgType": "youtube_official",
+    "sub": 4510,
+    "subBucket": "under10k",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "D1NGlzHOuLM",
+      "dJmcEwvibFc",
+      "Stvbgn9HzVs",
+      "FIJMzeqzQRk",
+      "DnJ6TACKpKw"
+    ],
+    "subDate": "2026-10-28",
+    "youtubeChannelUrl": "https://www.youtube.com/@YuiSakakibaraOfficial",
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "声優"
+    ],
+    "profileBio": "榊原ゆいは、兵庫県出身の声優・シンガーソングライター・振付師。アニメやPCゲームのヒロイン役を多数務める傍ら、自ら作詞・作曲・ダンス振付まで手がけるマルチアーティストとして活躍。『片翼のイカロス』『そして僕は...』『Eternal Destiny』など、情熱的なデジタルロックからキュートなポップスまで数多くの主題歌を世に送り出している。",
+    "ytChannelUrl": "https://www.youtube.com/@YuiSakakibaraOfficial",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "aid": "a_b8ac6914",
+    "sc": {
+      "Trust in me ～E×E Opening Theme～": {
+        "c": [
+          "不知火つばさ"
+        ],
+        "a": [
+          "不知火つばさ"
+        ]
+      },
+      "Eternal Destiny": {
+        "c": [
+          "DJ SHIMAMURA"
+        ],
+        "a": [
+          "DJ SHIMAMURA"
+        ]
+      },
+      "呪文はプリ☆まじ": {
+        "c": [
+          "上松範康(Elements Garden)"
+        ],
+        "a": [
+          "菊田大介(Elements Garden)"
+        ]
+      },
+      "恋恋三昧": {
+        "c": [
+          "榊原ゆい"
+        ],
+        "a": [
+          "原田勝通"
+        ]
+      },
+      "煌めき一閃": {
+        "c": [
+          "藤田淳平(Elements Garden)"
+        ],
+        "a": [
+          "藤田淳平(Elements Garden)"
+        ]
+      },
+      "Change & Chance!": {
+        "c": [
+          "Famishin"
+        ],
+        "a": [
+          "不知火つばさ"
+        ]
+      },
+      "Hold on me ～恋の魔法～": {
+        "c": [
+          "榊原ゆい"
+        ],
+        "a": [
+          "家原正樹"
+        ]
+      },
+      "Gregorio": {
+        "c": [
+          "上松範康(Elements Garden)"
+        ],
+        "a": [
+          "上松範康(Elements Garden)"
+        ]
+      },
+      "恋愛0キロメートル 「恋愛0キロメートル OP」": {
+        "c": [
+          "水月陵"
+        ],
+        "a": [
+          "水月陵"
+        ]
+      },
+      "Explorer World": {
+        "c": [
+          "不知火つばさ"
+        ],
+        "a": [
+          "不知火つばさ"
+        ]
+      },
+      "まじからっと☆れいでぃあんと": {
+        "c": [
+          "上松範康(Elements Garden)"
+        ],
+        "a": [
+          "菊田大介(Elements Garden)"
+        ]
+      },
+      "やがて消える幻でも": {
+        "c": [
+          "榊原ゆい"
+        ],
+        "a": [
+          "椎名俊介(Angel Note)"
+        ]
+      },
+      "ラブ･パラダイス": {
+        "c": [
+          "榊原ゆい"
+        ],
+        "a": [
+          "DJ SHIMAMURA"
+        ]
+      },
+      "OWN JUSTICE": {
+        "c": [
+          "不知火つばさ"
+        ],
+        "a": [
+          "不知火つばさ"
+        ]
+      },
+      "Heavenly Kiss": {
+        "c": [
+          "wight"
+        ],
+        "a": [
+          "wight"
+        ]
+      },
+      "Till I can see you again": {
+        "c": [
+          "林達志"
+        ],
+        "a": [
+          "林達志"
+        ]
+      },
+      "Judge of a Life": {
+        "c": [
+          "上松範康(Elements Garden)"
+        ],
+        "a": [
+          "菊田大介(Elements Garden)"
+        ]
+      },
+      "Einsatz": {
+        "c": [
+          "ペーじゅん"
+        ],
+        "a": [
+          "ペーじゅん"
+        ]
+      },
+      "ラピスラズリの恋": {
+        "c": [
+          "榊原ゆい"
+        ],
+        "a": [
+          "井ノ原智(Angel Note)"
+        ]
+      },
+      "Blue mind": {
+        "c": [
+          "榊原ゆい"
+        ],
+        "a": [
+          "原田勝通"
+        ]
+      },
+      "77 〜And, two stars meet again〜 OP STAR LEGEND": {
+        "c": [
+          "藤田淳平(Elements Garden)"
+        ],
+        "a": [
+          "藤田淳平(Elements Garden)"
+        ]
+      },
+      "尋ねビト": {
+        "c": [
+          "細井聡司"
+        ],
+        "a": [
+          "細井聡司"
+        ]
+      },
+      "夢の罪 -End in childhood-": {
+        "c": [
+          "細井聡司"
+        ],
+        "a": [
+          "細井聡司"
+        ]
+      },
+      "evolution 「トキメキファンタジー ラテール」": {
+        "c": [
+          "榊原ゆい"
+        ],
+        "a": [
+          "原田勝通"
+        ]
+      },
+      "聖剣なんていらない 「星刻の竜騎士 OP」": {
+        "c": [
+          "上松範康(Elements Garden)"
+        ],
+        "a": [
+          "喜多智弘(Elements Garden)"
+        ]
+      },
+      "そして僕は...": {
+        "c": [
+          "志倉千代丸"
+        ],
+        "a": [
+          "磯江俊道"
+        ]
+      },
+      "Baby Fantastic!": {
+        "c": [
+          "榊原ゆい"
+        ],
+        "a": [
+          "椎名俊介(Angel Note)"
+        ]
+      },
+      "“光あれ”と願う心を 「レミニセンス -Recollect- OP」": {
+        "c": [
+          "不知火つばさ"
+        ],
+        "a": [
+          "不知火つばさ"
+        ]
+      },
+      "Come Home! Princess": {
+        "c": [
+          "榊原ゆい"
+        ],
+        "a": [
+          "原田勝通"
+        ]
+      },
+      "片翼のイカロス": {
+        "c": [
+          "上松範康(Elements Garden)"
+        ],
+        "a": [
+          "上松範康(Elements Garden)"
+        ]
+      },
+      "秘密仕掛けのApple 「キミとボクとエデンの林檎 OP」": {
+        "c": [
+          "不知火つばさ"
+        ],
+        "a": [
+          "不知火つばさ"
+        ]
+      },
+      "幻想の城「暁の護衛〜罪深き終末論〜 OP」": {
+        "c": [
+          "wight"
+        ],
+        "a": [
+          "wight"
+        ]
+      },
+      "Scarlet": {
+        "c": [
+          "上松範康(Elements Garden)"
+        ],
+        "a": [
+          "藤田淳平(Elements Garden)"
+        ]
+      },
+      "そして僕は... (恋姫†無双)": {
+        "c": [
+          "志倉千代丸"
+        ],
+        "a": [
+          "磯江俊道"
+        ]
+      },
+      "Love☆Emergency": {
+        "c": [
+          "榊原ゆい"
+        ],
+        "a": [
+          "DJ Shimamura"
+        ]
+      },
+      "Love×2♪Song": {
+        "c": [
+          "榊原ゆい"
+        ],
+        "a": [
+          "不知火つばさ"
+        ]
+      }
+    }
+  },
+  {
     "name": "角巻わため",
     "cat": 1,
-    "count": 34,
+    "count": 33,
     "reading": "つのまきわため",
     "kana": "つ",
     "row": "た",
@@ -12633,392 +13017,9 @@
       }
     },
     "mugen2HiddenSongs": [
-      "Reaper vs. Sheep -Ouen ver.-"
+      "Reaper vs. Sheep -Ouen ver.-",
+      "ししわたクッキング"
     ]
-  },
-  {
-    "name": "榊原ゆい",
-    "cat": 1,
-    "count": 33,
-    "reading": "さかきばらゆい",
-    "kana": "さ",
-    "row": "さ",
-    "alpha": "",
-    "img": "https://i.ytimg.com/vi/D1NGlzHOuLM/hqdefault.jpg",
-    "songs": [
-      "Trust in me ～E×E Opening Theme～",
-      "Eternal Destiny",
-      "呪文はプリ☆まじ",
-      "恋恋三昧",
-      "煌めき一閃",
-      "Change & Chance!",
-      "Hold on me ～恋の魔法～",
-      "Gregorio",
-      "恋愛0キロメートル 「恋愛0キロメートル OP」",
-      "Explorer World",
-      "まじからっと☆れいでぃあんと",
-      "やがて消える幻でも",
-      "ラブ･パラダイス",
-      "OWN JUSTICE",
-      "Heavenly Kiss",
-      "Till I can see you again",
-      "Judge of a Life",
-      "Einsatz",
-      "ラピスラズリの恋",
-      "Blue mind",
-      "77 〜And, two stars meet again〜 OP STAR LEGEND",
-      "尋ねビト",
-      "夢の罪 -End in childhood-",
-      "evolution 「トキメキファンタジー ラテール」",
-      "聖剣なんていらない 「星刻の竜騎士 OP」",
-      "そして僕は...",
-      "Baby Fantastic!",
-      "“光あれ”と願う心を 「レミニセンス -Recollect- OP」",
-      "Come Home! Princess",
-      "片翼のイカロス",
-      "秘密仕掛けのApple 「キミとボクとエデンの林檎 OP」",
-      "幻想の城「暁の護衛〜罪深き終末論〜 OP」",
-      "Scarlet"
-    ],
-    "topSongs": [
-      "そして僕は... (恋姫†無双)",
-      "片翼のイカロス",
-      "Eternal Destiny",
-      "Love☆Emergency",
-      "Love×2♪Song"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "Sakakibara Yui",
-      "Yui Sakakibara",
-      "sakakibarayui",
-      "サカキバラユイ"
-    ],
-    "role": "声優",
-    "imgType": "youtube_official",
-    "sub": 4510,
-    "subBucket": "under10k",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "D1NGlzHOuLM",
-      "dJmcEwvibFc",
-      "Stvbgn9HzVs",
-      "FIJMzeqzQRk",
-      "DnJ6TACKpKw"
-    ],
-    "subDate": "2026-10-28",
-    "youtubeChannelUrl": "https://www.youtube.com/@YuiSakakibaraOfficial",
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "声優"
-    ],
-    "profileBio": "榊原ゆいは、兵庫県出身の声優・シンガーソングライター・振付師。アニメやPCゲームのヒロイン役を多数務める傍ら、自ら作詞・作曲・ダンス振付まで手がけるマルチアーティストとして活躍。『片翼のイカロス』『そして僕は...』『Eternal Destiny』など、情熱的なデジタルロックからキュートなポップスまで数多くの主題歌を世に送り出している。",
-    "ytChannelUrl": "https://www.youtube.com/@YuiSakakibaraOfficial",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "aid": "a_b8ac6914",
-    "sc": {
-      "Trust in me ～E×E Opening Theme～": {
-        "c": [
-          "不知火つばさ"
-        ],
-        "a": [
-          "不知火つばさ"
-        ]
-      },
-      "Eternal Destiny": {
-        "c": [
-          "DJ SHIMAMURA"
-        ],
-        "a": [
-          "DJ SHIMAMURA"
-        ]
-      },
-      "呪文はプリ☆まじ": {
-        "c": [
-          "上松範康(Elements Garden)"
-        ],
-        "a": [
-          "菊田大介(Elements Garden)"
-        ]
-      },
-      "恋恋三昧": {
-        "c": [
-          "榊原ゆい"
-        ],
-        "a": [
-          "原田勝通"
-        ]
-      },
-      "煌めき一閃": {
-        "c": [
-          "藤田淳平(Elements Garden)"
-        ],
-        "a": [
-          "藤田淳平(Elements Garden)"
-        ]
-      },
-      "Change & Chance!": {
-        "c": [
-          "Famishin"
-        ],
-        "a": [
-          "不知火つばさ"
-        ]
-      },
-      "Hold on me ～恋の魔法～": {
-        "c": [
-          "榊原ゆい"
-        ],
-        "a": [
-          "家原正樹"
-        ]
-      },
-      "Gregorio": {
-        "c": [
-          "上松範康(Elements Garden)"
-        ],
-        "a": [
-          "上松範康(Elements Garden)"
-        ]
-      },
-      "恋愛0キロメートル 「恋愛0キロメートル OP」": {
-        "c": [
-          "水月陵"
-        ],
-        "a": [
-          "水月陵"
-        ]
-      },
-      "Explorer World": {
-        "c": [
-          "不知火つばさ"
-        ],
-        "a": [
-          "不知火つばさ"
-        ]
-      },
-      "まじからっと☆れいでぃあんと": {
-        "c": [
-          "上松範康(Elements Garden)"
-        ],
-        "a": [
-          "菊田大介(Elements Garden)"
-        ]
-      },
-      "やがて消える幻でも": {
-        "c": [
-          "榊原ゆい"
-        ],
-        "a": [
-          "椎名俊介(Angel Note)"
-        ]
-      },
-      "ラブ･パラダイス": {
-        "c": [
-          "榊原ゆい"
-        ],
-        "a": [
-          "DJ SHIMAMURA"
-        ]
-      },
-      "OWN JUSTICE": {
-        "c": [
-          "不知火つばさ"
-        ],
-        "a": [
-          "不知火つばさ"
-        ]
-      },
-      "Heavenly Kiss": {
-        "c": [
-          "wight"
-        ],
-        "a": [
-          "wight"
-        ]
-      },
-      "Till I can see you again": {
-        "c": [
-          "林達志"
-        ],
-        "a": [
-          "林達志"
-        ]
-      },
-      "Judge of a Life": {
-        "c": [
-          "上松範康(Elements Garden)"
-        ],
-        "a": [
-          "菊田大介(Elements Garden)"
-        ]
-      },
-      "Einsatz": {
-        "c": [
-          "ペーじゅん"
-        ],
-        "a": [
-          "ペーじゅん"
-        ]
-      },
-      "ラピスラズリの恋": {
-        "c": [
-          "榊原ゆい"
-        ],
-        "a": [
-          "井ノ原智(Angel Note)"
-        ]
-      },
-      "Blue mind": {
-        "c": [
-          "榊原ゆい"
-        ],
-        "a": [
-          "原田勝通"
-        ]
-      },
-      "77 〜And, two stars meet again〜 OP STAR LEGEND": {
-        "c": [
-          "藤田淳平(Elements Garden)"
-        ],
-        "a": [
-          "藤田淳平(Elements Garden)"
-        ]
-      },
-      "尋ねビト": {
-        "c": [
-          "細井聡司"
-        ],
-        "a": [
-          "細井聡司"
-        ]
-      },
-      "夢の罪 -End in childhood-": {
-        "c": [
-          "細井聡司"
-        ],
-        "a": [
-          "細井聡司"
-        ]
-      },
-      "evolution 「トキメキファンタジー ラテール」": {
-        "c": [
-          "榊原ゆい"
-        ],
-        "a": [
-          "原田勝通"
-        ]
-      },
-      "聖剣なんていらない 「星刻の竜騎士 OP」": {
-        "c": [
-          "上松範康(Elements Garden)"
-        ],
-        "a": [
-          "喜多智弘(Elements Garden)"
-        ]
-      },
-      "そして僕は...": {
-        "c": [
-          "志倉千代丸"
-        ],
-        "a": [
-          "磯江俊道"
-        ]
-      },
-      "Baby Fantastic!": {
-        "c": [
-          "榊原ゆい"
-        ],
-        "a": [
-          "椎名俊介(Angel Note)"
-        ]
-      },
-      "“光あれ”と願う心を 「レミニセンス -Recollect- OP」": {
-        "c": [
-          "不知火つばさ"
-        ],
-        "a": [
-          "不知火つばさ"
-        ]
-      },
-      "Come Home! Princess": {
-        "c": [
-          "榊原ゆい"
-        ],
-        "a": [
-          "原田勝通"
-        ]
-      },
-      "片翼のイカロス": {
-        "c": [
-          "上松範康(Elements Garden)"
-        ],
-        "a": [
-          "上松範康(Elements Garden)"
-        ]
-      },
-      "秘密仕掛けのApple 「キミとボクとエデンの林檎 OP」": {
-        "c": [
-          "不知火つばさ"
-        ],
-        "a": [
-          "不知火つばさ"
-        ]
-      },
-      "幻想の城「暁の護衛〜罪深き終末論〜 OP」": {
-        "c": [
-          "wight"
-        ],
-        "a": [
-          "wight"
-        ]
-      },
-      "Scarlet": {
-        "c": [
-          "上松範康(Elements Garden)"
-        ],
-        "a": [
-          "藤田淳平(Elements Garden)"
-        ]
-      },
-      "そして僕は... (恋姫†無双)": {
-        "c": [
-          "志倉千代丸"
-        ],
-        "a": [
-          "磯江俊道"
-        ]
-      },
-      "Love☆Emergency": {
-        "c": [
-          "榊原ゆい"
-        ],
-        "a": [
-          "DJ Shimamura"
-        ]
-      },
-      "Love×2♪Song": {
-        "c": [
-          "榊原ゆい"
-        ],
-        "a": [
-          "不知火つばさ"
-        ]
-      }
-    }
   },
   {
     "name": "佐咲紗花",
@@ -16850,7 +16851,7 @@
   {
     "name": "大神ミオ",
     "cat": 1,
-    "count": 26,
+    "count": 27,
     "reading": "おおかみみお",
     "kana": "お",
     "row": "あ",
@@ -16882,7 +16883,8 @@
       "Animal",
       "ナイトループ",
       "溶けない結晶",
-      "夜光通信"
+      "夜光通信",
+      "光の礫"
     ],
     "topSongs": [
       "Howling",
@@ -17153,6 +17155,14 @@
           "幾田りら"
         ],
         "a": []
+      },
+      "光の礫": {
+        "c": [
+          "Shota Horie"
+        ],
+        "a": [
+          "Shota Horie"
+        ]
       }
     }
   },
