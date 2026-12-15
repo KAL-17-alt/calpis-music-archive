@@ -1,5 +1,111 @@
 [
   {
+    "date": "2026-12-15",
+    "timestamp": "2026-12-15T15:12:24Z",
+    "action": "hidden_by_mugen2_deletion",
+    "aid": "a_b200985d",
+    "artist": "V.W.P",
+    "song": "電脳",
+    "videoIds": [
+      "rg6kQIfzycI"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "timestamp": "2026-12-15T15:12:24Z",
+    "action": "hidden_by_mugen2_deletion",
+    "aid": "a_02d24e1c",
+    "artist": "風真いろは",
+    "song": "Dream Shower",
+    "videoIds": [
+      "uQQunuGbvtU"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "timestamp": "2026-12-15T15:12:24Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_f4ffe611",
+    "artist": "ゆう。",
+    "song": "あいらぶなのだ",
+    "type": "orig",
+    "confidence": 0.95,
+    "videoId": "rjUqu1MxRS4",
+    "reason": "既存名義「ゆう。」と照合一致（チャンネル・動画メタデータで根拠確認済み）",
+    "status": "success"
+  },
+  {
+    "date": "2026-12-15",
+    "timestamp": "2026-12-15T15:12:24Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_eedab311",
+    "artist": "MyGO!!!!!",
+    "song": "叶有灯",
+    "type": "orig",
+    "confidence": 0.99,
+    "videoId": "0LL1yG_n6bk",
+    "reason": "既存名義（MyGO!!!!!、燈 (MyGO!!!!!)）へのコラボ曲追加として自動確定",
+    "status": "success"
+  },
+  {
+    "date": "2026-12-15",
+    "timestamp": "2026-12-15T15:12:24Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_781e6396",
+    "artist": "燈 (MyGO!!!!!)",
+    "song": "叶有灯",
+    "type": "orig",
+    "confidence": 0.99,
+    "videoId": "0LL1yG_n6bk",
+    "reason": "既存名義（MyGO!!!!!、燈 (MyGO!!!!!)）へのコラボ曲追加として自動確定",
+    "status": "success"
+  },
+  {
+    "date": "2026-12-15",
+    "timestamp": "2026-12-15T15:12:24Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_466d5a2a",
+    "artist": "しほ",
+    "song": "Finder",
+    "type": "orig",
+    "confidence": 0.98,
+    "videoId": "_8iNSgsD8MM",
+    "reason": "既存名義（しほ、ねんね）へのコラボ曲追加として自動確定",
+    "status": "success"
+  },
+  {
+    "date": "2026-12-15",
+    "timestamp": "2026-12-15T15:12:24Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_2711c7fa",
+    "artist": "ねんね",
+    "song": "Finder",
+    "type": "orig",
+    "confidence": 0.98,
+    "videoId": "_8iNSgsD8MM",
+    "reason": "既存名義（しほ、ねんね）へのコラボ曲追加として自動確定",
+    "status": "success"
+  },
+  {
+    "date": "2026-12-15",
+    "timestamp": "2026-12-15T15:12:24Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_c06e0ae1",
+    "artist": "初星学園",
+    "song": "海奏ララバイ",
+    "type": "orig",
+    "confidence": 0.95,
+    "videoId": "Mk1-WoEmhXs",
+    "reason": "既存名義「初星学園」と照合一致（チャンネル・動画メタデータで根拠確認済み）",
+    "status": "success"
+  },
+  {
     "date": "2026-12-14",
     "timestamp": "2026-12-14T09:17:45Z",
     "action": "hidden_by_mugen2_deletion",

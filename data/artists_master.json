@@ -7312,6 +7312,360 @@
     }
   },
   {
+    "name": "ねんね",
+    "cat": 1,
+    "count": 50,
+    "reading": "ねんね",
+    "kana": "ね",
+    "row": "な",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/eD-eYaQgR0TI3ggQdGrUCQqYbUQiHBa68gUdi0jRMDrYMM43UGWPcnkEMZRQtu9yA37QxdUk=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "Aria",
+      "Unveil",
+      "ミライ＝テレポート",
+      "多分、君と最後の海",
+      "プライオリティ",
+      "4月25日",
+      "ポストシェルター",
+      "曖昧信仰",
+      "ハルノ寂寞",
+      "さよならはきえない",
+      "Cigarette",
+      "月もねむる夜",
+      "天使を見たんだ",
+      "天使",
+      "As usual",
+      "BO-ZU",
+      "さよならセブンスター",
+      "この街に咲く",
+      "illusion",
+      "東京駅",
+      "致支量",
+      "キルマー",
+      "ディスコ",
+      "ゴースト",
+      "ワンダーランド",
+      "タイニーバニー",
+      "Q極進化論",
+      "ワンダーワームホール",
+      "ナイトルール",
+      "ダスト",
+      "シエレトワール",
+      "奈落",
+      "Summering",
+      "センティメント",
+      "熱風",
+      "スカイライン",
+      "ひみつの小学生",
+      "同級生",
+      "She",
+      "生命",
+      "渦をまく夕方",
+      "サマーエンドロール",
+      "E S P R",
+      "ジェーンは凍っていた",
+      "ミステリーワールド",
+      "輝き",
+      "旅人の森",
+      "隣り合わせ",
+      "浮遊",
+      "Finder"
+    ],
+    "topSongs": [
+      "ミライ=テレポート",
+      "Aria",
+      "Unveil",
+      "イグニッション (feat. ゆある&ねんね)",
+      "NPC (feat. ねんね)"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "nenne"
+    ],
+    "role": "歌い手",
+    "imgType": "youtube_official",
+    "sub": 8400,
+    "subBucket": "under10k",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "DpjPo7nt1T4",
+      "jKBXJXUeAeE",
+      "w5wNu69O2KA",
+      "6_Za11oioDY",
+      "vBGqKeCf1Ps"
+    ],
+    "subDate": "2026-10-28",
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "歌い手"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/channel/UCs3uPR52C76c2psR2K2-yEA",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UCs3uPR52C76c2psR2K2-yEA",
+    "aid": "a_2711c7fa",
+    "sc": {
+      "Aria": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "Unveil": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "ミライ＝テレポート": {
+        "c": [
+          "ねんね"
+        ],
+        "a": [
+          "佐々木聡作"
+        ]
+      },
+      "ミライ=テレポート": {
+        "c": [
+          "ねんね"
+        ],
+        "a": [
+          "佐々木聡作"
+        ]
+      },
+      "イグニッション (feat. ゆある&ねんね)": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "NPC (feat. ねんね)": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "Ghost": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "GHOST": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "NPC": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "あの夏のいつかは": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "メタフィクション": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "春の魔法": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "透明": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "Ours": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "てんせーしたい": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "朝風": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "イノセント": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "あの光だってきっと": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "アナクロニズム": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "この灯が消えるまで": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "Sense": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "まどろみ": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "夜を破って": {
+        "c": [
+          "*Luna"
+        ],
+        "a": [
+          "*Luna"
+        ]
+      },
+      "4月25日": {
+        "c": [
+          "みきとP"
+        ],
+        "a": [
+          "みきとP"
+        ]
+      },
+      "曖昧信仰": {
+        "c": [
+          "ねんね"
+        ],
+        "a": [
+          "なつめ千秋"
+        ]
+      },
+      "月もねむる夜": {
+        "c": [
+          "ねんね"
+        ],
+        "a": [
+          "なつめ千秋"
+        ]
+      },
+      "ミステリーワールド": {
+        "c": [
+          "ねんね"
+        ],
+        "a": []
+      },
+      "輝き": {
+        "c": [
+          "ねんね"
+        ],
+        "a": []
+      },
+      "旅人の森": {
+        "c": [
+          "ねんね"
+        ],
+        "a": []
+      },
+      "隣り合わせ": {
+        "c": [
+          "ねんね"
+        ],
+        "a": []
+      },
+      "浮遊": {
+        "c": [
+          "瀬名航"
+        ],
+        "a": []
+      },
+      "Finder": {
+        "c": [
+          "*Luna"
+        ],
+        "a": []
+      }
+    }
+  },
+  {
     "name": "高橋李依",
     "cat": 1,
     "count": 49,
@@ -7886,353 +8240,6 @@
       "紅、華を咲かせて (桑名江ver.) (桑名江)": [
         "anime"
       ]
-    }
-  },
-  {
-    "name": "ねんね",
-    "cat": 1,
-    "count": 49,
-    "reading": "ねんね",
-    "kana": "ね",
-    "row": "な",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/eD-eYaQgR0TI3ggQdGrUCQqYbUQiHBa68gUdi0jRMDrYMM43UGWPcnkEMZRQtu9yA37QxdUk=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "Aria",
-      "Unveil",
-      "ミライ＝テレポート",
-      "多分、君と最後の海",
-      "プライオリティ",
-      "4月25日",
-      "ポストシェルター",
-      "曖昧信仰",
-      "ハルノ寂寞",
-      "さよならはきえない",
-      "Cigarette",
-      "月もねむる夜",
-      "天使を見たんだ",
-      "天使",
-      "As usual",
-      "BO-ZU",
-      "さよならセブンスター",
-      "この街に咲く",
-      "illusion",
-      "東京駅",
-      "致支量",
-      "キルマー",
-      "ディスコ",
-      "ゴースト",
-      "ワンダーランド",
-      "タイニーバニー",
-      "Q極進化論",
-      "ワンダーワームホール",
-      "ナイトルール",
-      "ダスト",
-      "シエレトワール",
-      "奈落",
-      "Summering",
-      "センティメント",
-      "熱風",
-      "スカイライン",
-      "ひみつの小学生",
-      "同級生",
-      "She",
-      "生命",
-      "渦をまく夕方",
-      "サマーエンドロール",
-      "E S P R",
-      "ジェーンは凍っていた",
-      "ミステリーワールド",
-      "輝き",
-      "旅人の森",
-      "隣り合わせ",
-      "浮遊"
-    ],
-    "topSongs": [
-      "ミライ=テレポート",
-      "Aria",
-      "Unveil",
-      "イグニッション (feat. ゆある&ねんね)",
-      "NPC (feat. ねんね)"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "nenne"
-    ],
-    "role": "歌い手",
-    "imgType": "youtube_official",
-    "sub": 8400,
-    "subBucket": "under10k",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "DpjPo7nt1T4",
-      "jKBXJXUeAeE",
-      "w5wNu69O2KA",
-      "6_Za11oioDY",
-      "vBGqKeCf1Ps"
-    ],
-    "subDate": "2026-10-28",
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "歌い手"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/channel/UCs3uPR52C76c2psR2K2-yEA",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UCs3uPR52C76c2psR2K2-yEA",
-    "aid": "a_2711c7fa",
-    "sc": {
-      "Aria": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "Unveil": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "ミライ＝テレポート": {
-        "c": [
-          "ねんね"
-        ],
-        "a": [
-          "佐々木聡作"
-        ]
-      },
-      "ミライ=テレポート": {
-        "c": [
-          "ねんね"
-        ],
-        "a": [
-          "佐々木聡作"
-        ]
-      },
-      "イグニッション (feat. ゆある&ねんね)": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "NPC (feat. ねんね)": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "Ghost": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "GHOST": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "NPC": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "あの夏のいつかは": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "メタフィクション": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "春の魔法": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "透明": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "Ours": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "てんせーしたい": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "朝風": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "イノセント": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "あの光だってきっと": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "アナクロニズム": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "この灯が消えるまで": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "Sense": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "まどろみ": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "夜を破って": {
-        "c": [
-          "*Luna"
-        ],
-        "a": [
-          "*Luna"
-        ]
-      },
-      "4月25日": {
-        "c": [
-          "みきとP"
-        ],
-        "a": [
-          "みきとP"
-        ]
-      },
-      "曖昧信仰": {
-        "c": [
-          "ねんね"
-        ],
-        "a": [
-          "なつめ千秋"
-        ]
-      },
-      "月もねむる夜": {
-        "c": [
-          "ねんね"
-        ],
-        "a": [
-          "なつめ千秋"
-        ]
-      },
-      "ミステリーワールド": {
-        "c": [
-          "ねんね"
-        ],
-        "a": []
-      },
-      "輝き": {
-        "c": [
-          "ねんね"
-        ],
-        "a": []
-      },
-      "旅人の森": {
-        "c": [
-          "ねんね"
-        ],
-        "a": []
-      },
-      "隣り合わせ": {
-        "c": [
-          "ねんね"
-        ],
-        "a": []
-      },
-      "浮遊": {
-        "c": [
-          "瀬名航"
-        ],
-        "a": []
-      }
     }
   },
   {
@@ -10190,7 +10197,7 @@
   {
     "name": "MyGO!!!!!",
     "cat": 1,
-    "count": 41,
+    "count": 42,
     "reading": "mygo!!!!!",
     "kana": "",
     "row": "",
@@ -10237,7 +10244,8 @@
       "騒混出",
       "往欄印",
       "世点彩",
-      "迷況指漱"
+      "迷況指漱",
+      "叶有灯"
     ],
     "topSongs": [
       "迷星叫",
@@ -10608,6 +10616,12 @@
       "迷況指漱": {
         "c": [
           "トミタカズキ"
+        ],
+        "a": []
+      },
+      "叶有灯": {
+        "c": [
+          "小田和奏"
         ],
         "a": []
       }
@@ -32649,230 +32663,6 @@
     }
   },
   {
-    "name": "V.W.P",
-    "cat": 1,
-    "count": 14,
-    "reading": "ぶいだぶりゅーぴー",
-    "kana": "ふ",
-    "row": "は",
-    "alpha": "V",
-    "img": "https://yt3.googleusercontent.com/Czvut4CMmIcAfnnG33RP1cMt0sfn-fzWq0xt6Zg2frU4pxPlMQ1n6nRsYeGpSmMob29Wms_hCg=s900-c-k-c0x00ffffff-no-rj",
-    "imgType": "youtube_official",
-    "songs": [
-      "機械の声",
-      "玩具",
-      "再会",
-      "秘密",
-      "祭壇",
-      "輪廻 acoustic ver.",
-      "愛詩",
-      "宣戦",
-      "言霊",
-      "電脳",
-      "定命",
-      "変身",
-      "明日",
-      "言葉"
-    ],
-    "topSongs": [
-      "機械の声",
-      "玩具",
-      "再会",
-      "秘密",
-      "祭壇"
-    ],
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "cbOUUU2vEPE",
-      "I3ViLE5iC54",
-      "",
-      "zpfMTWC0wUc",
-      "DxGTANfhBW8"
-    ],
-    "topStatus": "completed_5_songs",
-    "role": "音楽グループ",
-    "sub": 373000,
-    "subBucket": "100kTo1m",
-    "subDate": "2026-10-29",
-    "vocal": "花譜・理芽・春猿火・ヰ世界情緒・幸祜",
-    "al": [
-      "神椿スタジオ (KAMITSUBAKI STUDIO)"
-    ],
-    "agency": "神椿スタジオ (KAMITSUBAKI STUDIO)",
-    "agencyGroup": "神椿スタジオ",
-    "vocalParts": [
-      {
-        "text": "花譜",
-        "target": "花譜"
-      },
-      {
-        "text": "・",
-        "target": null
-      },
-      {
-        "text": "理芽",
-        "target": "理芽"
-      },
-      {
-        "text": "・",
-        "target": null
-      },
-      {
-        "text": "春猿火",
-        "target": "春猿火"
-      },
-      {
-        "text": "・",
-        "target": null
-      },
-      {
-        "text": "ヰ世界情緒",
-        "target": "ヰ世界情緒"
-      },
-      {
-        "text": "・",
-        "target": null
-      },
-      {
-        "text": "幸祜",
-        "target": "幸祜"
-      }
-    ],
-    "agencyGroupCount": 21,
-    "agencyClickable": true,
-    "memberOf": [],
-    "groupSubRole": "音楽グループ(アニゲー関連)",
-    "roles": [
-      "音楽グループ"
-    ],
-    "profileBio": "V.W.P（Virtual Witch Phenomenon）は、KAMITSUBAKI STUDIOに所属する花譜・理芽・春猿火・ヰ世界情緒・幸祜の5人の電脳魔女によって結成されたバーチャルアーティストグループ。カンザキイオリや水槽らが手がける『魔女』『輪廻』『機械の声』などの「系譜曲」を中心に、5人の歌声が交錯する重厚な音楽世界を展開している。",
-    "ytChannelUrl": "https://www.youtube.com/channel/UCfiSo8tO3WPU-8YOgr4Ba6g",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UCfiSo8tO3WPU-8YOgr4Ba6g",
-    "aid": "a_b200985d",
-    "sc": {
-      "機械の声": {
-        "c": [
-          "カンザキイオリ"
-        ],
-        "a": [
-          "カンザキイオリ"
-        ]
-      },
-      "玩具": {
-        "c": [
-          "笹川真生"
-        ],
-        "a": [
-          "笹川真生"
-        ]
-      },
-      "再会": {
-        "c": [
-          "カンザキイオリ"
-        ],
-        "a": [
-          "カンザキイオリ"
-        ]
-      },
-      "秘密": {
-        "c": [
-          "たかやん"
-        ],
-        "a": [
-          "Giga"
-        ]
-      },
-      "祭壇": {
-        "c": [
-          "カンザキイオリ"
-        ],
-        "a": [
-          "カンザキイオリ"
-        ]
-      },
-      "輪廻 acoustic ver.": {
-        "c": [
-          "カンザキイオリ"
-        ],
-        "a": [
-          "カンザキイオリ"
-        ]
-      },
-      "愛詩": {
-        "c": [
-          "カンザキイオリ"
-        ],
-        "a": [
-          "カンザキイオリ"
-        ]
-      },
-      "宣戦": {
-        "c": [
-          "カンザキイオリ"
-        ],
-        "a": [
-          "カンザキイオリ"
-        ]
-      },
-      "言霊": {
-        "c": [
-          "カンザキイオリ"
-        ],
-        "a": [
-          "カンザキイオリ"
-        ]
-      },
-      "電脳": {
-        "c": [
-          "カンザキイオリ"
-        ],
-        "a": [
-          "カンザキイオリ"
-        ]
-      },
-      "定命": {
-        "c": [
-          "カンザキイオリ"
-        ],
-        "a": [
-          "宅見将典"
-        ]
-      },
-      "変身": {
-        "c": [
-          "カンザキイオリ"
-        ],
-        "a": [
-          "カンザキイオリ"
-        ]
-      },
-      "明日": {
-        "c": [
-          "大沼パセリ"
-        ],
-        "a": [
-          "安宅秀紀"
-        ]
-      },
-      "言葉": {
-        "c": [
-          "香椎モイミ"
-        ],
-        "a": [
-          "香椎モイミ"
-        ]
-      }
-    }
-  },
-  {
     "name": "癒月ちょこ",
     "cat": 1,
     "count": 14,
@@ -34075,6 +33865,233 @@
         "other"
       ]
     }
+  },
+  {
+    "name": "V.W.P",
+    "cat": 1,
+    "count": 13,
+    "reading": "ぶいだぶりゅーぴー",
+    "kana": "ふ",
+    "row": "は",
+    "alpha": "V",
+    "img": "https://yt3.googleusercontent.com/Czvut4CMmIcAfnnG33RP1cMt0sfn-fzWq0xt6Zg2frU4pxPlMQ1n6nRsYeGpSmMob29Wms_hCg=s900-c-k-c0x00ffffff-no-rj",
+    "imgType": "youtube_official",
+    "songs": [
+      "機械の声",
+      "玩具",
+      "再会",
+      "秘密",
+      "祭壇",
+      "輪廻 acoustic ver.",
+      "愛詩",
+      "宣戦",
+      "言霊",
+      "電脳",
+      "定命",
+      "変身",
+      "明日",
+      "言葉"
+    ],
+    "topSongs": [
+      "機械の声",
+      "玩具",
+      "再会",
+      "秘密",
+      "祭壇"
+    ],
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "cbOUUU2vEPE",
+      "I3ViLE5iC54",
+      "",
+      "zpfMTWC0wUc",
+      "DxGTANfhBW8"
+    ],
+    "topStatus": "completed_5_songs",
+    "role": "音楽グループ",
+    "sub": 373000,
+    "subBucket": "100kTo1m",
+    "subDate": "2026-10-29",
+    "vocal": "花譜・理芽・春猿火・ヰ世界情緒・幸祜",
+    "al": [
+      "神椿スタジオ (KAMITSUBAKI STUDIO)"
+    ],
+    "agency": "神椿スタジオ (KAMITSUBAKI STUDIO)",
+    "agencyGroup": "神椿スタジオ",
+    "vocalParts": [
+      {
+        "text": "花譜",
+        "target": "花譜"
+      },
+      {
+        "text": "・",
+        "target": null
+      },
+      {
+        "text": "理芽",
+        "target": "理芽"
+      },
+      {
+        "text": "・",
+        "target": null
+      },
+      {
+        "text": "春猿火",
+        "target": "春猿火"
+      },
+      {
+        "text": "・",
+        "target": null
+      },
+      {
+        "text": "ヰ世界情緒",
+        "target": "ヰ世界情緒"
+      },
+      {
+        "text": "・",
+        "target": null
+      },
+      {
+        "text": "幸祜",
+        "target": "幸祜"
+      }
+    ],
+    "agencyGroupCount": 21,
+    "agencyClickable": true,
+    "memberOf": [],
+    "groupSubRole": "音楽グループ(アニゲー関連)",
+    "roles": [
+      "音楽グループ"
+    ],
+    "profileBio": "V.W.P（Virtual Witch Phenomenon）は、KAMITSUBAKI STUDIOに所属する花譜・理芽・春猿火・ヰ世界情緒・幸祜の5人の電脳魔女によって結成されたバーチャルアーティストグループ。カンザキイオリや水槽らが手がける『魔女』『輪廻』『機械の声』などの「系譜曲」を中心に、5人の歌声が交錯する重厚な音楽世界を展開している。",
+    "ytChannelUrl": "https://www.youtube.com/channel/UCfiSo8tO3WPU-8YOgr4Ba6g",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UCfiSo8tO3WPU-8YOgr4Ba6g",
+    "aid": "a_b200985d",
+    "sc": {
+      "機械の声": {
+        "c": [
+          "カンザキイオリ"
+        ],
+        "a": [
+          "カンザキイオリ"
+        ]
+      },
+      "玩具": {
+        "c": [
+          "笹川真生"
+        ],
+        "a": [
+          "笹川真生"
+        ]
+      },
+      "再会": {
+        "c": [
+          "カンザキイオリ"
+        ],
+        "a": [
+          "カンザキイオリ"
+        ]
+      },
+      "秘密": {
+        "c": [
+          "たかやん"
+        ],
+        "a": [
+          "Giga"
+        ]
+      },
+      "祭壇": {
+        "c": [
+          "カンザキイオリ"
+        ],
+        "a": [
+          "カンザキイオリ"
+        ]
+      },
+      "輪廻 acoustic ver.": {
+        "c": [
+          "カンザキイオリ"
+        ],
+        "a": [
+          "カンザキイオリ"
+        ]
+      },
+      "愛詩": {
+        "c": [
+          "カンザキイオリ"
+        ],
+        "a": [
+          "カンザキイオリ"
+        ]
+      },
+      "宣戦": {
+        "c": [
+          "カンザキイオリ"
+        ],
+        "a": [
+          "カンザキイオリ"
+        ]
+      },
+      "言霊": {
+        "c": [
+          "カンザキイオリ"
+        ],
+        "a": [
+          "カンザキイオリ"
+        ]
+      },
+      "電脳": {
+        "c": [
+          "カンザキイオリ"
+        ],
+        "a": [
+          "カンザキイオリ"
+        ]
+      },
+      "定命": {
+        "c": [
+          "カンザキイオリ"
+        ],
+        "a": [
+          "宅見将典"
+        ]
+      },
+      "変身": {
+        "c": [
+          "カンザキイオリ"
+        ],
+        "a": [
+          "カンザキイオリ"
+        ]
+      },
+      "明日": {
+        "c": [
+          "大沼パセリ"
+        ],
+        "a": [
+          "安宅秀紀"
+        ]
+      },
+      "言葉": {
+        "c": [
+          "香椎モイミ"
+        ],
+        "a": [
+          "香椎モイミ"
+        ]
+      }
+    },
+    "mugen2HiddenSongs": [
+      "電脳"
+    ]
   },
   {
     "name": "美古途",
@@ -35927,6 +35944,175 @@
     }
   },
   {
+    "name": "しほ",
+    "cat": 1,
+    "count": 12,
+    "reading": "しほ",
+    "kana": "し",
+    "row": "さ",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/IWk24KAZE1-UCo6xbxd9Q5zX-YL5PCjGVSbJsRJ75gLEUqQjL2tpS3T6cpjWhzq_ijywrQ2Gcw=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "花時計 piano arrange",
+      "解けない夏",
+      "No Logic",
+      "ジャガーノート",
+      "HALO",
+      "ジェリーフィッシュ",
+      "Fire◎Flower",
+      "夏はぐれ 〖Official Music Video〗",
+      "1/6 -out of the gravity-",
+      "Cry for the Moon",
+      "MARBLE",
+      "Finder"
+    ],
+    "topSongs": [
+      "花時計 piano arrange",
+      "解けない夏",
+      "No Logic",
+      "ジャガーノート",
+      "HALO"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "shiho",
+      "siho"
+    ],
+    "role": "歌い手",
+    "imgType": "youtube_official",
+    "sub": 163000,
+    "subBucket": "100kTo1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "zqjOKjBRq-g",
+      "lKnDDGaW3_o",
+      "taeC5IBnF7Y",
+      "jhE8XYbmroA",
+      "2Dg63T9sJws"
+    ],
+    "subDate": "2026-10-27",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UC3i4x9_cRUfIBhtDDAlBS3w",
+    "youtubeChannelId": "UC3i4x9_cRUfIBhtDDAlBS3w",
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "歌い手"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/channel/UC3i4x9_cRUfIBhtDDAlBS3w",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "aid": "a_466d5a2a",
+    "sc": {
+      "花時計 piano arrange": {
+        "c": [
+          "ねこぼーろ"
+        ],
+        "a": [
+          "ねこぼーろ"
+        ]
+      },
+      "解けない夏": {
+        "c": [
+          "Aqu3ra"
+        ],
+        "a": [
+          "Aqu3ra"
+        ]
+      },
+      "No Logic": {
+        "c": [
+          "ジミーサムP"
+        ],
+        "a": [
+          "ジミーサムP"
+        ]
+      },
+      "ジャガーノート": {
+        "c": [
+          "夏代孝明"
+        ],
+        "a": [
+          "夏代孝明"
+        ]
+      },
+      "HALO": {
+        "c": [
+          "れるりり"
+        ],
+        "a": [
+          "れるりり"
+        ]
+      },
+      "ジェリーフィッシュ": {
+        "c": [
+          "キタニタツヤ"
+        ],
+        "a": [
+          "キタニタツヤ"
+        ]
+      },
+      "Fire◎Flower": {
+        "c": [
+          "halyosy"
+        ],
+        "a": [
+          "halyosy",
+          "is"
+        ]
+      },
+      "夏はぐれ 〖Official Music Video〗": {
+        "c": [
+          "しほ"
+        ],
+        "a": [
+          "しほ"
+        ]
+      },
+      "1/6 -out of the gravity-": {
+        "c": [
+          "ぼーかりおどP"
+        ],
+        "a": [
+          "ぼーかりおどP"
+        ]
+      },
+      "Cry for the Moon": {
+        "c": [
+          "tette"
+        ],
+        "a": [
+          "tette"
+        ]
+      },
+      "MARBLE": {
+        "c": [
+          "TOKOTOKO（西沢さんP）"
+        ],
+        "a": [
+          "TOKOTOKO（西沢さんP）"
+        ]
+      },
+      "Finder": {
+        "c": [
+          "*Luna"
+        ],
+        "a": []
+      }
+    }
+  },
+  {
     "name": "茶太",
     "cat": 1,
     "count": 12,
@@ -37694,168 +37880,6 @@
     }
   },
   {
-    "name": "しほ",
-    "cat": 1,
-    "count": 11,
-    "reading": "しほ",
-    "kana": "し",
-    "row": "さ",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/IWk24KAZE1-UCo6xbxd9Q5zX-YL5PCjGVSbJsRJ75gLEUqQjL2tpS3T6cpjWhzq_ijywrQ2Gcw=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "花時計 piano arrange",
-      "解けない夏",
-      "No Logic",
-      "ジャガーノート",
-      "HALO",
-      "ジェリーフィッシュ",
-      "Fire◎Flower",
-      "夏はぐれ 〖Official Music Video〗",
-      "1/6 -out of the gravity-",
-      "Cry for the Moon",
-      "MARBLE"
-    ],
-    "topSongs": [
-      "花時計 piano arrange",
-      "解けない夏",
-      "No Logic",
-      "ジャガーノート",
-      "HALO"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "shiho",
-      "siho"
-    ],
-    "role": "歌い手",
-    "imgType": "youtube_official",
-    "sub": 163000,
-    "subBucket": "100kTo1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "zqjOKjBRq-g",
-      "lKnDDGaW3_o",
-      "taeC5IBnF7Y",
-      "jhE8XYbmroA",
-      "2Dg63T9sJws"
-    ],
-    "subDate": "2026-10-27",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UC3i4x9_cRUfIBhtDDAlBS3w",
-    "youtubeChannelId": "UC3i4x9_cRUfIBhtDDAlBS3w",
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "歌い手"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/channel/UC3i4x9_cRUfIBhtDDAlBS3w",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "aid": "a_466d5a2a",
-    "sc": {
-      "花時計 piano arrange": {
-        "c": [
-          "ねこぼーろ"
-        ],
-        "a": [
-          "ねこぼーろ"
-        ]
-      },
-      "解けない夏": {
-        "c": [
-          "Aqu3ra"
-        ],
-        "a": [
-          "Aqu3ra"
-        ]
-      },
-      "No Logic": {
-        "c": [
-          "ジミーサムP"
-        ],
-        "a": [
-          "ジミーサムP"
-        ]
-      },
-      "ジャガーノート": {
-        "c": [
-          "夏代孝明"
-        ],
-        "a": [
-          "夏代孝明"
-        ]
-      },
-      "HALO": {
-        "c": [
-          "れるりり"
-        ],
-        "a": [
-          "れるりり"
-        ]
-      },
-      "ジェリーフィッシュ": {
-        "c": [
-          "キタニタツヤ"
-        ],
-        "a": [
-          "キタニタツヤ"
-        ]
-      },
-      "Fire◎Flower": {
-        "c": [
-          "halyosy"
-        ],
-        "a": [
-          "halyosy",
-          "is"
-        ]
-      },
-      "夏はぐれ 〖Official Music Video〗": {
-        "c": [
-          "しほ"
-        ],
-        "a": [
-          "しほ"
-        ]
-      },
-      "1/6 -out of the gravity-": {
-        "c": [
-          "ぼーかりおどP"
-        ],
-        "a": [
-          "ぼーかりおどP"
-        ]
-      },
-      "Cry for the Moon": {
-        "c": [
-          "tette"
-        ],
-        "a": [
-          "tette"
-        ]
-      },
-      "MARBLE": {
-        "c": [
-          "TOKOTOKO（西沢さんP）"
-        ],
-        "a": [
-          "TOKOTOKO（西沢さんP）"
-        ]
-      }
-    }
-  },
-  {
     "name": "田所あずさ",
     "cat": 1,
     "count": 11,
@@ -39083,6 +39107,165 @@
         "a": [
           "Meis Clauson"
         ]
+      }
+    }
+  },
+  {
+    "name": "燈 (MyGO!!!!!)",
+    "cat": 1,
+    "count": 10,
+    "reading": "あかり",
+    "kana": "あ",
+    "row": "あ",
+    "alpha": "",
+    "img": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/mygo/s3/img_takamatsu-tomori_1.png",
+    "songs": [
+      "恋してる自分すら愛せるんだ",
+      "正しくなれない",
+      "シンデレラボーイ",
+      "もしも命が描けたら",
+      "遠心力",
+      "社会距離",
+      "二息歩行 (Reloaded)",
+      "ティアドロップス",
+      "パメラ",
+      "叶有灯"
+    ],
+    "topSongs": [
+      "恋してる自分すら愛せるんだ",
+      "正しくなれない",
+      "シンデレラボーイ",
+      "もしも命が描けたら",
+      "遠心力"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "akari",
+      "燈"
+    ],
+    "role": "キャラ",
+    "imgType": "youtube_official",
+    "sub": null,
+    "subBucket": "unknown",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "swsu_JBv6Ug",
+      "azECAVAWRxI",
+      "SKyIh9ddvck",
+      "uVGIGeTPQVM",
+      "qPv7-zXpq4M"
+    ],
+    "subDate": "2026-10-28",
+    "agency": "BanG Dream!",
+    "agencyGroup": "BanG Dream!",
+    "vocalParts": [],
+    "agencyGroupCount": 18,
+    "agencyClickable": true,
+    "memberOf": [
+      "MyGO!!!!!"
+    ],
+    "groupSubRole": "",
+    "roles": [
+      "キャラ"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/@bang_dream_mygo",
+    "ytChannelLabel": "YouTubeチャンネル（MyGO!!!!!） →",
+    "ytChannelType": "unit",
+    "youtubeChannelUrl": "https://www.youtube.com/@bang_dream_mygo",
+    "aid": "a_781e6396",
+    "sc": {
+      "恋してる自分すら愛せるんだ": {
+        "c": [
+          "HoneyWorks"
+        ],
+        "a": [
+          "HoneyWorks"
+        ]
+      },
+      "正しくなれない": {
+        "c": [
+          "ACAね"
+        ],
+        "a": [
+          "久保田真悟(Jazzin'park)",
+          "100回嘔吐"
+        ]
+      },
+      "シンデレラボーイ": {
+        "c": [
+          "石原慎也"
+        ],
+        "a": [
+          "Saucy Dog"
+        ]
+      },
+      "もしも命が描けたら": {
+        "c": [
+          "Ayase"
+        ],
+        "a": [
+          "Ayase"
+        ]
+      },
+      "遠心力": {
+        "l": [
+          "原口沙輔"
+        ],
+        "c": [
+          "原口沙輔"
+        ],
+        "a": [
+          "原口沙輔"
+        ]
+      },
+      "社会距離": {
+        "c": [
+          "40mP"
+        ],
+        "a": [
+          "40mP"
+        ]
+      },
+      "二息歩行 (Reloaded)": {
+        "l": [
+          "DECO*27"
+        ],
+        "c": [
+          "DECO*27"
+        ],
+        "a": [
+          "DECO*27",
+          "Rockwell"
+        ]
+      },
+      "ティアドロップス": {
+        "c": [
+          "上松範康(Elements Garden)"
+        ],
+        "a": [
+          "藤永龍太郎(Elements Garden)"
+        ]
+      },
+      "パメラ": {
+        "c": [
+          "バルーン"
+        ],
+        "a": [
+          "バルーン"
+        ]
+      },
+      "叶有灯": {
+        "c": [
+          "小田和奏"
+        ],
+        "a": []
       }
     }
   },
@@ -41597,158 +41780,6 @@
         ],
         "a": [
           "ユジー"
-        ]
-      }
-    }
-  },
-  {
-    "name": "燈 (MyGO!!!!!)",
-    "cat": 1,
-    "count": 9,
-    "reading": "あかり",
-    "kana": "あ",
-    "row": "あ",
-    "alpha": "",
-    "img": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/mygo/s3/img_takamatsu-tomori_1.png",
-    "songs": [
-      "恋してる自分すら愛せるんだ",
-      "正しくなれない",
-      "シンデレラボーイ",
-      "もしも命が描けたら",
-      "遠心力",
-      "社会距離",
-      "二息歩行 (Reloaded)",
-      "ティアドロップス",
-      "パメラ"
-    ],
-    "topSongs": [
-      "恋してる自分すら愛せるんだ",
-      "正しくなれない",
-      "シンデレラボーイ",
-      "もしも命が描けたら",
-      "遠心力"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "akari",
-      "燈"
-    ],
-    "role": "キャラ",
-    "imgType": "youtube_official",
-    "sub": null,
-    "subBucket": "unknown",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "swsu_JBv6Ug",
-      "azECAVAWRxI",
-      "SKyIh9ddvck",
-      "uVGIGeTPQVM",
-      "qPv7-zXpq4M"
-    ],
-    "subDate": "2026-10-28",
-    "agency": "BanG Dream!",
-    "agencyGroup": "BanG Dream!",
-    "vocalParts": [],
-    "agencyGroupCount": 18,
-    "agencyClickable": true,
-    "memberOf": [
-      "MyGO!!!!!"
-    ],
-    "groupSubRole": "",
-    "roles": [
-      "キャラ"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/@bang_dream_mygo",
-    "ytChannelLabel": "YouTubeチャンネル（MyGO!!!!!） →",
-    "ytChannelType": "unit",
-    "youtubeChannelUrl": "https://www.youtube.com/@bang_dream_mygo",
-    "aid": "a_781e6396",
-    "sc": {
-      "恋してる自分すら愛せるんだ": {
-        "c": [
-          "HoneyWorks"
-        ],
-        "a": [
-          "HoneyWorks"
-        ]
-      },
-      "正しくなれない": {
-        "c": [
-          "ACAね"
-        ],
-        "a": [
-          "久保田真悟(Jazzin'park)",
-          "100回嘔吐"
-        ]
-      },
-      "シンデレラボーイ": {
-        "c": [
-          "石原慎也"
-        ],
-        "a": [
-          "Saucy Dog"
-        ]
-      },
-      "もしも命が描けたら": {
-        "c": [
-          "Ayase"
-        ],
-        "a": [
-          "Ayase"
-        ]
-      },
-      "遠心力": {
-        "l": [
-          "原口沙輔"
-        ],
-        "c": [
-          "原口沙輔"
-        ],
-        "a": [
-          "原口沙輔"
-        ]
-      },
-      "社会距離": {
-        "c": [
-          "40mP"
-        ],
-        "a": [
-          "40mP"
-        ]
-      },
-      "二息歩行 (Reloaded)": {
-        "l": [
-          "DECO*27"
-        ],
-        "c": [
-          "DECO*27"
-        ],
-        "a": [
-          "DECO*27",
-          "Rockwell"
-        ]
-      },
-      "ティアドロップス": {
-        "c": [
-          "上松範康(Elements Garden)"
-        ],
-        "a": [
-          "藤永龍太郎(Elements Garden)"
-        ]
-      },
-      "パメラ": {
-        "c": [
-          "バルーン"
-        ],
-        "a": [
-          "バルーン"
         ]
       }
     }
@@ -45309,171 +45340,6 @@
         ]
       }
     }
-  },
-  {
-    "name": "風真いろは",
-    "cat": 1,
-    "count": 8,
-    "reading": "かざまいろは",
-    "kana": "か",
-    "row": "か",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/gq-oA6rRB25b8hLDHhsLqcU1ZSmuuEtIDQabDoaZV1NS-rwAzOit4RdQHz5Afh3mN4FwYnPIPg=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "風を仰ぎし麗容な",
-      "ハードモード",
-      "風向きエントロピー",
-      "いろはすてっぷ！",
-      "Dreamy Sky",
-      "Dream Shower",
-      "ドリームキャッチピュアいろは！",
-      "ホントノワタシ",
-      "君にしか読めない手紙"
-    ],
-    "topSongs": [
-      "いろはすてっぷ!",
-      "風を仰ぎし麗容な",
-      "魔法少女まじかる☆ござる",
-      "ハードモード",
-      "風向きエントロピー"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "Iroha Kazama",
-      "Kazama Iroha",
-      "kazamairoha",
-      "カザマイロハ",
-      "ホロライブ"
-    ],
-    "role": "Vtuber",
-    "imgType": "youtube_official",
-    "sub": 1150000,
-    "subBucket": "over1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "LO8TO2kdftE",
-      "er-8qqxSpiE",
-      "0djtKywzvsw",
-      "ibQgoUhw5vs",
-      "fDiqCHyUmvE"
-    ],
-    "subDate": "2026-10-27",
-    "agency": "ホロライブ",
-    "agencyGroup": "ホロライブ",
-    "vocalParts": [],
-    "agencyGroupCount": 43,
-    "agencyClickable": true,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "Vtuber"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/channel/UC_vMYWcDjmfdpH6r4TTn1MQ",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UC_vMYWcDjmfdpH6r4TTn1MQ",
-    "aid": "a_02d24e1c",
-    "sc": {
-      "風を仰ぎし麗容な": {
-        "c": [
-          "牛肉",
-          "雄之助"
-        ],
-        "a": [
-          "雄之助"
-        ]
-      },
-      "ハードモード": {
-        "c": [
-          "みきとP"
-        ],
-        "a": [
-          "みきとP"
-        ]
-      },
-      "風向きエントロピー": {
-        "c": [
-          "まふまふ"
-        ],
-        "a": [
-          "まふまふ"
-        ]
-      },
-      "いろはすてっぷ！": {
-        "c": [
-          "40mP"
-        ],
-        "a": [
-          "40mP"
-        ]
-      },
-      "Dreamy Sky": {
-        "c": [
-          "本多友紀(Arte Refact)"
-        ],
-        "a": [
-          "本多友紀(Arte Refact)"
-        ]
-      },
-      "Dream Shower": {
-        "c": [
-          "ハム"
-        ],
-        "a": [
-          "ハム"
-        ]
-      },
-      "ドリームキャッチピュアいろは！": {
-        "c": [
-          "キノシタ"
-        ],
-        "a": [
-          "キノシタ"
-        ]
-      },
-      "ホントノワタシ": {
-        "c": [
-          "傘村トータ"
-        ],
-        "a": [
-          "傘村トータ"
-        ]
-      },
-      "君にしか読めない手紙": {
-        "c": [
-          "40mP"
-        ],
-        "a": [
-          "40mP"
-        ]
-      },
-      "いろはすてっぷ!": {
-        "c": [
-          "40mP"
-        ],
-        "a": [
-          "40mP"
-        ]
-      },
-      "魔法少女まじかる☆ござる": {
-        "c": [
-          "まろん(IOSYS)"
-        ],
-        "a": [
-          "まろん(IOSYS)"
-        ]
-      }
-    },
-    "mugen2HiddenSongs": [
-      "ドリームキャッチピュアいろは！"
-    ]
   },
   {
     "name": "綺沙良",
@@ -49368,6 +49234,172 @@
         ]
       }
     }
+  },
+  {
+    "name": "風真いろは",
+    "cat": 1,
+    "count": 7,
+    "reading": "かざまいろは",
+    "kana": "か",
+    "row": "か",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/gq-oA6rRB25b8hLDHhsLqcU1ZSmuuEtIDQabDoaZV1NS-rwAzOit4RdQHz5Afh3mN4FwYnPIPg=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "風を仰ぎし麗容な",
+      "ハードモード",
+      "風向きエントロピー",
+      "いろはすてっぷ！",
+      "Dreamy Sky",
+      "Dream Shower",
+      "ドリームキャッチピュアいろは！",
+      "ホントノワタシ",
+      "君にしか読めない手紙"
+    ],
+    "topSongs": [
+      "いろはすてっぷ!",
+      "風を仰ぎし麗容な",
+      "魔法少女まじかる☆ござる",
+      "ハードモード",
+      "風向きエントロピー"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "Iroha Kazama",
+      "Kazama Iroha",
+      "kazamairoha",
+      "カザマイロハ",
+      "ホロライブ"
+    ],
+    "role": "Vtuber",
+    "imgType": "youtube_official",
+    "sub": 1150000,
+    "subBucket": "over1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "LO8TO2kdftE",
+      "er-8qqxSpiE",
+      "0djtKywzvsw",
+      "ibQgoUhw5vs",
+      "fDiqCHyUmvE"
+    ],
+    "subDate": "2026-10-27",
+    "agency": "ホロライブ",
+    "agencyGroup": "ホロライブ",
+    "vocalParts": [],
+    "agencyGroupCount": 43,
+    "agencyClickable": true,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "Vtuber"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/channel/UC_vMYWcDjmfdpH6r4TTn1MQ",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UC_vMYWcDjmfdpH6r4TTn1MQ",
+    "aid": "a_02d24e1c",
+    "sc": {
+      "風を仰ぎし麗容な": {
+        "c": [
+          "牛肉",
+          "雄之助"
+        ],
+        "a": [
+          "雄之助"
+        ]
+      },
+      "ハードモード": {
+        "c": [
+          "みきとP"
+        ],
+        "a": [
+          "みきとP"
+        ]
+      },
+      "風向きエントロピー": {
+        "c": [
+          "まふまふ"
+        ],
+        "a": [
+          "まふまふ"
+        ]
+      },
+      "いろはすてっぷ！": {
+        "c": [
+          "40mP"
+        ],
+        "a": [
+          "40mP"
+        ]
+      },
+      "Dreamy Sky": {
+        "c": [
+          "本多友紀(Arte Refact)"
+        ],
+        "a": [
+          "本多友紀(Arte Refact)"
+        ]
+      },
+      "Dream Shower": {
+        "c": [
+          "ハム"
+        ],
+        "a": [
+          "ハム"
+        ]
+      },
+      "ドリームキャッチピュアいろは！": {
+        "c": [
+          "キノシタ"
+        ],
+        "a": [
+          "キノシタ"
+        ]
+      },
+      "ホントノワタシ": {
+        "c": [
+          "傘村トータ"
+        ],
+        "a": [
+          "傘村トータ"
+        ]
+      },
+      "君にしか読めない手紙": {
+        "c": [
+          "40mP"
+        ],
+        "a": [
+          "40mP"
+        ]
+      },
+      "いろはすてっぷ!": {
+        "c": [
+          "40mP"
+        ],
+        "a": [
+          "40mP"
+        ]
+      },
+      "魔法少女まじかる☆ござる": {
+        "c": [
+          "まろん(IOSYS)"
+        ],
+        "a": [
+          "まろん(IOSYS)"
+        ]
+      }
+    },
+    "mugen2HiddenSongs": [
+      "ドリームキャッチピュアいろは！",
+      "Dream Shower"
+    ]
   },
   {
     "name": "空白ごっこ",
@@ -72702,6 +72734,128 @@
     }
   },
   {
+    "name": "ゆう。",
+    "cat": 1,
+    "count": 3,
+    "reading": "ゆう",
+    "kana": "ゆ",
+    "row": "や",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/rwzicqvSPorHOShcbsdFM2XBnh6MPp3tNyCkkWue16mM34nlODCOTwDqyN5zEImNiZtvEDwiIA=s240-c-k-c0x00ffffff-no-rj",
+    "imgType": "youtube_official",
+    "songs": [
+      "Brand New",
+      "熱異常",
+      "あいらぶなのだ"
+    ],
+    "topSongs": [
+      "Brand New",
+      "死神",
+      "Henceforth",
+      "カメラロール",
+      "ワールズエンド・ダンスホール"
+    ],
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "eeiIUTAD4zM",
+      "xz7dvSS2lI8",
+      "gx-_C2ymMDs",
+      "5e7YH_bUcZs",
+      "Lmd76iaX2T4"
+    ],
+    "topStatus": "completed_5_songs",
+    "role": "歌い手",
+    "sub": 26000,
+    "subBucket": "10kTo100k",
+    "subDate": "2026-10-29",
+    "vocal": "",
+    "al": [
+      "yuu",
+      "Yuu.",
+      "@Yuu_mr"
+    ],
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "歌い手"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/channel/UCuUJ4A_PeZOFTD5koXQcg5w",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UCuUJ4A_PeZOFTD5koXQcg5w",
+    "aid": "a_f4ffe611",
+    "sc": {
+      "Brand New": {
+        "c": [
+          "烏屋茶房"
+        ],
+        "a": [
+          "篠崎あやと",
+          "橘亮祐"
+        ]
+      },
+      "熱異常": {
+        "c": [
+          "いよわ"
+        ],
+        "a": [
+          "いよわ"
+        ]
+      },
+      "死神": {
+        "c": [
+          "米津玄師"
+        ],
+        "a": [
+          "米津玄師",
+          "坂東祐大"
+        ]
+      },
+      "Henceforth": {
+        "c": [
+          "Orangestar"
+        ],
+        "a": [
+          "Orangestar"
+        ]
+      },
+      "カメラロール": {
+        "c": [
+          "ゆう。"
+        ],
+        "a": [
+          "ゆう。"
+        ]
+      },
+      "ワールズエンド・ダンスホール": {
+        "c": [
+          "wowaka"
+        ],
+        "a": [
+          "wowaka"
+        ]
+      },
+      "あいらぶなのだ": {
+        "c": [
+          "夏代孝明"
+        ],
+        "a": []
+      }
+    }
+  },
+  {
     "name": "結城アイラ",
     "cat": 1,
     "count": 3,
@@ -81303,121 +81457,6 @@
         ],
         "a": [
           "根岸孝旨"
-        ]
-      }
-    }
-  },
-  {
-    "name": "ゆう。",
-    "cat": 1,
-    "count": 2,
-    "reading": "ゆう",
-    "kana": "ゆ",
-    "row": "や",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/rwzicqvSPorHOShcbsdFM2XBnh6MPp3tNyCkkWue16mM34nlODCOTwDqyN5zEImNiZtvEDwiIA=s240-c-k-c0x00ffffff-no-rj",
-    "imgType": "youtube_official",
-    "songs": [
-      "Brand New",
-      "熱異常"
-    ],
-    "topSongs": [
-      "Brand New",
-      "死神",
-      "Henceforth",
-      "カメラロール",
-      "ワールズエンド・ダンスホール"
-    ],
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "eeiIUTAD4zM",
-      "xz7dvSS2lI8",
-      "gx-_C2ymMDs",
-      "5e7YH_bUcZs",
-      "Lmd76iaX2T4"
-    ],
-    "topStatus": "completed_5_songs",
-    "role": "歌い手",
-    "sub": 26000,
-    "subBucket": "10kTo100k",
-    "subDate": "2026-10-29",
-    "vocal": "",
-    "al": [
-      "yuu",
-      "Yuu.",
-      "@Yuu_mr"
-    ],
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "歌い手"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/channel/UCuUJ4A_PeZOFTD5koXQcg5w",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UCuUJ4A_PeZOFTD5koXQcg5w",
-    "aid": "a_f4ffe611",
-    "sc": {
-      "Brand New": {
-        "c": [
-          "烏屋茶房"
-        ],
-        "a": [
-          "篠崎あやと",
-          "橘亮祐"
-        ]
-      },
-      "熱異常": {
-        "c": [
-          "いよわ"
-        ],
-        "a": [
-          "いよわ"
-        ]
-      },
-      "死神": {
-        "c": [
-          "米津玄師"
-        ],
-        "a": [
-          "米津玄師",
-          "坂東祐大"
-        ]
-      },
-      "Henceforth": {
-        "c": [
-          "Orangestar"
-        ],
-        "a": [
-          "Orangestar"
-        ]
-      },
-      "カメラロール": {
-        "c": [
-          "ゆう。"
-        ],
-        "a": [
-          "ゆう。"
-        ]
-      },
-      "ワールズエンド・ダンスホール": {
-        "c": [
-          "wowaka"
-        ],
-        "a": [
-          "wowaka"
         ]
       }
     }
@@ -114445,7 +114484,7 @@
   {
     "name": "初星学園",
     "cat": 2,
-    "count": 31,
+    "count": 32,
     "reading": "はつぼしがくえん",
     "kana": "は",
     "row": "は",
@@ -114482,7 +114521,8 @@
       "FANTASTIC GATHERING!",
       "慟哭のコンチェルト",
       "濡羽色の薄明",
-      "アンバランス"
+      "アンバランス",
+      "海奏ララバイ"
     ],
     "topSongs": [
       "初",
@@ -114805,6 +114845,12 @@
         "a": [
           "MONJOE"
         ]
+      },
+      "海奏ララバイ": {
+        "c": [
+          "PIKASONIC"
+        ],
+        "a": []
       }
     }
   },
