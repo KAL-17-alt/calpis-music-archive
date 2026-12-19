@@ -18124,6 +18124,338 @@
     }
   },
   {
+    "name": "ダズビー",
+    "cat": 1,
+    "count": 25,
+    "reading": "だずびー",
+    "kana": "た",
+    "row": "た",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/551vPcZVNuJW4qqL3xGxuuCE9ZAWEIDimwiPaMkTaf89-bgonrdj4B_UwyfngkBq4mXsUYaa1g=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "エイプリル (mol-74)",
+      "従属ふりったー",
+      "Adios",
+      "才能",
+      "LoveXposer",
+      "やまない",
+      "ビターロス",
+      "ガーデン",
+      "シンパシー",
+      "bamu",
+      "Fade Into Starlight",
+      "The Starborn",
+      "Bitter Loss",
+      "ウワサのあの子 (紫 今)",
+      "Parallel World",
+      "Ibitsuna Kotoba (Wanna be honest) (Unplugged Version)",
+      "ブレインロット (東京真中)",
+      "おやすみルーシー",
+      "烏 (米津玄師)",
+      "あぶく(ヨルシカ)",
+      "give it back (Cö shu Nie)",
+      "千鳥 (ヨルシカ)",
+      "DEADPOOL",
+      "염라(Karma) (달의하루)",
+      "クリスマスソング"
+    ],
+    "topSongs": [
+      "忘れじの言の葉",
+      "愛じゃない",
+      "口笛で愛は歌えない",
+      "いのちの名前",
+      "蜜月アン・ドゥ・トロワ"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "DAZBEE",
+      "dazubi"
+    ],
+    "role": "歌い手",
+    "imgType": "youtube_official",
+    "sub": 1540000,
+    "subBucket": "over1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "DGQXhMY1Xpk",
+      "q92TJD4wxF4",
+      "58tAL6TkTmI",
+      "dUeIAvmN45M",
+      "8-62aIc0nQ8"
+    ],
+    "subDate": "2026-10-27",
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "歌い手"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/@Dazbeeee",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/@Dazbeeee",
+    "aid": "a_422f4368",
+    "sc": {
+      "エイプリル (mol-74)": {
+        "c": [
+          "武市和希"
+        ],
+        "a": [
+          "mol-74"
+        ]
+      },
+      "従属ふりったー": {
+        "c": [
+          "koyori"
+        ],
+        "a": [
+          "koyori"
+        ]
+      },
+      "Adios": {
+        "c": [
+          "Chinozo"
+        ],
+        "a": [
+          "Chinozo"
+        ]
+      },
+      "才能": {
+        "c": [
+          "Chinozo"
+        ],
+        "a": [
+          "Chinozo"
+        ]
+      },
+      "LoveXposer": {
+        "c": [
+          "REQ"
+        ],
+        "a": [
+          "REQ"
+        ]
+      },
+      "やまない": {
+        "c": [
+          "REQ"
+        ],
+        "a": [
+          "REQ"
+        ]
+      },
+      "ビターロス": {
+        "c": [
+          "REQ"
+        ],
+        "a": [
+          "REQ"
+        ]
+      },
+      "ガーデン": {
+        "c": [
+          "藤井風"
+        ],
+        "a": [
+          "Yaffle"
+        ]
+      },
+      "シンパシー": {
+        "c": [
+          "REQ"
+        ],
+        "a": [
+          "REQ"
+        ]
+      },
+      "bamu": {
+        "c": [
+          "REQ"
+        ],
+        "a": [
+          "REQ"
+        ]
+      },
+      "Fade Into Starlight": {
+        "c": [
+          "HoYo-MiX"
+        ],
+        "a": [
+          "HoYo-MiX"
+        ]
+      },
+      "The Starborn": {
+        "c": [
+          "REQ"
+        ],
+        "a": [
+          "REQ"
+        ]
+      },
+      "Bitter Loss": {
+        "c": [
+          "REQ"
+        ],
+        "a": [
+          "REQ"
+        ]
+      },
+      "ウワサのあの子 (紫 今)": {
+        "c": [
+          "紫今"
+        ],
+        "a": [
+          "紫今"
+        ]
+      },
+      "Parallel World": {
+        "c": [
+          "REQ"
+        ],
+        "a": [
+          "REQ"
+        ]
+      },
+      "Ibitsuna Kotoba (Wanna be honest) (Unplugged Version)": {
+        "c": [
+          "REQ"
+        ],
+        "a": [
+          "REQ"
+        ]
+      },
+      "ブレインロット (東京真中)": {
+        "c": [
+          "東京真中"
+        ],
+        "a": [
+          "東京真中"
+        ]
+      },
+      "おやすみルーシー": {
+        "c": [
+          "REQ"
+        ],
+        "a": [
+          "REQ"
+        ]
+      },
+      "烏 (米津玄師)": {
+        "c": [
+          "米津玄師"
+        ],
+        "a": [
+          "米津玄師"
+        ]
+      },
+      "あぶく(ヨルシカ)": {
+        "c": [
+          "n-buna"
+        ],
+        "a": [
+          "n-buna"
+        ]
+      },
+      "give it back (Cö shu Nie)": {
+        "c": [
+          "中村未来"
+        ],
+        "a": [
+          "Cö shu Nie"
+        ]
+      },
+      "千鳥 (ヨルシカ)": {
+        "c": [
+          "n-buna"
+        ],
+        "a": [
+          "n-buna"
+        ]
+      },
+      "DEADPOOL": {
+        "c": [
+          "春野"
+        ],
+        "a": [
+          "春野"
+        ]
+      },
+      "염라(Karma) (달의하루)": {
+        "c": [
+          "Ampstyle"
+        ],
+        "a": [
+          "Ampstyle"
+        ]
+      },
+      "忘れじの言の葉": {
+        "c": [
+          "砂守岳央"
+        ],
+        "a": [
+          "砂守岳央",
+          "松岡美弥子"
+        ]
+      },
+      "愛じゃない": {
+        "c": [
+          "Meis Clauson"
+        ],
+        "a": [
+          "Meis Clauson"
+        ]
+      },
+      "口笛で愛は歌えない": {
+        "c": [
+          "春野"
+        ],
+        "a": [
+          "春野"
+        ]
+      },
+      "いのちの名前": {
+        "c": [
+          "久石譲"
+        ],
+        "a": [
+          "久石譲"
+        ]
+      },
+      "蜜月アン・ドゥ・トロワ": {
+        "c": [
+          "DATEKEN"
+        ],
+        "a": [
+          "DATEKEN"
+        ]
+      },
+      "クリスマスソング": {
+        "c": [
+          "清水依与吏"
+        ],
+        "a": [
+          "REQ"
+        ]
+      }
+    },
+    "songOrigCats": {
+      "DEADPOOL": [
+        "other"
+      ]
+    }
+  },
+  {
     "name": "妃那子",
     "cat": 1,
     "count": 25,
@@ -19296,329 +19628,6 @@
           "鈴木雅也"
         ]
       }
-    }
-  },
-  {
-    "name": "ダズビー",
-    "cat": 1,
-    "count": 24,
-    "reading": "だずびー",
-    "kana": "た",
-    "row": "た",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/551vPcZVNuJW4qqL3xGxuuCE9ZAWEIDimwiPaMkTaf89-bgonrdj4B_UwyfngkBq4mXsUYaa1g=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "エイプリル (mol-74)",
-      "従属ふりったー",
-      "Adios",
-      "才能",
-      "LoveXposer",
-      "やまない",
-      "ビターロス",
-      "ガーデン",
-      "シンパシー",
-      "bamu",
-      "Fade Into Starlight",
-      "The Starborn",
-      "Bitter Loss",
-      "ウワサのあの子 (紫 今)",
-      "Parallel World",
-      "Ibitsuna Kotoba (Wanna be honest) (Unplugged Version)",
-      "ブレインロット (東京真中)",
-      "おやすみルーシー",
-      "烏 (米津玄師)",
-      "あぶく(ヨルシカ)",
-      "give it back (Cö shu Nie)",
-      "千鳥 (ヨルシカ)",
-      "DEADPOOL",
-      "염라(Karma) (달의하루)"
-    ],
-    "topSongs": [
-      "忘れじの言の葉",
-      "愛じゃない",
-      "口笛で愛は歌えない",
-      "いのちの名前",
-      "蜜月アン・ドゥ・トロワ"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "DAZBEE",
-      "dazubi"
-    ],
-    "role": "歌い手",
-    "imgType": "youtube_official",
-    "sub": 1540000,
-    "subBucket": "over1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "DGQXhMY1Xpk",
-      "q92TJD4wxF4",
-      "58tAL6TkTmI",
-      "dUeIAvmN45M",
-      "8-62aIc0nQ8"
-    ],
-    "subDate": "2026-10-27",
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "歌い手"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/@Dazbeeee",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/@Dazbeeee",
-    "aid": "a_422f4368",
-    "sc": {
-      "エイプリル (mol-74)": {
-        "c": [
-          "武市和希"
-        ],
-        "a": [
-          "mol-74"
-        ]
-      },
-      "従属ふりったー": {
-        "c": [
-          "koyori"
-        ],
-        "a": [
-          "koyori"
-        ]
-      },
-      "Adios": {
-        "c": [
-          "Chinozo"
-        ],
-        "a": [
-          "Chinozo"
-        ]
-      },
-      "才能": {
-        "c": [
-          "Chinozo"
-        ],
-        "a": [
-          "Chinozo"
-        ]
-      },
-      "LoveXposer": {
-        "c": [
-          "REQ"
-        ],
-        "a": [
-          "REQ"
-        ]
-      },
-      "やまない": {
-        "c": [
-          "REQ"
-        ],
-        "a": [
-          "REQ"
-        ]
-      },
-      "ビターロス": {
-        "c": [
-          "REQ"
-        ],
-        "a": [
-          "REQ"
-        ]
-      },
-      "ガーデン": {
-        "c": [
-          "藤井風"
-        ],
-        "a": [
-          "Yaffle"
-        ]
-      },
-      "シンパシー": {
-        "c": [
-          "REQ"
-        ],
-        "a": [
-          "REQ"
-        ]
-      },
-      "bamu": {
-        "c": [
-          "REQ"
-        ],
-        "a": [
-          "REQ"
-        ]
-      },
-      "Fade Into Starlight": {
-        "c": [
-          "HoYo-MiX"
-        ],
-        "a": [
-          "HoYo-MiX"
-        ]
-      },
-      "The Starborn": {
-        "c": [
-          "REQ"
-        ],
-        "a": [
-          "REQ"
-        ]
-      },
-      "Bitter Loss": {
-        "c": [
-          "REQ"
-        ],
-        "a": [
-          "REQ"
-        ]
-      },
-      "ウワサのあの子 (紫 今)": {
-        "c": [
-          "紫今"
-        ],
-        "a": [
-          "紫今"
-        ]
-      },
-      "Parallel World": {
-        "c": [
-          "REQ"
-        ],
-        "a": [
-          "REQ"
-        ]
-      },
-      "Ibitsuna Kotoba (Wanna be honest) (Unplugged Version)": {
-        "c": [
-          "REQ"
-        ],
-        "a": [
-          "REQ"
-        ]
-      },
-      "ブレインロット (東京真中)": {
-        "c": [
-          "東京真中"
-        ],
-        "a": [
-          "東京真中"
-        ]
-      },
-      "おやすみルーシー": {
-        "c": [
-          "REQ"
-        ],
-        "a": [
-          "REQ"
-        ]
-      },
-      "烏 (米津玄師)": {
-        "c": [
-          "米津玄師"
-        ],
-        "a": [
-          "米津玄師"
-        ]
-      },
-      "あぶく(ヨルシカ)": {
-        "c": [
-          "n-buna"
-        ],
-        "a": [
-          "n-buna"
-        ]
-      },
-      "give it back (Cö shu Nie)": {
-        "c": [
-          "中村未来"
-        ],
-        "a": [
-          "Cö shu Nie"
-        ]
-      },
-      "千鳥 (ヨルシカ)": {
-        "c": [
-          "n-buna"
-        ],
-        "a": [
-          "n-buna"
-        ]
-      },
-      "DEADPOOL": {
-        "c": [
-          "春野"
-        ],
-        "a": [
-          "春野"
-        ]
-      },
-      "염라(Karma) (달의하루)": {
-        "c": [
-          "Ampstyle"
-        ],
-        "a": [
-          "Ampstyle"
-        ]
-      },
-      "忘れじの言の葉": {
-        "c": [
-          "砂守岳央"
-        ],
-        "a": [
-          "砂守岳央",
-          "松岡美弥子"
-        ]
-      },
-      "愛じゃない": {
-        "c": [
-          "Meis Clauson"
-        ],
-        "a": [
-          "Meis Clauson"
-        ]
-      },
-      "口笛で愛は歌えない": {
-        "c": [
-          "春野"
-        ],
-        "a": [
-          "春野"
-        ]
-      },
-      "いのちの名前": {
-        "c": [
-          "久石譲"
-        ],
-        "a": [
-          "久石譲"
-        ]
-      },
-      "蜜月アン・ドゥ・トロワ": {
-        "c": [
-          "DATEKEN"
-        ],
-        "a": [
-          "DATEKEN"
-        ]
-      }
-    },
-    "songOrigCats": {
-      "DEADPOOL": [
-        "other"
-      ]
     }
   },
   {

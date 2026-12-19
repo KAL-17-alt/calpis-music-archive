@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-19",
+    "timestamp": "2026-12-19T00:01:34Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_422f4368",
+    "artist": "ダズビー",
+    "song": "クリスマスソング",
+    "type": "cover",
+    "confidence": 1.0,
+    "videoId": "BNTZXP7r2j0",
+    "reason": "既存名義「ダズビー」と照合一致（チャンネル・動画メタデータで根拠確認済み）",
+    "status": "success"
+  },
+  {
     "date": "2026-12-15",
     "timestamp": "2026-12-15T15:12:24Z",
     "action": "hidden_by_mugen2_deletion",
