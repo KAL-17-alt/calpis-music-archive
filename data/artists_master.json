@@ -5615,6 +5615,559 @@
     }
   },
   {
+    "name": "幸祜",
+    "cat": 1,
+    "count": 54,
+    "reading": "ここ",
+    "kana": "こ",
+    "row": "か",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/_Haw656GMKazhN0WaWPQW0WcoHjRwV-c5AQNLcykiSFr1dvPV7RYwUE6W19PCIwdYrqeYSztbg=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "瞑目",
+      "詩月灯りに幸福を",
+      "YUBIKIRI-GENMAN",
+      "月時雨",
+      "Abstractions Void",
+      "ナナシノウタ",
+      "ClimBinge",
+      "始まりの銃声",
+      "ミラージュコード",
+      "TIME",
+      "MiMi Cry",
+      "Lullaby",
+      "カスミソウ",
+      "むすんでひらいて",
+      "ゲンフウケイ",
+      "白昼夢",
+      "LIT",
+      "花と蜜",
+      "錘",
+      "the last bullet",
+      "harmony",
+      "レイヴン・フリージア",
+      "夜光を呼ぶ",
+      "この世界に口づけを",
+      "bliss",
+      "Revy",
+      "ASH",
+      "ANTINOMY",
+      "オレンジ",
+      "在処",
+      "私を纏う",
+      "閃光の彼方",
+      "Kazura",
+      "暴力的イグノランス",
+      "歯車",
+      "此処へ",
+      "切り咲く",
+      "Independent Red",
+      "レディメイド",
+      "ジッタードール",
+      "Close to you",
+      "ninelie",
+      "Golden",
+      "コールドケース",
+      "名も無き囚人",
+      "ivory",
+      "ネビリア",
+      "君と出会う",
+      "シャングリラ",
+      "音を鳴らせば",
+      "僕は願うことをやめたんだ",
+      "Phantom",
+      "共回線",
+      "breath of stella"
+    ],
+    "topSongs": [
+      "the last bullet",
+      "白昼夢",
+      "花と蜜",
+      "歯車",
+      "瞑目"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "KOKO",
+      "koko",
+      "ココ",
+      "KAMITSUBAKI STUDIO (神椿スタジオ)"
+    ],
+    "role": "Vsinger",
+    "imgType": "youtube_official",
+    "sub": 345000,
+    "subBucket": "100kTo1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "Sn1ieBOLGB0",
+      "iARPdsJvdIk",
+      "sCQDBTIHF6Y",
+      "EQ_9QAKtUNY",
+      "wvffYyjr5xk"
+    ],
+    "subDate": "2026-10-27",
+    "agency": "KAMITSUBAKI STUDIO (神椿スタジオ)",
+    "agencyGroup": "神椿スタジオ",
+    "vocalParts": [],
+    "agencyGroupCount": 21,
+    "agencyClickable": true,
+    "memberOf": [
+      "V.W.P"
+    ],
+    "groupSubRole": "",
+    "roles": [
+      "Vsinger"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/channel/UC7Gow-kNHq21oejSIDg9PAg",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UC7Gow-kNHq21oejSIDg9PAg",
+    "aid": "a_d0dde61f",
+    "sc": {
+      "瞑目": {
+        "c": [
+          "香椎モイミ"
+        ],
+        "a": [
+          "香椎モイミ"
+        ]
+      },
+      "詩月灯りに幸福を": {
+        "c": [
+          "廉"
+        ],
+        "a": [
+          "廉"
+        ]
+      },
+      "YUBIKIRI-GENMAN": {
+        "c": [
+          "Yamato Kasai"
+        ],
+        "a": [
+          "Yamato Kasai"
+        ]
+      },
+      "月時雨": {
+        "c": [
+          "tokiwa"
+        ],
+        "a": [
+          "tokiwa"
+        ]
+      },
+      "Abstractions Void": {
+        "c": [
+          "Feryquitous"
+        ],
+        "a": [
+          "Feryquitous"
+        ]
+      },
+      "ナナシノウタ": {
+        "c": [
+          "大沼パセリ"
+        ],
+        "a": [
+          "大沼パセリ"
+        ]
+      },
+      "ClimBinge": {
+        "c": [
+          "雄之助"
+        ],
+        "a": [
+          "雄之助"
+        ]
+      },
+      "始まりの銃声": {
+        "c": [
+          "コヤマヒデカズ"
+        ],
+        "a": [
+          "コヤマヒデカズ"
+        ]
+      },
+      "ミラージュコード": {
+        "c": [
+          "廉"
+        ],
+        "a": [
+          "廉"
+        ]
+      },
+      "TIME": {
+        "c": [
+          "大沼パセリ"
+        ],
+        "a": [
+          "安宅秀紀"
+        ]
+      },
+      "MiMi Cry": {
+        "c": [
+          "雄之助"
+        ],
+        "a": [
+          "雄之助"
+        ]
+      },
+      "Lullaby": {
+        "c": [
+          "Aira"
+        ],
+        "a": [
+          "Aira"
+        ]
+      },
+      "カスミソウ": {
+        "c": [
+          "Aira"
+        ],
+        "a": [
+          "Aira"
+        ]
+      },
+      "むすんでひらいて": {
+        "c": [
+          "EREN from AliA"
+        ],
+        "a": [
+          "EREN from AliA"
+        ]
+      },
+      "ゲンフウケイ": {
+        "c": [
+          "及川創介",
+          "幸祜"
+        ],
+        "a": [
+          "及川創介"
+        ]
+      },
+      "白昼夢": {
+        "c": [
+          "大沼パセリ"
+        ],
+        "a": [
+          "大沼パセリ"
+        ]
+      },
+      "LIT": {
+        "c": [
+          "大沼パセリ"
+        ],
+        "a": [
+          "大沼パセリ"
+        ]
+      },
+      "花と蜜": {
+        "c": [
+          "大沼パセリ"
+        ],
+        "a": [
+          "大沼パセリ"
+        ]
+      },
+      "錘": {
+        "c": [
+          "大沼パセリ"
+        ],
+        "a": [
+          "大沼パセリ"
+        ]
+      },
+      "the last bullet": {
+        "c": [
+          "DIVELA"
+        ],
+        "a": [
+          "DIVELA"
+        ]
+      },
+      "harmony": {
+        "c": [
+          "Len"
+        ],
+        "a": [
+          "大沼パセリ"
+        ]
+      },
+      "レイヴン・フリージア": {
+        "c": [
+          "香椎モイミ"
+        ],
+        "a": [
+          "香椎モイミ"
+        ]
+      },
+      "夜光を呼ぶ": {
+        "c": [
+          "Feryquitous"
+        ],
+        "a": [
+          "Feryquitous"
+        ]
+      },
+      "この世界に口づけを": {
+        "c": [
+          "Len"
+        ],
+        "a": [
+          "安宅秀紀"
+        ]
+      },
+      "bliss": {
+        "c": [
+          "Feryquitous"
+        ],
+        "a": [
+          "Feryquitous"
+        ]
+      },
+      "Revy": {
+        "c": [
+          "大沼パセリ"
+        ],
+        "a": [
+          "大沼パセリ"
+        ]
+      },
+      "ASH": {
+        "c": [
+          "大沼パセリ"
+        ],
+        "a": [
+          "大沼パセリ"
+        ]
+      },
+      "ANTINOMY": {
+        "c": [
+          "コヤマヒデカズ"
+        ],
+        "a": [
+          "コヤマヒデカズ"
+        ]
+      },
+      "オレンジ": {
+        "c": [
+          "EREN from AliA"
+        ],
+        "a": [
+          "EREN from AliA"
+        ]
+      },
+      "在処": {
+        "c": [
+          "Feryquitous"
+        ],
+        "a": [
+          "Feryquitous"
+        ]
+      },
+      "私を纏う": {
+        "c": [
+          "廉"
+        ],
+        "a": [
+          "廉"
+        ]
+      },
+      "閃光の彼方": {
+        "c": [
+          "Feryquitous"
+        ],
+        "a": [
+          "Feryquitous"
+        ]
+      },
+      "Kazura": {
+        "c": [
+          "雄之助"
+        ],
+        "a": [
+          "雄之助"
+        ]
+      },
+      "暴力的イグノランス": {
+        "c": [
+          "矢野達也"
+        ],
+        "a": [
+          "矢野達也"
+        ]
+      },
+      "歯車": {
+        "c": [
+          "廉"
+        ],
+        "a": [
+          "廉"
+        ]
+      },
+      "此処へ": {
+        "c": [
+          "大沼パセリ"
+        ],
+        "a": [
+          "大沼パセリ"
+        ]
+      },
+      "切り咲く": {
+        "c": [
+          "Aira"
+        ],
+        "a": [
+          "Aira"
+        ]
+      },
+      "Independent Red": {
+        "c": [
+          "Feryquitous"
+        ],
+        "a": [
+          "Feryquitous"
+        ]
+      },
+      "レディメイド": {
+        "c": [
+          "すりぃ"
+        ],
+        "a": [
+          "すりぃ"
+        ]
+      },
+      "ジッタードール": {
+        "c": [
+          "niki"
+        ],
+        "a": [
+          "niki"
+        ]
+      },
+      "Close to you": {
+        "c": [
+          "niki"
+        ],
+        "a": [
+          "niki"
+        ]
+      },
+      "ninelie": {
+        "c": [
+          "澤野弘之"
+        ],
+        "a": [
+          "澤野弘之"
+        ]
+      },
+      "Golden": {
+        "c": [
+          "Feryquitous"
+        ],
+        "a": [
+          "Feryquitous"
+        ]
+      },
+      "コールドケース": {
+        "c": [
+          "大沼パセリ"
+        ],
+        "a": [
+          "大沼パセリ"
+        ]
+      },
+      "名も無き囚人": {
+        "c": [
+          "香椎モイミ"
+        ],
+        "a": [
+          "香椎モイミ"
+        ]
+      },
+      "ivory": {
+        "c": [
+          "Aira"
+        ],
+        "a": [
+          "Aira"
+        ]
+      },
+      "ネビリア": {
+        "c": [
+          "Aira",
+          "GITAMANE"
+        ],
+        "a": [
+          "Aira"
+        ]
+      },
+      "君と出会う": {
+        "c": [
+          "廉"
+        ],
+        "a": [
+          "廉"
+        ]
+      },
+      "シャングリラ": {
+        "c": [
+          "Aira"
+        ],
+        "a": [
+          "Aira"
+        ]
+      },
+      "音を鳴らせば": {
+        "c": [
+          "宍戸翼"
+        ],
+        "a": [
+          "釣俊輔"
+        ]
+      },
+      "僕は願うことをやめたんだ": {
+        "c": [
+          "EREN from AliA"
+        ],
+        "a": [
+          "EREN from AliA"
+        ]
+      },
+      "Phantom": {
+        "c": [
+          "Aira"
+        ],
+        "a": [
+          "Aira"
+        ]
+      },
+      "共回線": {
+        "c": [
+          "Sho from MY FIRST STORY"
+        ],
+        "a": [
+          "Sho from MY FIRST STORY"
+        ]
+      },
+      "breath of stella": {
+        "c": [
+          "針原翼"
+        ],
+        "a": [
+          "棚橋EDDYテルアキ"
+        ]
+      }
+    }
+  },
+  {
     "name": "星街すいせい",
     "cat": 1,
     "count": 54,
@@ -6215,550 +6768,6 @@
         "a": [
           "TAKU INOUE",
           "Hironao Nagayama"
-        ]
-      }
-    }
-  },
-  {
-    "name": "幸祜",
-    "cat": 1,
-    "count": 53,
-    "reading": "ここ",
-    "kana": "こ",
-    "row": "か",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/_Haw656GMKazhN0WaWPQW0WcoHjRwV-c5AQNLcykiSFr1dvPV7RYwUE6W19PCIwdYrqeYSztbg=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "瞑目",
-      "詩月灯りに幸福を",
-      "YUBIKIRI-GENMAN",
-      "月時雨",
-      "Abstractions Void",
-      "ナナシノウタ",
-      "ClimBinge",
-      "始まりの銃声",
-      "ミラージュコード",
-      "TIME",
-      "MiMi Cry",
-      "Lullaby",
-      "カスミソウ",
-      "むすんでひらいて",
-      "ゲンフウケイ",
-      "白昼夢",
-      "LIT",
-      "花と蜜",
-      "錘",
-      "the last bullet",
-      "harmony",
-      "レイヴン・フリージア",
-      "夜光を呼ぶ",
-      "この世界に口づけを",
-      "bliss",
-      "Revy",
-      "ASH",
-      "ANTINOMY",
-      "オレンジ",
-      "在処",
-      "私を纏う",
-      "閃光の彼方",
-      "Kazura",
-      "暴力的イグノランス",
-      "歯車",
-      "此処へ",
-      "切り咲く",
-      "Independent Red",
-      "レディメイド",
-      "ジッタードール",
-      "Close to you",
-      "ninelie",
-      "Golden",
-      "コールドケース",
-      "名も無き囚人",
-      "ivory",
-      "ネビリア",
-      "君と出会う",
-      "シャングリラ",
-      "音を鳴らせば",
-      "僕は願うことをやめたんだ",
-      "Phantom",
-      "共回線"
-    ],
-    "topSongs": [
-      "the last bullet",
-      "白昼夢",
-      "花と蜜",
-      "歯車",
-      "瞑目"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "KOKO",
-      "koko",
-      "ココ",
-      "KAMITSUBAKI STUDIO (神椿スタジオ)"
-    ],
-    "role": "Vsinger",
-    "imgType": "youtube_official",
-    "sub": 345000,
-    "subBucket": "100kTo1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "Sn1ieBOLGB0",
-      "iARPdsJvdIk",
-      "sCQDBTIHF6Y",
-      "EQ_9QAKtUNY",
-      "wvffYyjr5xk"
-    ],
-    "subDate": "2026-10-27",
-    "agency": "KAMITSUBAKI STUDIO (神椿スタジオ)",
-    "agencyGroup": "神椿スタジオ",
-    "vocalParts": [],
-    "agencyGroupCount": 21,
-    "agencyClickable": true,
-    "memberOf": [
-      "V.W.P"
-    ],
-    "groupSubRole": "",
-    "roles": [
-      "Vsinger"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/channel/UC7Gow-kNHq21oejSIDg9PAg",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UC7Gow-kNHq21oejSIDg9PAg",
-    "aid": "a_d0dde61f",
-    "sc": {
-      "瞑目": {
-        "c": [
-          "香椎モイミ"
-        ],
-        "a": [
-          "香椎モイミ"
-        ]
-      },
-      "詩月灯りに幸福を": {
-        "c": [
-          "廉"
-        ],
-        "a": [
-          "廉"
-        ]
-      },
-      "YUBIKIRI-GENMAN": {
-        "c": [
-          "Yamato Kasai"
-        ],
-        "a": [
-          "Yamato Kasai"
-        ]
-      },
-      "月時雨": {
-        "c": [
-          "tokiwa"
-        ],
-        "a": [
-          "tokiwa"
-        ]
-      },
-      "Abstractions Void": {
-        "c": [
-          "Feryquitous"
-        ],
-        "a": [
-          "Feryquitous"
-        ]
-      },
-      "ナナシノウタ": {
-        "c": [
-          "大沼パセリ"
-        ],
-        "a": [
-          "大沼パセリ"
-        ]
-      },
-      "ClimBinge": {
-        "c": [
-          "雄之助"
-        ],
-        "a": [
-          "雄之助"
-        ]
-      },
-      "始まりの銃声": {
-        "c": [
-          "コヤマヒデカズ"
-        ],
-        "a": [
-          "コヤマヒデカズ"
-        ]
-      },
-      "ミラージュコード": {
-        "c": [
-          "廉"
-        ],
-        "a": [
-          "廉"
-        ]
-      },
-      "TIME": {
-        "c": [
-          "大沼パセリ"
-        ],
-        "a": [
-          "安宅秀紀"
-        ]
-      },
-      "MiMi Cry": {
-        "c": [
-          "雄之助"
-        ],
-        "a": [
-          "雄之助"
-        ]
-      },
-      "Lullaby": {
-        "c": [
-          "Aira"
-        ],
-        "a": [
-          "Aira"
-        ]
-      },
-      "カスミソウ": {
-        "c": [
-          "Aira"
-        ],
-        "a": [
-          "Aira"
-        ]
-      },
-      "むすんでひらいて": {
-        "c": [
-          "EREN from AliA"
-        ],
-        "a": [
-          "EREN from AliA"
-        ]
-      },
-      "ゲンフウケイ": {
-        "c": [
-          "及川創介",
-          "幸祜"
-        ],
-        "a": [
-          "及川創介"
-        ]
-      },
-      "白昼夢": {
-        "c": [
-          "大沼パセリ"
-        ],
-        "a": [
-          "大沼パセリ"
-        ]
-      },
-      "LIT": {
-        "c": [
-          "大沼パセリ"
-        ],
-        "a": [
-          "大沼パセリ"
-        ]
-      },
-      "花と蜜": {
-        "c": [
-          "大沼パセリ"
-        ],
-        "a": [
-          "大沼パセリ"
-        ]
-      },
-      "錘": {
-        "c": [
-          "大沼パセリ"
-        ],
-        "a": [
-          "大沼パセリ"
-        ]
-      },
-      "the last bullet": {
-        "c": [
-          "DIVELA"
-        ],
-        "a": [
-          "DIVELA"
-        ]
-      },
-      "harmony": {
-        "c": [
-          "Len"
-        ],
-        "a": [
-          "大沼パセリ"
-        ]
-      },
-      "レイヴン・フリージア": {
-        "c": [
-          "香椎モイミ"
-        ],
-        "a": [
-          "香椎モイミ"
-        ]
-      },
-      "夜光を呼ぶ": {
-        "c": [
-          "Feryquitous"
-        ],
-        "a": [
-          "Feryquitous"
-        ]
-      },
-      "この世界に口づけを": {
-        "c": [
-          "Len"
-        ],
-        "a": [
-          "安宅秀紀"
-        ]
-      },
-      "bliss": {
-        "c": [
-          "Feryquitous"
-        ],
-        "a": [
-          "Feryquitous"
-        ]
-      },
-      "Revy": {
-        "c": [
-          "大沼パセリ"
-        ],
-        "a": [
-          "大沼パセリ"
-        ]
-      },
-      "ASH": {
-        "c": [
-          "大沼パセリ"
-        ],
-        "a": [
-          "大沼パセリ"
-        ]
-      },
-      "ANTINOMY": {
-        "c": [
-          "コヤマヒデカズ"
-        ],
-        "a": [
-          "コヤマヒデカズ"
-        ]
-      },
-      "オレンジ": {
-        "c": [
-          "EREN from AliA"
-        ],
-        "a": [
-          "EREN from AliA"
-        ]
-      },
-      "在処": {
-        "c": [
-          "Feryquitous"
-        ],
-        "a": [
-          "Feryquitous"
-        ]
-      },
-      "私を纏う": {
-        "c": [
-          "廉"
-        ],
-        "a": [
-          "廉"
-        ]
-      },
-      "閃光の彼方": {
-        "c": [
-          "Feryquitous"
-        ],
-        "a": [
-          "Feryquitous"
-        ]
-      },
-      "Kazura": {
-        "c": [
-          "雄之助"
-        ],
-        "a": [
-          "雄之助"
-        ]
-      },
-      "暴力的イグノランス": {
-        "c": [
-          "矢野達也"
-        ],
-        "a": [
-          "矢野達也"
-        ]
-      },
-      "歯車": {
-        "c": [
-          "廉"
-        ],
-        "a": [
-          "廉"
-        ]
-      },
-      "此処へ": {
-        "c": [
-          "大沼パセリ"
-        ],
-        "a": [
-          "大沼パセリ"
-        ]
-      },
-      "切り咲く": {
-        "c": [
-          "Aira"
-        ],
-        "a": [
-          "Aira"
-        ]
-      },
-      "Independent Red": {
-        "c": [
-          "Feryquitous"
-        ],
-        "a": [
-          "Feryquitous"
-        ]
-      },
-      "レディメイド": {
-        "c": [
-          "すりぃ"
-        ],
-        "a": [
-          "すりぃ"
-        ]
-      },
-      "ジッタードール": {
-        "c": [
-          "niki"
-        ],
-        "a": [
-          "niki"
-        ]
-      },
-      "Close to you": {
-        "c": [
-          "niki"
-        ],
-        "a": [
-          "niki"
-        ]
-      },
-      "ninelie": {
-        "c": [
-          "澤野弘之"
-        ],
-        "a": [
-          "澤野弘之"
-        ]
-      },
-      "Golden": {
-        "c": [
-          "Feryquitous"
-        ],
-        "a": [
-          "Feryquitous"
-        ]
-      },
-      "コールドケース": {
-        "c": [
-          "大沼パセリ"
-        ],
-        "a": [
-          "大沼パセリ"
-        ]
-      },
-      "名も無き囚人": {
-        "c": [
-          "香椎モイミ"
-        ],
-        "a": [
-          "香椎モイミ"
-        ]
-      },
-      "ivory": {
-        "c": [
-          "Aira"
-        ],
-        "a": [
-          "Aira"
-        ]
-      },
-      "ネビリア": {
-        "c": [
-          "Aira",
-          "GITAMANE"
-        ],
-        "a": [
-          "Aira"
-        ]
-      },
-      "君と出会う": {
-        "c": [
-          "廉"
-        ],
-        "a": [
-          "廉"
-        ]
-      },
-      "シャングリラ": {
-        "c": [
-          "Aira"
-        ],
-        "a": [
-          "Aira"
-        ]
-      },
-      "音を鳴らせば": {
-        "c": [
-          "宍戸翼"
-        ],
-        "a": [
-          "釣俊輔"
-        ]
-      },
-      "僕は願うことをやめたんだ": {
-        "c": [
-          "EREN from AliA"
-        ],
-        "a": [
-          "EREN from AliA"
-        ]
-      },
-      "Phantom": {
-        "c": [
-          "Aira"
-        ],
-        "a": [
-          "Aira"
-        ]
-      },
-      "共回線": {
-        "c": [
-          "Sho from MY FIRST STORY"
-        ],
-        "a": [
-          "Sho from MY FIRST STORY"
         ]
       }
     }
@@ -22929,6 +22938,261 @@
     }
   },
   {
+    "name": "陽月るるふ",
+    "cat": 1,
+    "count": 21,
+    "reading": "ひづきるるふ",
+    "kana": "ひ",
+    "row": "は",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/MHORcV8UCapiDOqsGnjoggT-4QiHcxL5IV0xhUDLUuo5Z8bLgcq-RRG905_q6wn3Raf8KteAOg=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "朝焼けのとなりに",
+      "バズらない愛",
+      "kunzite",
+      "エンヴィーベイビー",
+      "シンデレラ",
+      "サターン",
+      "正しくなれない",
+      "Rumor ルーマー ( ポリスピカデリー )",
+      "スターライト旅行記",
+      "アヲイチズ",
+      "夜が明けないのなら",
+      "クラルテ",
+      "Glory sun",
+      "ネバーフィクション",
+      "冬がくれた予感",
+      "ジェヘナ(Gehenna)",
+      "ふわり",
+      "slash",
+      "ないない",
+      "Ready Steady",
+      "HAPPY END"
+    ],
+    "topSongs": [
+      "エンヴィーベイビー",
+      "正しくなれない",
+      "ルーマー",
+      "シンデレラ",
+      "朝焼けのとなりに"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "Hizuki Rurufu",
+      "hizukirurufu",
+      "hizukiruruhu",
+      "ヒヅキルルフ"
+    ],
+    "role": "Vsinger",
+    "imgType": "youtube_official",
+    "sub": 107000,
+    "subBucket": "100kTo1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "bYRabZUMEjw",
+      "Wgp-nqUkHHw",
+      "UIfLu05SrdU",
+      "5XIhELt2Wog",
+      "tUYje7adoyo"
+    ],
+    "subDate": "2026-10-27",
+    "youtubeChannelUrl": "https://www.youtube.com/@RurufuHizuki",
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "Vsinger"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/@RurufuHizuki",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "aid": "a_887f14aa",
+    "sc": {
+      "朝焼けのとなりに": {
+        "c": [
+          "青田圭"
+        ],
+        "a": [
+          "パンケーキキャッツ"
+        ]
+      },
+      "バズらない愛": {
+        "c": [
+          "もの憂げ"
+        ],
+        "a": []
+      },
+      "kunzite": {
+        "c": [
+          "narry"
+        ],
+        "a": []
+      },
+      "エンヴィーベイビー": {
+        "c": [
+          "Kanaria"
+        ],
+        "a": [
+          "Kanaria"
+        ]
+      },
+      "シンデレラ": {
+        "c": [
+          "DECO*27"
+        ],
+        "a": [
+          "Rockwell"
+        ]
+      },
+      "サターン": {
+        "c": [
+          "ACAね"
+        ],
+        "a": [
+          "久保田真悟(Jazzin'park)"
+        ]
+      },
+      "正しくなれない": {
+        "c": [
+          "ACAね"
+        ],
+        "a": [
+          "久保田真悟(Jazzin'park)",
+          "100回嘔吐"
+        ]
+      },
+      "Rumor ルーマー ( ポリスピカデリー )": {
+        "c": [
+          "ポリスピカデリー"
+        ],
+        "a": [
+          "ポリスピカデリー"
+        ]
+      },
+      "スターライト旅行記": {
+        "c": [
+          "SAKURAmoti"
+        ],
+        "a": [
+          "SAKURAmoti"
+        ]
+      },
+      "アヲイチズ": {
+        "c": [
+          "アオトケイ"
+        ],
+        "a": [
+          "アオトケイ"
+        ]
+      },
+      "夜が明けないのなら": {
+        "c": [
+          "コヤマヒデカズ"
+        ],
+        "a": [
+          "コヤマヒデカズ"
+        ]
+      },
+      "クラルテ": {
+        "c": [
+          "ANEHOKURO",
+          "尾崎和樹"
+        ],
+        "a": [
+          "尾崎和樹"
+        ]
+      },
+      "Glory sun": {
+        "c": [
+          "buzzG"
+        ],
+        "a": []
+      },
+      "ネバーフィクション": {
+        "c": [
+          "Kanaria"
+        ],
+        "a": [
+          "Kanaria"
+        ]
+      },
+      "冬がくれた予感": {
+        "c": [
+          "佐伯高志"
+        ],
+        "a": [
+          "佐伯高志"
+        ]
+      },
+      "ジェヘナ(Gehenna)": {
+        "c": [
+          "wotaku"
+        ],
+        "a": [
+          "wotaku"
+        ]
+      },
+      "ふわり": {
+        "c": [
+          "MIMI"
+        ],
+        "a": [
+          "MIMI"
+        ]
+      },
+      "slash": {
+        "c": [
+          "馬渕直純"
+        ],
+        "a": [
+          "馬渕直純"
+        ]
+      },
+      "ないない": {
+        "c": [
+          "毛蟹(LIVE LAB.)"
+        ],
+        "a": [
+          "小松一也",
+          "宮野幸子"
+        ]
+      },
+      "Ready Steady": {
+        "c": [
+          "Giga"
+        ],
+        "a": [
+          "Giga"
+        ]
+      },
+      "ルーマー": {
+        "c": [
+          "ポリスピカデリー"
+        ],
+        "a": [
+          "ポリスピカデリー"
+        ]
+      },
+      "HAPPY END": {
+        "c": [
+          "Miyako Matsuoka"
+        ],
+        "a": []
+      }
+    }
+  },
+  {
     "name": "MaiR",
     "cat": 1,
     "count": 20,
@@ -23461,6 +23725,277 @@
         "a": [
           "sakuma."
         ]
+      }
+    }
+  },
+  {
+    "name": "nayuta",
+    "cat": 1,
+    "count": 20,
+    "reading": "nayuta",
+    "kana": "",
+    "row": "",
+    "alpha": "N",
+    "img": "https://yt3.googleusercontent.com/wQArqjCKWIC2RFWdQ87VjAuJRQuWzUhdQAilUF40cMPcDJzP85dZZZMSuQoPZWREDj1RsKy84dI=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "ひとひらを紡いで",
+      "Smiles Left Behind",
+      "遠くなる君",
+      "雪凪",
+      "Midnight Ping",
+      "Imaginary Arcadia",
+      "追慕",
+      "蒼のキャンバス",
+      "Vacancy",
+      "ハルハコブネ",
+      "Echoes Calling",
+      "星掬い",
+      "Aorist",
+      "恋、夏めく。",
+      "君を覚えていたい",
+      "瑠璃も玻璃も照らせば光る",
+      "ne / ne [ヒトらしくあるために]",
+      "時薬",
+      "廻光",
+      "ネガイ"
+    ],
+    "topSongs": [
+      "Decillion Encounter",
+      "until my last breath",
+      "夏空オーケストラ",
+      "贖罪",
+      "星掬い"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "7uta",
+      "なゆた",
+      "ナユタ"
+    ],
+    "role": "歌い手",
+    "imgType": "youtube_official",
+    "sub": 184000,
+    "subBucket": "100kTo1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "S6n8NMv4r2M",
+      "rm3-SKpmQ1M",
+      "GIFWszNqUts",
+      "6B4R2R2aniA",
+      "KJAG70ZzORg"
+    ],
+    "subDate": "2026-10-27",
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [
+      "La prière"
+    ],
+    "groupSubRole": "",
+    "roles": [
+      "歌い手"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/channel/UCmhtmUBjkXOAetnaDq-XJ1g",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UCmhtmUBjkXOAetnaDq-XJ1g",
+    "aid": "a_db890600",
+    "sc": {
+      "ひとひらを紡いで": {
+        "c": [
+          "SperioNz"
+        ],
+        "a": [
+          "SperioNz"
+        ]
+      },
+      "Smiles Left Behind": {
+        "c": [
+          "SperioNz"
+        ],
+        "a": [
+          "SperioNz"
+        ]
+      },
+      "遠くなる君": {
+        "c": [
+          "SperioNz"
+        ],
+        "a": [
+          "SperioNz"
+        ]
+      },
+      "雪凪": {
+        "c": [
+          "SperioNz"
+        ],
+        "a": [
+          "SperioNz"
+        ]
+      },
+      "Midnight Ping": {
+        "c": [
+          "SperioNz"
+        ],
+        "a": [
+          "SperioNz"
+        ]
+      },
+      "Imaginary Arcadia": {
+        "c": [
+          "RD-Sounds"
+        ],
+        "a": [
+          "RD-Sounds"
+        ]
+      },
+      "追慕": {
+        "c": [
+          "SperioNz"
+        ],
+        "a": [
+          "SperioNz"
+        ]
+      },
+      "蒼のキャンバス": {
+        "c": [
+          "SperioNz"
+        ],
+        "a": [
+          "SperioNz"
+        ]
+      },
+      "Vacancy": {
+        "c": [
+          "SperioNz"
+        ],
+        "a": [
+          "SperioNz"
+        ]
+      },
+      "ハルハコブネ": {
+        "c": [
+          "SperioNz"
+        ],
+        "a": [
+          "SperioNz"
+        ]
+      },
+      "Echoes Calling": {
+        "c": [
+          "SperioNz"
+        ],
+        "a": [
+          "SperioNz"
+        ]
+      },
+      "星掬い": {
+        "c": [
+          "SperioNz"
+        ],
+        "a": [
+          "SperioNz"
+        ]
+      },
+      "Aorist": {
+        "c": [
+          "SperioNz"
+        ],
+        "a": [
+          "SperioNz"
+        ]
+      },
+      "恋、夏めく。": {
+        "c": [
+          "SperioNz"
+        ],
+        "a": [
+          "SperioNz"
+        ]
+      },
+      "君を覚えていたい": {
+        "c": [
+          "SperioNz"
+        ],
+        "a": [
+          "SperioNz"
+        ]
+      },
+      "瑠璃も玻璃も照らせば光る": {
+        "c": [
+          "SperioNz"
+        ],
+        "a": [
+          "SperioNz"
+        ]
+      },
+      "ne / ne [ヒトらしくあるために]": {
+        "c": [
+          "bermei.inazawa"
+        ],
+        "a": [
+          "bermei.inazawa"
+        ]
+      },
+      "until my last breath": {
+        "c": [
+          "RD-Sounds"
+        ],
+        "a": [
+          "RD-Sounds"
+        ]
+      },
+      "夏空オーケストラ": {
+        "c": [
+          "RD-Sounds"
+        ],
+        "a": [
+          "RD-Sounds"
+        ]
+      },
+      "贖罪": {
+        "c": [
+          "傘村トータ"
+        ],
+        "a": [
+          "傘村トータ"
+        ]
+      },
+      "Decillion Encounter": {
+        "c": [
+          "藤屋"
+        ],
+        "a": [
+          "藤屋"
+        ]
+      },
+      "時薬": {
+        "c": [
+          "nayuta",
+          "SperioNz"
+        ],
+        "a": []
+      },
+      "廻光": {
+        "c": [
+          "cittan*"
+        ],
+        "a": []
+      },
+      "ネガイ": {
+        "c": [
+          "cittan*"
+        ],
+        "a": []
       }
     }
   },
@@ -24259,254 +24794,6 @@
         ],
         "a": [
           "バルーン"
-        ]
-      }
-    }
-  },
-  {
-    "name": "陽月るるふ",
-    "cat": 1,
-    "count": 20,
-    "reading": "ひづきるるふ",
-    "kana": "ひ",
-    "row": "は",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/MHORcV8UCapiDOqsGnjoggT-4QiHcxL5IV0xhUDLUuo5Z8bLgcq-RRG905_q6wn3Raf8KteAOg=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "朝焼けのとなりに",
-      "バズらない愛",
-      "kunzite",
-      "エンヴィーベイビー",
-      "シンデレラ",
-      "サターン",
-      "正しくなれない",
-      "Rumor ルーマー ( ポリスピカデリー )",
-      "スターライト旅行記",
-      "アヲイチズ",
-      "夜が明けないのなら",
-      "クラルテ",
-      "Glory sun",
-      "ネバーフィクション",
-      "冬がくれた予感",
-      "ジェヘナ(Gehenna)",
-      "ふわり",
-      "slash",
-      "ないない",
-      "Ready Steady"
-    ],
-    "topSongs": [
-      "エンヴィーベイビー",
-      "正しくなれない",
-      "ルーマー",
-      "シンデレラ",
-      "朝焼けのとなりに"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "Hizuki Rurufu",
-      "hizukirurufu",
-      "hizukiruruhu",
-      "ヒヅキルルフ"
-    ],
-    "role": "Vsinger",
-    "imgType": "youtube_official",
-    "sub": 107000,
-    "subBucket": "100kTo1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "bYRabZUMEjw",
-      "Wgp-nqUkHHw",
-      "UIfLu05SrdU",
-      "5XIhELt2Wog",
-      "tUYje7adoyo"
-    ],
-    "subDate": "2026-10-27",
-    "youtubeChannelUrl": "https://www.youtube.com/@RurufuHizuki",
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "Vsinger"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/@RurufuHizuki",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "aid": "a_887f14aa",
-    "sc": {
-      "朝焼けのとなりに": {
-        "c": [
-          "青田圭"
-        ],
-        "a": [
-          "パンケーキキャッツ"
-        ]
-      },
-      "バズらない愛": {
-        "c": [
-          "もの憂げ"
-        ],
-        "a": []
-      },
-      "kunzite": {
-        "c": [
-          "narry"
-        ],
-        "a": []
-      },
-      "エンヴィーベイビー": {
-        "c": [
-          "Kanaria"
-        ],
-        "a": [
-          "Kanaria"
-        ]
-      },
-      "シンデレラ": {
-        "c": [
-          "DECO*27"
-        ],
-        "a": [
-          "Rockwell"
-        ]
-      },
-      "サターン": {
-        "c": [
-          "ACAね"
-        ],
-        "a": [
-          "久保田真悟(Jazzin'park)"
-        ]
-      },
-      "正しくなれない": {
-        "c": [
-          "ACAね"
-        ],
-        "a": [
-          "久保田真悟(Jazzin'park)",
-          "100回嘔吐"
-        ]
-      },
-      "Rumor ルーマー ( ポリスピカデリー )": {
-        "c": [
-          "ポリスピカデリー"
-        ],
-        "a": [
-          "ポリスピカデリー"
-        ]
-      },
-      "スターライト旅行記": {
-        "c": [
-          "SAKURAmoti"
-        ],
-        "a": [
-          "SAKURAmoti"
-        ]
-      },
-      "アヲイチズ": {
-        "c": [
-          "アオトケイ"
-        ],
-        "a": [
-          "アオトケイ"
-        ]
-      },
-      "夜が明けないのなら": {
-        "c": [
-          "コヤマヒデカズ"
-        ],
-        "a": [
-          "コヤマヒデカズ"
-        ]
-      },
-      "クラルテ": {
-        "c": [
-          "ANEHOKURO",
-          "尾崎和樹"
-        ],
-        "a": [
-          "尾崎和樹"
-        ]
-      },
-      "Glory sun": {
-        "c": [
-          "buzzG"
-        ],
-        "a": []
-      },
-      "ネバーフィクション": {
-        "c": [
-          "Kanaria"
-        ],
-        "a": [
-          "Kanaria"
-        ]
-      },
-      "冬がくれた予感": {
-        "c": [
-          "佐伯高志"
-        ],
-        "a": [
-          "佐伯高志"
-        ]
-      },
-      "ジェヘナ(Gehenna)": {
-        "c": [
-          "wotaku"
-        ],
-        "a": [
-          "wotaku"
-        ]
-      },
-      "ふわり": {
-        "c": [
-          "MIMI"
-        ],
-        "a": [
-          "MIMI"
-        ]
-      },
-      "slash": {
-        "c": [
-          "馬渕直純"
-        ],
-        "a": [
-          "馬渕直純"
-        ]
-      },
-      "ないない": {
-        "c": [
-          "毛蟹(LIVE LAB.)"
-        ],
-        "a": [
-          "小松一也",
-          "宮野幸子"
-        ]
-      },
-      "Ready Steady": {
-        "c": [
-          "Giga"
-        ],
-        "a": [
-          "Giga"
-        ]
-      },
-      "ルーマー": {
-        "c": [
-          "ポリスピカデリー"
-        ],
-        "a": [
-          "ポリスピカデリー"
         ]
       }
     }
@@ -25557,263 +25844,6 @@
       "アルストロメリア": [
         "other"
       ]
-    }
-  },
-  {
-    "name": "nayuta",
-    "cat": 1,
-    "count": 18,
-    "reading": "nayuta",
-    "kana": "",
-    "row": "",
-    "alpha": "N",
-    "img": "https://yt3.googleusercontent.com/wQArqjCKWIC2RFWdQ87VjAuJRQuWzUhdQAilUF40cMPcDJzP85dZZZMSuQoPZWREDj1RsKy84dI=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "ひとひらを紡いで",
-      "Smiles Left Behind",
-      "遠くなる君",
-      "雪凪",
-      "Midnight Ping",
-      "Imaginary Arcadia",
-      "追慕",
-      "蒼のキャンバス",
-      "Vacancy",
-      "ハルハコブネ",
-      "Echoes Calling",
-      "星掬い",
-      "Aorist",
-      "恋、夏めく。",
-      "君を覚えていたい",
-      "瑠璃も玻璃も照らせば光る",
-      "ne / ne [ヒトらしくあるために]",
-      "時薬"
-    ],
-    "topSongs": [
-      "Decillion Encounter",
-      "until my last breath",
-      "夏空オーケストラ",
-      "贖罪",
-      "星掬い"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "7uta",
-      "なゆた",
-      "ナユタ"
-    ],
-    "role": "歌い手",
-    "imgType": "youtube_official",
-    "sub": 184000,
-    "subBucket": "100kTo1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "S6n8NMv4r2M",
-      "rm3-SKpmQ1M",
-      "GIFWszNqUts",
-      "6B4R2R2aniA",
-      "KJAG70ZzORg"
-    ],
-    "subDate": "2026-10-27",
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [
-      "La prière"
-    ],
-    "groupSubRole": "",
-    "roles": [
-      "歌い手"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/channel/UCmhtmUBjkXOAetnaDq-XJ1g",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UCmhtmUBjkXOAetnaDq-XJ1g",
-    "aid": "a_db890600",
-    "sc": {
-      "ひとひらを紡いで": {
-        "c": [
-          "SperioNz"
-        ],
-        "a": [
-          "SperioNz"
-        ]
-      },
-      "Smiles Left Behind": {
-        "c": [
-          "SperioNz"
-        ],
-        "a": [
-          "SperioNz"
-        ]
-      },
-      "遠くなる君": {
-        "c": [
-          "SperioNz"
-        ],
-        "a": [
-          "SperioNz"
-        ]
-      },
-      "雪凪": {
-        "c": [
-          "SperioNz"
-        ],
-        "a": [
-          "SperioNz"
-        ]
-      },
-      "Midnight Ping": {
-        "c": [
-          "SperioNz"
-        ],
-        "a": [
-          "SperioNz"
-        ]
-      },
-      "Imaginary Arcadia": {
-        "c": [
-          "RD-Sounds"
-        ],
-        "a": [
-          "RD-Sounds"
-        ]
-      },
-      "追慕": {
-        "c": [
-          "SperioNz"
-        ],
-        "a": [
-          "SperioNz"
-        ]
-      },
-      "蒼のキャンバス": {
-        "c": [
-          "SperioNz"
-        ],
-        "a": [
-          "SperioNz"
-        ]
-      },
-      "Vacancy": {
-        "c": [
-          "SperioNz"
-        ],
-        "a": [
-          "SperioNz"
-        ]
-      },
-      "ハルハコブネ": {
-        "c": [
-          "SperioNz"
-        ],
-        "a": [
-          "SperioNz"
-        ]
-      },
-      "Echoes Calling": {
-        "c": [
-          "SperioNz"
-        ],
-        "a": [
-          "SperioNz"
-        ]
-      },
-      "星掬い": {
-        "c": [
-          "SperioNz"
-        ],
-        "a": [
-          "SperioNz"
-        ]
-      },
-      "Aorist": {
-        "c": [
-          "SperioNz"
-        ],
-        "a": [
-          "SperioNz"
-        ]
-      },
-      "恋、夏めく。": {
-        "c": [
-          "SperioNz"
-        ],
-        "a": [
-          "SperioNz"
-        ]
-      },
-      "君を覚えていたい": {
-        "c": [
-          "SperioNz"
-        ],
-        "a": [
-          "SperioNz"
-        ]
-      },
-      "瑠璃も玻璃も照らせば光る": {
-        "c": [
-          "SperioNz"
-        ],
-        "a": [
-          "SperioNz"
-        ]
-      },
-      "ne / ne [ヒトらしくあるために]": {
-        "c": [
-          "bermei.inazawa"
-        ],
-        "a": [
-          "bermei.inazawa"
-        ]
-      },
-      "until my last breath": {
-        "c": [
-          "RD-Sounds"
-        ],
-        "a": [
-          "RD-Sounds"
-        ]
-      },
-      "夏空オーケストラ": {
-        "c": [
-          "RD-Sounds"
-        ],
-        "a": [
-          "RD-Sounds"
-        ]
-      },
-      "贖罪": {
-        "c": [
-          "傘村トータ"
-        ],
-        "a": [
-          "傘村トータ"
-        ]
-      },
-      "Decillion Encounter": {
-        "c": [
-          "藤屋"
-        ],
-        "a": [
-          "藤屋"
-        ]
-      },
-      "時薬": {
-        "c": [
-          "nayuta",
-          "SperioNz"
-        ],
-        "a": []
-      }
     }
   },
   {
@@ -46659,6 +46689,151 @@
     }
   },
   {
+    "name": "珠乃井ナナ",
+    "cat": 1,
+    "count": 8,
+    "reading": "たまのいなな",
+    "kana": "た",
+    "row": "た",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/w-zj-LtVLKlWMy1zPPUh1e0alK24yF1cnM8SmuvohQkDYpXNk6aQDiqPMB9Z9OZ3ss3Kx1BuFj8=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "ハオ feat. 初音ミク",
+      "ケセラセラ",
+      "ライラック",
+      "Gimme×Gimme",
+      "マフィア(Mafia)",
+      "Flyer!",
+      "Beyond the way",
+      "Tot Musica"
+    ],
+    "topSongs": [
+      "ハオ feat. 初音ミク",
+      "ケセラセラ",
+      "ライラック",
+      "Surges",
+      "マフィア(Mafia)"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "Tamanoi Nana",
+      "tamanoinana",
+      "タマノイナナ",
+      "にじさんじ"
+    ],
+    "role": "Vtuber",
+    "imgType": "youtube_official",
+    "sub": 363000,
+    "subBucket": "100kTo1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "xF2rJvcEFjE",
+      "bKvfuA724Cc",
+      "roqpwYqNd-A",
+      "36z7u61z7oQ",
+      "QmolRB6DfXY"
+    ],
+    "subDate": "2026-10-27",
+    "agency": "にじさんじ",
+    "agencyGroup": "にじさんじ",
+    "vocalParts": [],
+    "agencyGroupCount": 76,
+    "agencyClickable": true,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "Vtuber"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/@TamanoiNana",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/@TamanoiNana",
+    "aid": "a_1d8744d8",
+    "sc": {
+      "ハオ feat. 初音ミク": {
+        "c": [
+          "DECO*27"
+        ],
+        "a": [
+          "DECO*27"
+        ]
+      },
+      "ケセラセラ": {
+        "c": [
+          "大森元貴"
+        ],
+        "a": [
+          "大森元貴",
+          "花井諒"
+        ]
+      },
+      "ライラック": {
+        "c": [
+          "大森元貴"
+        ],
+        "a": [
+          "久保田真悟(Jazzin'park)",
+          "大森元貴"
+        ]
+      },
+      "Gimme×Gimme": {
+        "c": [
+          "八王子P",
+          "Giga"
+        ],
+        "a": [
+          "八王子P",
+          "Giga"
+        ]
+      },
+      "マフィア(Mafia)": {
+        "c": [
+          "wotaku"
+        ],
+        "a": [
+          "wotaku"
+        ]
+      },
+      "Flyer!": {
+        "c": [
+          "Chinozo"
+        ],
+        "a": [
+          "Chinozo"
+        ]
+      },
+      "Beyond the way": {
+        "c": [
+          "Giga"
+        ],
+        "a": [
+          "Giga"
+        ]
+      },
+      "Surges": {
+        "c": [
+          "Orangestar"
+        ],
+        "a": [
+          "Orangestar"
+        ]
+      },
+      "Tot Musica": {
+        "c": [
+          "澤野弘之"
+        ],
+        "a": []
+      }
+    }
+  },
+  {
     "name": "仲町あられ (夢限大みゅーたいぷ)",
     "cat": 1,
     "count": 8,
@@ -50440,144 +50615,6 @@
         ],
         "a": [
           "藤間仁"
-        ]
-      }
-    }
-  },
-  {
-    "name": "珠乃井ナナ",
-    "cat": 1,
-    "count": 7,
-    "reading": "たまのいなな",
-    "kana": "た",
-    "row": "た",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/w-zj-LtVLKlWMy1zPPUh1e0alK24yF1cnM8SmuvohQkDYpXNk6aQDiqPMB9Z9OZ3ss3Kx1BuFj8=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "ハオ feat. 初音ミク",
-      "ケセラセラ",
-      "ライラック",
-      "Gimme×Gimme",
-      "マフィア(Mafia)",
-      "Flyer!",
-      "Beyond the way"
-    ],
-    "topSongs": [
-      "ハオ feat. 初音ミク",
-      "ケセラセラ",
-      "ライラック",
-      "Surges",
-      "マフィア(Mafia)"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "Tamanoi Nana",
-      "tamanoinana",
-      "タマノイナナ",
-      "にじさんじ"
-    ],
-    "role": "Vtuber",
-    "imgType": "youtube_official",
-    "sub": 363000,
-    "subBucket": "100kTo1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "xF2rJvcEFjE",
-      "bKvfuA724Cc",
-      "roqpwYqNd-A",
-      "36z7u61z7oQ",
-      "QmolRB6DfXY"
-    ],
-    "subDate": "2026-10-27",
-    "agency": "にじさんじ",
-    "agencyGroup": "にじさんじ",
-    "vocalParts": [],
-    "agencyGroupCount": 76,
-    "agencyClickable": true,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "Vtuber"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/@TamanoiNana",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/@TamanoiNana",
-    "aid": "a_1d8744d8",
-    "sc": {
-      "ハオ feat. 初音ミク": {
-        "c": [
-          "DECO*27"
-        ],
-        "a": [
-          "DECO*27"
-        ]
-      },
-      "ケセラセラ": {
-        "c": [
-          "大森元貴"
-        ],
-        "a": [
-          "大森元貴",
-          "花井諒"
-        ]
-      },
-      "ライラック": {
-        "c": [
-          "大森元貴"
-        ],
-        "a": [
-          "久保田真悟(Jazzin'park)",
-          "大森元貴"
-        ]
-      },
-      "Gimme×Gimme": {
-        "c": [
-          "八王子P",
-          "Giga"
-        ],
-        "a": [
-          "八王子P",
-          "Giga"
-        ]
-      },
-      "マフィア(Mafia)": {
-        "c": [
-          "wotaku"
-        ],
-        "a": [
-          "wotaku"
-        ]
-      },
-      "Flyer!": {
-        "c": [
-          "Chinozo"
-        ],
-        "a": [
-          "Chinozo"
-        ]
-      },
-      "Beyond the way": {
-        "c": [
-          "Giga"
-        ],
-        "a": [
-          "Giga"
-        ]
-      },
-      "Surges": {
-        "c": [
-          "Orangestar"
-        ],
-        "a": [
-          "Orangestar"
         ]
       }
     }
