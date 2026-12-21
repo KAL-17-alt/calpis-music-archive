@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-21",
+    "timestamp": "2026-12-21T00:04:14Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_c6fff7df",
+    "artist": "明石繆",
+    "song": "プレシオスの鎖",
+    "type": "orig",
+    "confidence": 1.0,
+    "videoId": "R3ivYDQS5Po",
+    "reason": "既存名義「明石繆」と照合一致（チャンネル・動画メタデータで根拠確認済み）",
+    "status": "success"
+  },
+  {
     "date": "2026-12-19",
     "timestamp": "2026-12-19T23:40:30Z",
     "action": "auto_added_song",

@@ -53650,6 +53650,123 @@
     }
   },
   {
+    "name": "明石繆",
+    "cat": 1,
+    "count": 6,
+    "reading": "あかしみゅう",
+    "kana": "あ",
+    "row": "あ",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/b3YHJiFPY3opyYd2Dike3TBA61JbSdN1YIjHDMSTxnanAgKTqS1lBQCYgg_p_LvsNOyfe6PVGw=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "聖心少女",
+      "死別",
+      "ちっちゃな私",
+      "メテオ",
+      "鳴潮】ダーニャEP「Decensus Ad Nihilum (JP Ver.)",
+      "プレシオスの鎖"
+    ],
+    "topSongs": [
+      "聖心少女",
+      "死別",
+      "ちっちゃな私",
+      "メテオ",
+      "Decensus Ad Nihilum"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "akashimyuu",
+      "akasimyuu"
+    ],
+    "role": "Vsinger",
+    "imgType": "youtube_official",
+    "sub": 122000,
+    "subBucket": "100kTo1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "ju-xgq-dhMk",
+      "ztU-ROG3d9E",
+      "XHLKdr_KSiY",
+      "YpajI_fnrsI",
+      "xNPelRV8Dmk"
+    ],
+    "subDate": "2026-10-28",
+    "youtubeChannelUrl": "https://www.youtube.com/@AkashiMyu",
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "Vsinger"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/@AkashiMyu",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "aid": "a_c6fff7df",
+    "sc": {
+      "聖心少女": {
+        "c": [
+          "シャノン"
+        ],
+        "a": []
+      },
+      "死別": {
+        "c": [
+          "香椎モイミ"
+        ],
+        "a": [
+          "香椎モイミ"
+        ]
+      },
+      "ちっちゃな私": {
+        "c": [
+          "マサラダ"
+        ],
+        "a": [
+          "マサラダ"
+        ]
+      },
+      "メテオ": {
+        "c": [
+          "じょん"
+        ],
+        "a": []
+      },
+      "鳴潮】ダーニャEP「Decensus Ad Nihilum (JP Ver.)": {
+        "c": [
+          "Justin Phillips"
+        ],
+        "a": []
+      },
+      "Decensus Ad Nihilum": {
+        "c": [
+          "Justin Phillips"
+        ],
+        "a": [
+          "Justin Phillips"
+        ]
+      },
+      "プレシオスの鎖": {
+        "c": [
+          "Lemm"
+        ],
+        "a": [
+          "Lemm"
+        ]
+      }
+    }
+  },
+  {
     "name": "雨夜リズ",
     "cat": 1,
     "count": 6,
@@ -57684,114 +57801,6 @@
         ],
         "a": [
           "nano.RIPE"
-        ]
-      }
-    }
-  },
-  {
-    "name": "明石繆",
-    "cat": 1,
-    "count": 5,
-    "reading": "あかしみゅう",
-    "kana": "あ",
-    "row": "あ",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/b3YHJiFPY3opyYd2Dike3TBA61JbSdN1YIjHDMSTxnanAgKTqS1lBQCYgg_p_LvsNOyfe6PVGw=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "聖心少女",
-      "死別",
-      "ちっちゃな私",
-      "メテオ",
-      "鳴潮】ダーニャEP「Decensus Ad Nihilum (JP Ver.)"
-    ],
-    "topSongs": [
-      "聖心少女",
-      "死別",
-      "ちっちゃな私",
-      "メテオ",
-      "Decensus Ad Nihilum"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "akashimyuu",
-      "akasimyuu"
-    ],
-    "role": "Vsinger",
-    "imgType": "youtube_official",
-    "sub": 122000,
-    "subBucket": "100kTo1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "ju-xgq-dhMk",
-      "ztU-ROG3d9E",
-      "XHLKdr_KSiY",
-      "YpajI_fnrsI",
-      "xNPelRV8Dmk"
-    ],
-    "subDate": "2026-10-28",
-    "youtubeChannelUrl": "https://www.youtube.com/@AkashiMyu",
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "Vsinger"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/@AkashiMyu",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "aid": "a_c6fff7df",
-    "sc": {
-      "聖心少女": {
-        "c": [
-          "シャノン"
-        ],
-        "a": []
-      },
-      "死別": {
-        "c": [
-          "香椎モイミ"
-        ],
-        "a": [
-          "香椎モイミ"
-        ]
-      },
-      "ちっちゃな私": {
-        "c": [
-          "マサラダ"
-        ],
-        "a": [
-          "マサラダ"
-        ]
-      },
-      "メテオ": {
-        "c": [
-          "じょん"
-        ],
-        "a": []
-      },
-      "鳴潮】ダーニャEP「Decensus Ad Nihilum (JP Ver.)": {
-        "c": [
-          "Justin Phillips"
-        ],
-        "a": []
-      },
-      "Decensus Ad Nihilum": {
-        "c": [
-          "Justin Phillips"
-        ],
-        "a": [
-          "Justin Phillips"
         ]
       }
     }
