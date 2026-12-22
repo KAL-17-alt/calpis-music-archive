@@ -10637,6 +10637,430 @@
     }
   },
   {
+    "name": "皇美緒奈",
+    "cat": 1,
+    "count": 36,
+    "reading": "すめらぎみおな",
+    "kana": "す",
+    "row": "さ",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/Cjg2u17mnRGZTYL1nf3SvUqQDyDDlxKj-dtTkJf1GqU4yAfpvtlODw6F86sdj3UOx9iRILdahcqihdmd=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "I Promise You",
+      "星空の誓い",
+      "Dialogue of Revolution",
+      "Be The One",
+      "セントエルモの火",
+      "心見",
+      "Forte Wings",
+      "きららかにうたえ",
+      "マイフレンド(My Friend)",
+      "謎 (Nazo)",
+      "ゆずれない願い (Yuzurenai Negai)",
+      "素敵だね (Sutekidane)",
+      "輪舞-Revolution （Rondo-Revolution）",
+      "微笑みの爆弾（Hohoemi no Bakudan）- 馬渡松子",
+      "nowhere",
+      "Light My Fire",
+      "小さきもの",
+      "Dancing in the velvet moon",
+      "禁断のレジスタンス",
+      "oblivious",
+      "ENDLESS STORY",
+      "あなたがいることで",
+      "ダイアモンド クレバス",
+      "WHITE REFLECTION",
+      "深い森",
+      "世界が終わる夢をみてたあの日の君へ",
+      "ADVANCE",
+      "Relicta",
+      "spinela",
+      "Transparent",
+      "Wings of Light",
+      "女性VTuberが歌う】Monster",
+      "Gamble Rumble",
+      "RADIANT FORCE",
+      "misled",
+      "Call My Name"
+    ],
+    "topSongs": [
+      "storia",
+      "花に亡霊",
+      "ムーンライト伝説",
+      "カタオモイ",
+      "プロローグ"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "Miona Sumeragi",
+      "Sumeragi Miona",
+      "sumeragimiona",
+      "スメラギミオナ",
+      "RIOT MUSIC (無原唱レコード)"
+    ],
+    "role": "Vsinger",
+    "imgType": "youtube_official",
+    "sub": 92800,
+    "subBucket": "10kTo100k",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "RtoMOLGiGNw",
+      "zuNEdgk7Yk0",
+      "hDBssoopPW4",
+      "EFCosSHqEF0",
+      "Y2LOgNyWaWA"
+    ],
+    "subDate": "2026-10-27",
+    "agency": "RIOT MUSIC (無原唱レコード)",
+    "agencyGroup": "RIOT MUSIC",
+    "vocalParts": [],
+    "agencyGroupCount": 15,
+    "agencyClickable": true,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "Vsinger"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/@MIONASUMERAGI",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/@MIONASUMERAGI",
+    "aid": "a_f4910508",
+    "sc": {
+      "I Promise You": {
+        "c": [
+          "カイザー恵理菜"
+        ],
+        "a": [
+          "高橋亮人"
+        ]
+      },
+      "星空の誓い": {
+        "c": [
+          "塩原大貴"
+        ],
+        "a": [
+          "塩原大貴"
+        ]
+      },
+      "Dialogue of Revolution": {
+        "c": [
+          "塩原大貴"
+        ],
+        "a": [
+          "塩原大貴"
+        ]
+      },
+      "Be The One": {
+        "c": [
+          "アッシュ井上(Dream Monster)"
+        ],
+        "a": [
+          "アッシュ井上(Dream Monster)"
+        ]
+      },
+      "セントエルモの火": {
+        "c": [
+          "さみゅ式"
+        ],
+        "a": [
+          "さみゅ式"
+        ]
+      },
+      "心見": {
+        "c": [
+          "堀江晶太"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "Forte Wings": {
+        "c": [
+          "野村勇輔"
+        ],
+        "a": [
+          "野村勇輔"
+        ]
+      },
+      "きららかにうたえ": {
+        "c": [
+          "松坂康司"
+        ],
+        "a": [
+          "松坂康司"
+        ]
+      },
+      "マイフレンド(My Friend)": {
+        "c": [
+          "織田哲郎"
+        ],
+        "a": [
+          "葉山たけし"
+        ]
+      },
+      "謎 (Nazo)": {
+        "c": [
+          "小松未歩"
+        ],
+        "a": [
+          "古井弘人"
+        ]
+      },
+      "ゆずれない願い (Yuzurenai Negai)": {
+        "c": [
+          "田村直美",
+          "石川寛門"
+        ],
+        "a": [
+          "鷹羽仁",
+          "井上龍仁"
+        ]
+      },
+      "素敵だね (Sutekidane)": {
+        "c": [
+          "植松伸夫"
+        ],
+        "a": [
+          "浜渦正志"
+        ]
+      },
+      "輪舞-Revolution （Rondo-Revolution）": {
+        "c": [
+          "奥井雅美"
+        ],
+        "a": [
+          "矢吹俊郎"
+        ]
+      },
+      "微笑みの爆弾（Hohoemi no Bakudan）- 馬渡松子": {
+        "c": [
+          "馬渡松子"
+        ],
+        "a": [
+          "馬渡松子"
+        ]
+      },
+      "nowhere": {
+        "c": [
+          "梶浦由記"
+        ],
+        "a": [
+          "梶浦由記"
+        ]
+      },
+      "Light My Fire": {
+        "c": [
+          "ryo(supercell)"
+        ],
+        "a": [
+          "ryo(supercell)"
+        ]
+      },
+      "小さきもの": {
+        "c": [
+          "山移高寛"
+        ],
+        "a": [
+          "山移高寛"
+        ]
+      },
+      "Dancing in the velvet moon": {
+        "c": [
+          "上松範康(Elements Garden)"
+        ],
+        "a": [
+          "上松範康(Elements Garden)",
+          "中山真斗(Elements Garden)"
+        ]
+      },
+      "禁断のレジスタンス": {
+        "c": [
+          "加藤裕介"
+        ],
+        "a": [
+          "加藤裕介"
+        ]
+      },
+      "oblivious": {
+        "c": [
+          "梶浦由記"
+        ],
+        "a": [
+          "梶浦由記"
+        ]
+      },
+      "ENDLESS STORY": {
+        "c": [
+          "Dawn Ann Thomas"
+        ],
+        "a": [
+          "HΛL"
+        ]
+      },
+      "あなたがいることで": {
+        "c": [
+          "Uru"
+        ],
+        "a": [
+          "トオミヨウ"
+        ]
+      },
+      "ダイアモンド クレバス": {
+        "c": [
+          "菅野よう子"
+        ],
+        "a": [
+          "菅野よう子"
+        ]
+      },
+      "WHITE REFLECTION": {
+        "c": [
+          "高山みなみ"
+        ],
+        "a": [
+          "永野椎菜",
+          "高山みなみ"
+        ]
+      },
+      "深い森": {
+        "c": [
+          "D・A・I"
+        ],
+        "a": [
+          "Do As Infinity",
+          "亀田誠治"
+        ]
+      },
+      "世界が終わる夢をみてたあの日の君へ": {
+        "c": [
+          "Akki"
+        ],
+        "a": [
+          "Akki"
+        ]
+      },
+      "ADVANCE": {
+        "c": [
+          "黒須克彦"
+        ],
+        "a": [
+          "長田直之"
+        ]
+      },
+      "Relicta": {
+        "c": [
+          "霜月はるか"
+        ],
+        "a": [
+          "霜月はるか"
+        ]
+      },
+      "spinela": {
+        "c": [
+          "MANYO"
+        ],
+        "a": [
+          "MANYO"
+        ]
+      },
+      "Transparent": {
+        "c": [
+          "にお"
+        ],
+        "a": [
+          "にお"
+        ]
+      },
+      "Wings of Light": {
+        "c": [
+          "さみゅ式"
+        ],
+        "a": [
+          "さみゅ式"
+        ]
+      },
+      "女性VTuberが歌う】Monster": {
+        "c": [
+          "Ayase"
+        ],
+        "a": [
+          "Ayase"
+        ]
+      },
+      "Gamble Rumble": {
+        "c": [
+          "t-kimura"
+        ],
+        "a": [
+          "t-kimura"
+        ]
+      },
+      "RADIANT FORCE": {
+        "c": [
+          "上松範康(Elements Garden)"
+        ],
+        "a": [
+          "藤間仁(Elements Garden)"
+        ]
+      },
+      "storia": {
+        "c": [
+          "梶浦由記"
+        ],
+        "a": [
+          "梶浦由記"
+        ]
+      },
+      "花に亡霊": {
+        "c": [
+          "n-buna"
+        ],
+        "a": [
+          "n-buna"
+        ]
+      },
+      "ムーンライト伝説": {
+        "c": [
+          "小諸鉄矢"
+        ],
+        "a": [
+          "池田大介"
+        ]
+      },
+      "カタオモイ": {
+        "c": [
+          "内澤崇仁"
+        ],
+        "a": [
+          "玉井健二",
+          "飛内将大"
+        ]
+      },
+      "プロローグ": {
+        "c": [
+          "Uru"
+        ],
+        "a": [
+          "トオミヨウ"
+        ]
+      },
+      "misled": {
+        "c": [
+          "Akki"
+        ],
+        "a": []
+      }
+    }
+  },
+  {
     "name": "花たん",
     "cat": 1,
     "count": 36,
@@ -11838,422 +12262,6 @@
         ],
         "a": [
           "浅利進吾"
-        ]
-      }
-    }
-  },
-  {
-    "name": "皇美緒奈",
-    "cat": 1,
-    "count": 34,
-    "reading": "すめらぎみおな",
-    "kana": "す",
-    "row": "さ",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/Cjg2u17mnRGZTYL1nf3SvUqQDyDDlxKj-dtTkJf1GqU4yAfpvtlODw6F86sdj3UOx9iRILdahcqihdmd=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "I Promise You",
-      "星空の誓い",
-      "Dialogue of Revolution",
-      "Be The One",
-      "セントエルモの火",
-      "心見",
-      "Forte Wings",
-      "きららかにうたえ",
-      "マイフレンド(My Friend)",
-      "謎 (Nazo)",
-      "ゆずれない願い (Yuzurenai Negai)",
-      "素敵だね (Sutekidane)",
-      "輪舞-Revolution （Rondo-Revolution）",
-      "微笑みの爆弾（Hohoemi no Bakudan）- 馬渡松子",
-      "nowhere",
-      "Light My Fire",
-      "小さきもの",
-      "Dancing in the velvet moon",
-      "禁断のレジスタンス",
-      "oblivious",
-      "ENDLESS STORY",
-      "あなたがいることで",
-      "ダイアモンド クレバス",
-      "WHITE REFLECTION",
-      "深い森",
-      "世界が終わる夢をみてたあの日の君へ",
-      "ADVANCE",
-      "Relicta",
-      "spinela",
-      "Transparent",
-      "Wings of Light",
-      "女性VTuberが歌う】Monster",
-      "Gamble Rumble",
-      "RADIANT FORCE"
-    ],
-    "topSongs": [
-      "storia",
-      "花に亡霊",
-      "ムーンライト伝説",
-      "カタオモイ",
-      "プロローグ"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "Miona Sumeragi",
-      "Sumeragi Miona",
-      "sumeragimiona",
-      "スメラギミオナ",
-      "RIOT MUSIC (無原唱レコード)"
-    ],
-    "role": "Vsinger",
-    "imgType": "youtube_official",
-    "sub": 92800,
-    "subBucket": "10kTo100k",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "RtoMOLGiGNw",
-      "zuNEdgk7Yk0",
-      "hDBssoopPW4",
-      "EFCosSHqEF0",
-      "Y2LOgNyWaWA"
-    ],
-    "subDate": "2026-10-27",
-    "agency": "RIOT MUSIC (無原唱レコード)",
-    "agencyGroup": "RIOT MUSIC",
-    "vocalParts": [],
-    "agencyGroupCount": 15,
-    "agencyClickable": true,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "Vsinger"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/@MIONASUMERAGI",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/@MIONASUMERAGI",
-    "aid": "a_f4910508",
-    "sc": {
-      "I Promise You": {
-        "c": [
-          "カイザー恵理菜"
-        ],
-        "a": [
-          "高橋亮人"
-        ]
-      },
-      "星空の誓い": {
-        "c": [
-          "塩原大貴"
-        ],
-        "a": [
-          "塩原大貴"
-        ]
-      },
-      "Dialogue of Revolution": {
-        "c": [
-          "塩原大貴"
-        ],
-        "a": [
-          "塩原大貴"
-        ]
-      },
-      "Be The One": {
-        "c": [
-          "アッシュ井上(Dream Monster)"
-        ],
-        "a": [
-          "アッシュ井上(Dream Monster)"
-        ]
-      },
-      "セントエルモの火": {
-        "c": [
-          "さみゅ式"
-        ],
-        "a": [
-          "さみゅ式"
-        ]
-      },
-      "心見": {
-        "c": [
-          "堀江晶太"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "Forte Wings": {
-        "c": [
-          "野村勇輔"
-        ],
-        "a": [
-          "野村勇輔"
-        ]
-      },
-      "きららかにうたえ": {
-        "c": [
-          "松坂康司"
-        ],
-        "a": [
-          "松坂康司"
-        ]
-      },
-      "マイフレンド(My Friend)": {
-        "c": [
-          "織田哲郎"
-        ],
-        "a": [
-          "葉山たけし"
-        ]
-      },
-      "謎 (Nazo)": {
-        "c": [
-          "小松未歩"
-        ],
-        "a": [
-          "古井弘人"
-        ]
-      },
-      "ゆずれない願い (Yuzurenai Negai)": {
-        "c": [
-          "田村直美",
-          "石川寛門"
-        ],
-        "a": [
-          "鷹羽仁",
-          "井上龍仁"
-        ]
-      },
-      "素敵だね (Sutekidane)": {
-        "c": [
-          "植松伸夫"
-        ],
-        "a": [
-          "浜渦正志"
-        ]
-      },
-      "輪舞-Revolution （Rondo-Revolution）": {
-        "c": [
-          "奥井雅美"
-        ],
-        "a": [
-          "矢吹俊郎"
-        ]
-      },
-      "微笑みの爆弾（Hohoemi no Bakudan）- 馬渡松子": {
-        "c": [
-          "馬渡松子"
-        ],
-        "a": [
-          "馬渡松子"
-        ]
-      },
-      "nowhere": {
-        "c": [
-          "梶浦由記"
-        ],
-        "a": [
-          "梶浦由記"
-        ]
-      },
-      "Light My Fire": {
-        "c": [
-          "ryo(supercell)"
-        ],
-        "a": [
-          "ryo(supercell)"
-        ]
-      },
-      "小さきもの": {
-        "c": [
-          "山移高寛"
-        ],
-        "a": [
-          "山移高寛"
-        ]
-      },
-      "Dancing in the velvet moon": {
-        "c": [
-          "上松範康(Elements Garden)"
-        ],
-        "a": [
-          "上松範康(Elements Garden)",
-          "中山真斗(Elements Garden)"
-        ]
-      },
-      "禁断のレジスタンス": {
-        "c": [
-          "加藤裕介"
-        ],
-        "a": [
-          "加藤裕介"
-        ]
-      },
-      "oblivious": {
-        "c": [
-          "梶浦由記"
-        ],
-        "a": [
-          "梶浦由記"
-        ]
-      },
-      "ENDLESS STORY": {
-        "c": [
-          "Dawn Ann Thomas"
-        ],
-        "a": [
-          "HΛL"
-        ]
-      },
-      "あなたがいることで": {
-        "c": [
-          "Uru"
-        ],
-        "a": [
-          "トオミヨウ"
-        ]
-      },
-      "ダイアモンド クレバス": {
-        "c": [
-          "菅野よう子"
-        ],
-        "a": [
-          "菅野よう子"
-        ]
-      },
-      "WHITE REFLECTION": {
-        "c": [
-          "高山みなみ"
-        ],
-        "a": [
-          "永野椎菜",
-          "高山みなみ"
-        ]
-      },
-      "深い森": {
-        "c": [
-          "D・A・I"
-        ],
-        "a": [
-          "Do As Infinity",
-          "亀田誠治"
-        ]
-      },
-      "世界が終わる夢をみてたあの日の君へ": {
-        "c": [
-          "Akki"
-        ],
-        "a": [
-          "Akki"
-        ]
-      },
-      "ADVANCE": {
-        "c": [
-          "黒須克彦"
-        ],
-        "a": [
-          "長田直之"
-        ]
-      },
-      "Relicta": {
-        "c": [
-          "霜月はるか"
-        ],
-        "a": [
-          "霜月はるか"
-        ]
-      },
-      "spinela": {
-        "c": [
-          "MANYO"
-        ],
-        "a": [
-          "MANYO"
-        ]
-      },
-      "Transparent": {
-        "c": [
-          "にお"
-        ],
-        "a": [
-          "にお"
-        ]
-      },
-      "Wings of Light": {
-        "c": [
-          "さみゅ式"
-        ],
-        "a": [
-          "さみゅ式"
-        ]
-      },
-      "女性VTuberが歌う】Monster": {
-        "c": [
-          "Ayase"
-        ],
-        "a": [
-          "Ayase"
-        ]
-      },
-      "Gamble Rumble": {
-        "c": [
-          "t-kimura"
-        ],
-        "a": [
-          "t-kimura"
-        ]
-      },
-      "RADIANT FORCE": {
-        "c": [
-          "上松範康(Elements Garden)"
-        ],
-        "a": [
-          "藤間仁(Elements Garden)"
-        ]
-      },
-      "storia": {
-        "c": [
-          "梶浦由記"
-        ],
-        "a": [
-          "梶浦由記"
-        ]
-      },
-      "花に亡霊": {
-        "c": [
-          "n-buna"
-        ],
-        "a": [
-          "n-buna"
-        ]
-      },
-      "ムーンライト伝説": {
-        "c": [
-          "小諸鉄矢"
-        ],
-        "a": [
-          "池田大介"
-        ]
-      },
-      "カタオモイ": {
-        "c": [
-          "内澤崇仁"
-        ],
-        "a": [
-          "玉井健二",
-          "飛内将大"
-        ]
-      },
-      "プロローグ": {
-        "c": [
-          "Uru"
-        ],
-        "a": [
-          "トオミヨウ"
         ]
       }
     }
@@ -81210,6 +81218,114 @@
     }
   },
   {
+    "name": "めぐ",
+    "cat": 1,
+    "count": 2,
+    "reading": "めぐ",
+    "kana": "め",
+    "row": "ま",
+    "alpha": "",
+    "img": "https://i.ytimg.com/vi/xRvZ7eY9_iM/hqdefault.jpg",
+    "songs": [
+      "ふわり",
+      "たとえばのはなし"
+    ],
+    "topSongs": [
+      "ふわり",
+      "男の子の目的は何?",
+      "可愛くてごめん",
+      "ヒロインは平均以下。",
+      "すきっちゅーの!"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "megu"
+    ],
+    "role": "歌い手",
+    "imgType": "youtube_official",
+    "sub": 12000,
+    "subBucket": "10kTo100k",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "xRvZ7eY9_iM",
+      "c7bz2_ns3CI",
+      "UtBiqWhMbwg",
+      "-CkCQleFQ_w",
+      "oyWOHiWAqA4"
+    ],
+    "subDate": "2026-10-28",
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "歌い手"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/channel/UCVdG6wPQ31tqqxwcjkkV0gQ",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UCVdG6wPQ31tqqxwcjkkV0gQ",
+    "aid": "a_09891f1d",
+    "sc": {
+      "ふわり": {
+        "c": [
+          "MIMI"
+        ],
+        "a": [
+          "MIMI"
+        ]
+      },
+      "男の子の目的は何?": {
+        "c": [
+          "shito"
+        ],
+        "a": [
+          "HoneyWorks"
+        ]
+      },
+      "可愛くてごめん": {
+        "c": [
+          "shito"
+        ],
+        "a": [
+          "HoneyWorks"
+        ]
+      },
+      "ヒロインは平均以下。": {
+        "c": [
+          "HoneyWorks"
+        ],
+        "a": [
+          "HoneyWorks"
+        ]
+      },
+      "すきっちゅーの!": {
+        "c": [
+          "shito"
+        ],
+        "a": [
+          "HoneyWorks"
+        ]
+      },
+      "たとえばのはなし": {
+        "c": [
+          "Akki"
+        ],
+        "a": []
+      }
+    }
+  },
+  {
     "name": "望月琉叶",
     "cat": 1,
     "count": 2,
@@ -106658,107 +106774,6 @@
         ],
         "a": [
           "くじら"
-        ]
-      }
-    }
-  },
-  {
-    "name": "めぐ",
-    "cat": 1,
-    "count": 1,
-    "reading": "めぐ",
-    "kana": "め",
-    "row": "ま",
-    "alpha": "",
-    "img": "https://i.ytimg.com/vi/xRvZ7eY9_iM/hqdefault.jpg",
-    "songs": [
-      "ふわり"
-    ],
-    "topSongs": [
-      "ふわり",
-      "男の子の目的は何?",
-      "可愛くてごめん",
-      "ヒロインは平均以下。",
-      "すきっちゅーの!"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "megu"
-    ],
-    "role": "歌い手",
-    "imgType": "youtube_official",
-    "sub": 12000,
-    "subBucket": "10kTo100k",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "xRvZ7eY9_iM",
-      "c7bz2_ns3CI",
-      "UtBiqWhMbwg",
-      "-CkCQleFQ_w",
-      "oyWOHiWAqA4"
-    ],
-    "subDate": "2026-10-28",
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "歌い手"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/channel/UCVdG6wPQ31tqqxwcjkkV0gQ",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UCVdG6wPQ31tqqxwcjkkV0gQ",
-    "aid": "a_09891f1d",
-    "sc": {
-      "ふわり": {
-        "c": [
-          "MIMI"
-        ],
-        "a": [
-          "MIMI"
-        ]
-      },
-      "男の子の目的は何?": {
-        "c": [
-          "shito"
-        ],
-        "a": [
-          "HoneyWorks"
-        ]
-      },
-      "可愛くてごめん": {
-        "c": [
-          "shito"
-        ],
-        "a": [
-          "HoneyWorks"
-        ]
-      },
-      "ヒロインは平均以下。": {
-        "c": [
-          "HoneyWorks"
-        ],
-        "a": [
-          "HoneyWorks"
-        ]
-      },
-      "すきっちゅーの!": {
-        "c": [
-          "shito"
-        ],
-        "a": [
-          "HoneyWorks"
         ]
       }
     }
@@ -135871,6 +135886,147 @@
     }
   },
   {
+    "name": "CYNHN (スウィーニー)",
+    "cat": 2,
+    "count": 2,
+    "reading": "cynhn",
+    "kana": "す",
+    "row": "さ",
+    "alpha": "C",
+    "img": "https://yt3.googleusercontent.com/lexZocMgljb9urSCU1-AH-g8BiLn0v4LvD2tdsDpznX-FtutZm9TnNkFWB00NGEGq6NVnpzlSIU=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "Tokyo stuck",
+      "アマネ"
+    ],
+    "topSongs": [
+      "はりぼて",
+      "水生",
+      "空気とインク",
+      "ラルゴ",
+      "Tokyo stuck"
+    ],
+    "topStatus": "completed_5_songs",
+    "role": "音楽グループ(その他)",
+    "imgType": "youtube_official",
+    "sub": 20000,
+    "subBucket": "10kTo100k",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "21VduO3ci9o",
+      "AaxPzPlvF-s",
+      "7oJinWkaryA",
+      "DaPmbh75UT0",
+      "5sUzh2SBjMs"
+    ],
+    "subDate": "2026-10-28",
+    "vocal": "綾瀬志希・月雲ねる・青柳透・広瀬みのり",
+    "al": [
+      "綾瀬志希・月雲ねる・青柳透・広瀬みのり",
+      "CYNHN",
+      "スウィーニー",
+      "すうぃーにー"
+    ],
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [
+      {
+        "text": "綾瀬志希",
+        "target": null
+      },
+      {
+        "text": "・",
+        "target": null
+      },
+      {
+        "text": "月雲ねる",
+        "target": null
+      },
+      {
+        "text": "・",
+        "target": null
+      },
+      {
+        "text": "青柳透",
+        "target": null
+      },
+      {
+        "text": "・",
+        "target": null
+      },
+      {
+        "text": "広瀬みのり",
+        "target": null
+      }
+    ],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "音楽グループ(その他)",
+    "roles": [
+      "音楽グループ(その他)"
+    ],
+    "profileBio": "CYNHN（スウィーニー）は、ディアステージとテイチクエンタテインメントの共同レーベルから2017年にデビューしたヴォーカルユニット。「青」をコンセプトカラーに掲げ、渡辺翔らが手がける文学的で繊細なオルタナティブ・ポップスを実力派の歌声で表現している。",
+    "ytChannelUrl": "https://www.youtube.com/channel/UC7yhKIisiNOgpYmsOgl0MjA",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UC7yhKIisiNOgpYmsOgl0MjA",
+    "aid": "a_81945e30",
+    "sc": {
+      "Tokyo stuck": {
+        "c": [
+          "渡辺翔"
+        ],
+        "a": [
+          "eba"
+        ]
+      },
+      "はりぼて": {
+        "c": [
+          "渡辺翔"
+        ],
+        "a": [
+          "清水哲平"
+        ]
+      },
+      "水生": {
+        "c": [
+          "渡辺翔"
+        ],
+        "a": [
+          "eba"
+        ]
+      },
+      "空気とインク": {
+        "c": [
+          "渡辺翔"
+        ],
+        "a": [
+          "清水哲平"
+        ]
+      },
+      "ラルゴ": {
+        "c": [
+          "渡辺翔"
+        ],
+        "a": [
+          "eba"
+        ]
+      },
+      "アマネ": {
+        "c": [
+          "Sho Watanabe"
+        ],
+        "a": []
+      }
+    }
+  },
+  {
     "name": "Cö shu Nie",
     "cat": 2,
     "count": 2,
@@ -147339,140 +147495,6 @@
           "Corey&Carter"
         ],
         "a": []
-      }
-    }
-  },
-  {
-    "name": "CYNHN (スウィーニー)",
-    "cat": 2,
-    "count": 1,
-    "reading": "cynhn",
-    "kana": "す",
-    "row": "さ",
-    "alpha": "C",
-    "img": "https://yt3.googleusercontent.com/lexZocMgljb9urSCU1-AH-g8BiLn0v4LvD2tdsDpznX-FtutZm9TnNkFWB00NGEGq6NVnpzlSIU=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "Tokyo stuck"
-    ],
-    "topSongs": [
-      "はりぼて",
-      "水生",
-      "空気とインク",
-      "ラルゴ",
-      "Tokyo stuck"
-    ],
-    "topStatus": "completed_5_songs",
-    "role": "音楽グループ(その他)",
-    "imgType": "youtube_official",
-    "sub": 20000,
-    "subBucket": "10kTo100k",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "21VduO3ci9o",
-      "AaxPzPlvF-s",
-      "7oJinWkaryA",
-      "DaPmbh75UT0",
-      "5sUzh2SBjMs"
-    ],
-    "subDate": "2026-10-28",
-    "vocal": "綾瀬志希・月雲ねる・青柳透・広瀬みのり",
-    "al": [
-      "綾瀬志希・月雲ねる・青柳透・広瀬みのり",
-      "CYNHN",
-      "スウィーニー",
-      "すうぃーにー"
-    ],
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [
-      {
-        "text": "綾瀬志希",
-        "target": null
-      },
-      {
-        "text": "・",
-        "target": null
-      },
-      {
-        "text": "月雲ねる",
-        "target": null
-      },
-      {
-        "text": "・",
-        "target": null
-      },
-      {
-        "text": "青柳透",
-        "target": null
-      },
-      {
-        "text": "・",
-        "target": null
-      },
-      {
-        "text": "広瀬みのり",
-        "target": null
-      }
-    ],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "音楽グループ(その他)",
-    "roles": [
-      "音楽グループ(その他)"
-    ],
-    "profileBio": "CYNHN（スウィーニー）は、ディアステージとテイチクエンタテインメントの共同レーベルから2017年にデビューしたヴォーカルユニット。「青」をコンセプトカラーに掲げ、渡辺翔らが手がける文学的で繊細なオルタナティブ・ポップスを実力派の歌声で表現している。",
-    "ytChannelUrl": "https://www.youtube.com/channel/UC7yhKIisiNOgpYmsOgl0MjA",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UC7yhKIisiNOgpYmsOgl0MjA",
-    "aid": "a_81945e30",
-    "sc": {
-      "Tokyo stuck": {
-        "c": [
-          "渡辺翔"
-        ],
-        "a": [
-          "eba"
-        ]
-      },
-      "はりぼて": {
-        "c": [
-          "渡辺翔"
-        ],
-        "a": [
-          "清水哲平"
-        ]
-      },
-      "水生": {
-        "c": [
-          "渡辺翔"
-        ],
-        "a": [
-          "eba"
-        ]
-      },
-      "空気とインク": {
-        "c": [
-          "渡辺翔"
-        ],
-        "a": [
-          "清水哲平"
-        ]
-      },
-      "ラルゴ": {
-        "c": [
-          "渡辺翔"
-        ],
-        "a": [
-          "eba"
-        ]
       }
     }
   },

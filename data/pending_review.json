@@ -12655,5 +12655,36 @@
     "img": "https://yt3.ggpht.com/KzR8Zh0B2A3610sIue8k1fouJVQWvRup1BKFdXOniqVuM8OiQtPxB7h8fkJT9EohxJZFz2VZRQ=s800-c-k-c0x00ffffff-no-rj",
     "profileBio": "",
     "reason": "コラボ参加者の一部（七乃羽すず）が既存名義と照合できないため要確認（一致済み：赤彩みあ） (動画タイトルおよび概要欄の記載から、七乃羽すずと赤彩みあによるコラボ歌唱カバー曲であると特定。)"
+  },
+  {
+    "approved": false,
+    "skip": false,
+    "date": "2026-12-22",
+    "isNewArtist": true,
+    "confidence": 0.95,
+    "videoId": "gO4bWAKQ1_g",
+    "videoUrl": "https://www.youtube.com/watch?v=gO4bWAKQ1_g",
+    "rawVideoTitle": "The First Wish",
+    "rawChannelTitle": "Miona Sumeragi - Topic",
+    "artistName": "皇美緒奈, 檜山奈央, 霜月はるか",
+    "vocalists": [
+      "皇美緒奈",
+      "檜山奈央",
+      "霜月はるか"
+    ],
+    "songTitle": "The First Wish",
+    "songType": "orig",
+    "role": "Vsinger",
+    "groupSubRole": "",
+    "agency": "",
+    "agencyGroup": "",
+    "reading": "すめらぎみおな",
+    "kana": "す",
+    "alpha": "M",
+    "ytChannelUrl": "https://www.youtube.com/channel/UC_tgZr6Gk6lvoKWp28_OZwA",
+    "sub": 147,
+    "img": "https://yt3.ggpht.com/sciAO7YnN1kkaW-op1M2aKKm2q9P8qbxa-7AXgMf6DMLhbniG3v3TIpksO5Pk_qY1rgertr7=s800-c-k-c0x00ffffff-no-rj",
+    "profileBio": "",
+    "reason": "コラボ参加者の一部（檜山奈央）が既存名義と照合できないため要確認（一致済み：皇美緒奈、霜月はるか） (概要欄クレジットに基づき、皇美緒奈、檜山奈央、霜月はるかによる複数ボーカル曲と判別しました。)"
   }
 ]
