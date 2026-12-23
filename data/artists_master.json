@@ -145186,6 +145186,72 @@
     }
   },
   {
+    "name": "柚凪。",
+    "cat": 2,
+    "count": 2,
+    "reading": "ゆなぎ",
+    "kana": "ゆ",
+    "row": "や",
+    "alpha": "",
+    "img": "https://i.ytimg.com/vi/Ycwv0mTiee4/hqdefault.jpg",
+    "imgType": "youtube_official",
+    "songs": [
+      "木枯らし",
+      "大人になってわかったこと"
+    ],
+    "topSongs": [
+      "木枯らし",
+      "大人になってわかったこと"
+    ],
+    "topTypes": [
+      "オリジナル",
+      "orig"
+    ],
+    "topLinks": [
+      "Ycwv0mTiee4",
+      "PqXEVzwu1IU"
+    ],
+    "topStatus": "completed_1_songs",
+    "role": "歌手",
+    "sub": 4600,
+    "subBucket": "under10k",
+    "subDate": "2026-10-29",
+    "vocal": "",
+    "al": [],
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "歌手"
+    ],
+    "profileBio": "柚凪。は、澄んだ歌声と叙情的な表現力で作品の空気感を彩る女性シンガー・ボーカリスト。『木枯らし』などの楽曲を担当し、メロディアスなポップスからドラマティックな主題歌まで丁寧に歌い上げている。",
+    "ytChannelUrl": "https://www.youtube.com/channel/UCBvByJFJs4ZT8erJWNraJpA",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UCBvByJFJs4ZT8erJWNraJpA",
+    "aid": "a_62f504cc",
+    "sc": {
+      "木枯らし": {
+        "c": [
+          "柚凪。"
+        ],
+        "a": []
+      },
+      "大人になってわかったこと": {
+        "c": [
+          "柚凪。"
+        ],
+        "a": [
+          "kajiya"
+        ]
+      }
+    }
+  },
+  {
     "name": "吉武千颯",
     "cat": 2,
     "count": 2,
@@ -174960,60 +175026,6 @@
       "リング・ワールド": {
         "c": [
           "ein himinn"
-        ],
-        "a": []
-      }
-    }
-  },
-  {
-    "name": "柚凪。",
-    "cat": 2,
-    "count": 1,
-    "reading": "ゆなぎ",
-    "kana": "ゆ",
-    "row": "や",
-    "alpha": "",
-    "img": "https://i.ytimg.com/vi/Ycwv0mTiee4/hqdefault.jpg",
-    "imgType": "youtube_official",
-    "songs": [
-      "木枯らし"
-    ],
-    "topSongs": [
-      "木枯らし"
-    ],
-    "topTypes": [
-      "オリジナル"
-    ],
-    "topLinks": [
-      "Ycwv0mTiee4"
-    ],
-    "topStatus": "completed_1_songs",
-    "role": "歌手",
-    "sub": 4600,
-    "subBucket": "under10k",
-    "subDate": "2026-10-29",
-    "vocal": "",
-    "al": [],
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "歌手"
-    ],
-    "profileBio": "柚凪。は、澄んだ歌声と叙情的な表現力で作品の空気感を彩る女性シンガー・ボーカリスト。『木枯らし』などの楽曲を担当し、メロディアスなポップスからドラマティックな主題歌まで丁寧に歌い上げている。",
-    "ytChannelUrl": "https://www.youtube.com/channel/UCBvByJFJs4ZT8erJWNraJpA",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UCBvByJFJs4ZT8erJWNraJpA",
-    "aid": "a_62f504cc",
-    "sc": {
-      "木枯らし": {
-        "c": [
-          "柚凪。"
         ],
         "a": []
       }
