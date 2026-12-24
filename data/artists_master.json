@@ -17527,6 +17527,299 @@
     }
   },
   {
+    "name": "妃那子",
+    "cat": 1,
+    "count": 26,
+    "reading": "ひなこ",
+    "kana": "ひ",
+    "row": "は",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/rkFdTgKDsoXj6T5CFfBNXJnDIC3M8pPzJ7Nspty0wEZeFTg4vE3ZAKXcs9CtiM0akTwVmfzBtw=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "逆光",
+      "heavenly blue",
+      "Prayer X",
+      "inner universe",
+      "わが臈たし悪の華",
+      "誰ガ為ノ世界",
+      "aLIEz",
+      "白虎野の娘",
+      "君よ 気高くあれ",
+      "祝福のメシアとアイの塔",
+      "One Last Kiss",
+      "FIND THE WAY",
+      "英雄 運命の詩",
+      "ヘミソフィア",
+      "プライド～嘆きの旅",
+      "Vermillion",
+      "かたち",
+      "谺、碧海、那由多を見定むアグラフォノスの詩篇",
+      "サクラメイキュウ",
+      "StarRingChild",
+      "銀の龍の背に乗って",
+      "夢の島思念公園",
+      "雫",
+      "アヤノの幸福理論",
+      "ちんたら",
+      "カレンの清掃"
+    ],
+    "topSongs": [
+      "逆光",
+      "heavenly blue",
+      "One Last Kiss",
+      "aLIEz",
+      "Prayer X"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "Hinako",
+      "hinako",
+      "ヒナコ"
+    ],
+    "role": "Vsinger",
+    "imgType": "youtube_official",
+    "sub": 73500,
+    "subBucket": "10kTo100k",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "subDate": "2026-10-27",
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "Vsinger"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/channel/UCDpX_q4mlkbuPJbY6h62eHQ",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UCDpX_q4mlkbuPJbY6h62eHQ",
+    "aid": "a_f688e281",
+    "sc": {
+      "逆光": {
+        "c": [
+          "Vaundy"
+        ],
+        "a": [
+          "Vaundy"
+        ]
+      },
+      "heavenly blue": {
+        "c": [
+          "梶浦由記"
+        ],
+        "a": [
+          "梶浦由記"
+        ]
+      },
+      "Prayer X": {
+        "c": [
+          "常田大希"
+        ],
+        "a": [
+          "King Gnu"
+        ]
+      },
+      "inner universe": {
+        "c": [
+          "菅野よう子"
+        ],
+        "a": [
+          "菅野よう子"
+        ]
+      },
+      "わが臈たし悪の華": {
+        "c": [
+          "片倉三起也"
+        ],
+        "a": [
+          "片倉三起也"
+        ]
+      },
+      "誰ガ為ノ世界": {
+        "c": [
+          "志方あきこ"
+        ],
+        "a": [
+          "志方あきこ"
+        ]
+      },
+      "aLIEz": {
+        "c": [
+          "澤野弘之"
+        ],
+        "a": [
+          "澤野弘之"
+        ]
+      },
+      "白虎野の娘": {
+        "c": [
+          "平沢進"
+        ],
+        "a": [
+          "平沢進"
+        ]
+      },
+      "君よ 気高くあれ": {
+        "c": [
+          "ryo(supercell)"
+        ],
+        "a": [
+          "ryo(supercell)"
+        ]
+      },
+      "祝福のメシアとアイの塔": {
+        "c": [
+          "ひとしずく×やま△"
+        ],
+        "a": [
+          "ひとしずく×やま△"
+        ]
+      },
+      "One Last Kiss": {
+        "c": [
+          "宇多田ヒカル"
+        ],
+        "a": [
+          "宇多田ヒカル",
+          "A.G. Cook"
+        ]
+      },
+      "FIND THE WAY": {
+        "c": [
+          "Lori Fine"
+        ],
+        "a": [
+          "Ken Kimura"
+        ]
+      },
+      "英雄 運命の詩": {
+        "c": [
+          "ryo(supercell)"
+        ],
+        "a": [
+          "ryo(supercell)"
+        ]
+      },
+      "ヘミソフィア": {
+        "c": [
+          "菅野よう子"
+        ],
+        "a": [
+          "菅野よう子"
+        ]
+      },
+      "プライド～嘆きの旅": {
+        "c": [
+          "新居昭乃"
+        ],
+        "a": [
+          "保刈久明"
+        ]
+      },
+      "Vermillion": {
+        "c": [
+          "石川智晶"
+        ],
+        "a": [
+          "西田マサラ"
+        ]
+      },
+      "かたち": {
+        "c": [
+          "eba"
+        ],
+        "a": [
+          "eba"
+        ]
+      },
+      "谺、碧海、那由多を見定むアグラフォノスの詩篇": {
+        "c": [
+          "電気"
+        ],
+        "a": [
+          "電気"
+        ]
+      },
+      "サクラメイキュウ": {
+        "c": [
+          "分島花音"
+        ],
+        "a": [
+          "千葉\"naotyu-\"直樹"
+        ]
+      },
+      "StarRingChild": {
+        "c": [
+          "澤野弘之"
+        ],
+        "a": [
+          "澤野弘之"
+        ]
+      },
+      "銀の龍の背に乗って": {
+        "c": [
+          "中島みゆき"
+        ],
+        "a": [
+          "瀬尾一三"
+        ]
+      },
+      "夢の島思念公園": {
+        "c": [
+          "平沢進"
+        ],
+        "a": [
+          "平沢進"
+        ]
+      },
+      "雫": {
+        "c": [
+          "大橋卓弥",
+          "常田真太郎"
+        ],
+        "a": [
+          "スキマスイッチ"
+        ]
+      },
+      "アヤノの幸福理論": {
+        "c": [
+          "じん"
+        ],
+        "a": [
+          "じん"
+        ]
+      },
+      "カレンの清掃": {
+        "c": [
+          "香椎モイミ"
+        ],
+        "a": []
+      }
+    },
+    "songOrigCats": {
+      "谺、碧海、那由多を見定むアグラフォノスの詩篇": [
+        "game"
+      ]
+    }
+  },
+  {
     "name": "夢乃ゆき",
     "cat": 1,
     "count": 26,
@@ -18469,292 +18762,6 @@
     "songOrigCats": {
       "DEADPOOL": [
         "other"
-      ]
-    }
-  },
-  {
-    "name": "妃那子",
-    "cat": 1,
-    "count": 25,
-    "reading": "ひなこ",
-    "kana": "ひ",
-    "row": "は",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/rkFdTgKDsoXj6T5CFfBNXJnDIC3M8pPzJ7Nspty0wEZeFTg4vE3ZAKXcs9CtiM0akTwVmfzBtw=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "逆光",
-      "heavenly blue",
-      "Prayer X",
-      "inner universe",
-      "わが臈たし悪の華",
-      "誰ガ為ノ世界",
-      "aLIEz",
-      "白虎野の娘",
-      "君よ 気高くあれ",
-      "祝福のメシアとアイの塔",
-      "One Last Kiss",
-      "FIND THE WAY",
-      "英雄 運命の詩",
-      "ヘミソフィア",
-      "プライド～嘆きの旅",
-      "Vermillion",
-      "かたち",
-      "谺、碧海、那由多を見定むアグラフォノスの詩篇",
-      "サクラメイキュウ",
-      "StarRingChild",
-      "銀の龍の背に乗って",
-      "夢の島思念公園",
-      "雫",
-      "アヤノの幸福理論",
-      "ちんたら"
-    ],
-    "topSongs": [
-      "逆光",
-      "heavenly blue",
-      "One Last Kiss",
-      "aLIEz",
-      "Prayer X"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "Hinako",
-      "hinako",
-      "ヒナコ"
-    ],
-    "role": "Vsinger",
-    "imgType": "youtube_official",
-    "sub": 73500,
-    "subBucket": "10kTo100k",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "",
-      "",
-      "",
-      "",
-      ""
-    ],
-    "subDate": "2026-10-27",
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "Vsinger"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/channel/UCDpX_q4mlkbuPJbY6h62eHQ",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UCDpX_q4mlkbuPJbY6h62eHQ",
-    "aid": "a_f688e281",
-    "sc": {
-      "逆光": {
-        "c": [
-          "Vaundy"
-        ],
-        "a": [
-          "Vaundy"
-        ]
-      },
-      "heavenly blue": {
-        "c": [
-          "梶浦由記"
-        ],
-        "a": [
-          "梶浦由記"
-        ]
-      },
-      "Prayer X": {
-        "c": [
-          "常田大希"
-        ],
-        "a": [
-          "King Gnu"
-        ]
-      },
-      "inner universe": {
-        "c": [
-          "菅野よう子"
-        ],
-        "a": [
-          "菅野よう子"
-        ]
-      },
-      "わが臈たし悪の華": {
-        "c": [
-          "片倉三起也"
-        ],
-        "a": [
-          "片倉三起也"
-        ]
-      },
-      "誰ガ為ノ世界": {
-        "c": [
-          "志方あきこ"
-        ],
-        "a": [
-          "志方あきこ"
-        ]
-      },
-      "aLIEz": {
-        "c": [
-          "澤野弘之"
-        ],
-        "a": [
-          "澤野弘之"
-        ]
-      },
-      "白虎野の娘": {
-        "c": [
-          "平沢進"
-        ],
-        "a": [
-          "平沢進"
-        ]
-      },
-      "君よ 気高くあれ": {
-        "c": [
-          "ryo(supercell)"
-        ],
-        "a": [
-          "ryo(supercell)"
-        ]
-      },
-      "祝福のメシアとアイの塔": {
-        "c": [
-          "ひとしずく×やま△"
-        ],
-        "a": [
-          "ひとしずく×やま△"
-        ]
-      },
-      "One Last Kiss": {
-        "c": [
-          "宇多田ヒカル"
-        ],
-        "a": [
-          "宇多田ヒカル",
-          "A.G. Cook"
-        ]
-      },
-      "FIND THE WAY": {
-        "c": [
-          "Lori Fine"
-        ],
-        "a": [
-          "Ken Kimura"
-        ]
-      },
-      "英雄 運命の詩": {
-        "c": [
-          "ryo(supercell)"
-        ],
-        "a": [
-          "ryo(supercell)"
-        ]
-      },
-      "ヘミソフィア": {
-        "c": [
-          "菅野よう子"
-        ],
-        "a": [
-          "菅野よう子"
-        ]
-      },
-      "プライド～嘆きの旅": {
-        "c": [
-          "新居昭乃"
-        ],
-        "a": [
-          "保刈久明"
-        ]
-      },
-      "Vermillion": {
-        "c": [
-          "石川智晶"
-        ],
-        "a": [
-          "西田マサラ"
-        ]
-      },
-      "かたち": {
-        "c": [
-          "eba"
-        ],
-        "a": [
-          "eba"
-        ]
-      },
-      "谺、碧海、那由多を見定むアグラフォノスの詩篇": {
-        "c": [
-          "電気"
-        ],
-        "a": [
-          "電気"
-        ]
-      },
-      "サクラメイキュウ": {
-        "c": [
-          "分島花音"
-        ],
-        "a": [
-          "千葉\"naotyu-\"直樹"
-        ]
-      },
-      "StarRingChild": {
-        "c": [
-          "澤野弘之"
-        ],
-        "a": [
-          "澤野弘之"
-        ]
-      },
-      "銀の龍の背に乗って": {
-        "c": [
-          "中島みゆき"
-        ],
-        "a": [
-          "瀬尾一三"
-        ]
-      },
-      "夢の島思念公園": {
-        "c": [
-          "平沢進"
-        ],
-        "a": [
-          "平沢進"
-        ]
-      },
-      "雫": {
-        "c": [
-          "大橋卓弥",
-          "常田真太郎"
-        ],
-        "a": [
-          "スキマスイッチ"
-        ]
-      },
-      "アヤノの幸福理論": {
-        "c": [
-          "じん"
-        ],
-        "a": [
-          "じん"
-        ]
-      }
-    },
-    "songOrigCats": {
-      "谺、碧海、那由多を見定むアグラフォノスの詩篇": [
-        "game"
       ]
     }
   },
@@ -27753,6 +27760,245 @@
         ],
         "a": []
       }
+    }
+  },
+  {
+    "name": "DIALOGUE+",
+    "cat": 1,
+    "count": 16,
+    "reading": "dialogue+",
+    "kana": "",
+    "row": "",
+    "alpha": "D",
+    "img": "https://yt3.googleusercontent.com/5vzleUY8BHZ8Zz61Tw7pr8KtO_jHDkuw_LOPTNaG67c-q0quaAFmDEUMnJYtfNJLdR-3HE3-=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "奇跡は起きない",
+      "夏に重ねて",
+      "パジャマdeパーティー",
+      "ダイアローグ+インビテーション!",
+      "デネブとスピカ",
+      "Afterword(あるいは愛について)",
+      "空前絶後なんだぜ",
+      "TREASURE!",
+      "PLEASURE!",
+      "ティモッシーはご執心",
+      "デタラメのデカダンス",
+      "アリバイなカーテシー",
+      "ぽぺぴぱピューティプル",
+      "嵐の中で咲け",
+      "むすびめさがし",
+      "Introduction(あるいは光について)"
+    ],
+    "topSongs": [
+      "はじめてのかくめい!",
+      "人生イージー?",
+      "おもいでしりとり",
+      "デネブとスピカ",
+      "僕らが愚かだなんて誰が言った"
+    ],
+    "topStatus": "completed_5_songs",
+    "role": "音楽グループ",
+    "imgType": "youtube_official",
+    "sub": 80200,
+    "subBucket": "10kTo100k",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "90NEq0crq-Y",
+      "HkdlCumLSpg",
+      "1GMar6F_ovY",
+      "YjrYKwxZNbY",
+      "blgxfEUgvVU"
+    ],
+    "subDate": "2026-10-27",
+    "al": [],
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "音楽グループ(アニゲー関連)",
+    "roles": [
+      "音楽グループ"
+    ],
+    "profileBio": "DIALOGUE+（ダイアローグ）は、内山悠里菜・稗田寧々・守屋亨香・緒方佑奈・鷹村彩花・宮原颯希・飯塚麻結・村上まなつの女性声優8名によるアーティストユニット。田淵智也（UNISON SQUARE GARDEN）が音楽プロデュースを手がけ、2019年に『はじめてのかくめい！』でデビュー。緻密でハイテンションな楽曲と一糸乱れぬパフォーマンスで高い評価を得ている。",
+    "ytChannelUrl": "https://www.youtube.com/@DIALOGUE.Official",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/@DIALOGUE.Official",
+    "aid": "a_e87df19d",
+    "sc": {
+      "奇跡は起きない": {
+        "c": [
+          "田淵智也"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "夏に重ねて": {
+        "c": [
+          "田淵智也"
+        ],
+        "a": [
+          "伊藤翼"
+        ]
+      },
+      "パジャマdeパーティー": {
+        "c": [
+          "田淵智也"
+        ],
+        "a": [
+          "やしきん"
+        ]
+      },
+      "ダイアローグ+インビテーション!": {
+        "c": [
+          "田淵智也"
+        ],
+        "a": [
+          "睦月周平"
+        ]
+      },
+      "デネブとスピカ": {
+        "c": [
+          "田淵智也"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "はじめてのかくめい!": {
+        "c": [
+          "田淵智也"
+        ],
+        "a": [
+          "田中秀和(MONACA)"
+        ]
+      },
+      "人生イージー?": {
+        "c": [
+          "田淵智也"
+        ],
+        "a": [
+          "田中秀和(MONACA)"
+        ]
+      },
+      "おもいでしりとり": {
+        "c": [
+          "田淵智也"
+        ],
+        "a": [
+          "睦月周平"
+        ]
+      },
+      "僕らが愚かだなんて誰が言った": {
+        "c": [
+          "田淵智也"
+        ],
+        "a": [
+          "kz(livetune)"
+        ]
+      },
+      "Afterword(あるいは愛について)": {
+        "c": [
+          "Tomoya Tabuchi"
+        ],
+        "a": [
+          "Shota Horie"
+        ]
+      },
+      "空前絶後なんだぜ": {
+        "c": [
+          "Naohiro Hayashi"
+        ],
+        "a": [
+          "Wataru Sena"
+        ]
+      },
+      "TREASURE!": {
+        "c": [
+          "Akki"
+        ],
+        "a": [
+          "Akki"
+        ]
+      },
+      "PLEASURE!": {
+        "c": [
+          "Shiori Ohno"
+        ],
+        "a": [
+          "Masato Nakayama"
+        ]
+      },
+      "ティモッシーはご執心": {
+        "c": [
+          "Keiichi Hirokawa"
+        ],
+        "a": [
+          "Keiichi Hirokawa"
+        ]
+      },
+      "デタラメのデカダンス": {
+        "c": [
+          "Tomoya Tabuchi"
+        ],
+        "a": [
+          "Gento Miyano"
+        ]
+      },
+      "アリバイなカーテシー": {
+        "c": [
+          "Tomoya Tabuchi"
+        ],
+        "a": [
+          "Masato Nakayama"
+        ]
+      },
+      "ぽぺぴぱピューティプル": {
+        "c": [
+          "Ginnojyo Hoshi"
+        ],
+        "a": [
+          "Sasuke Haraguchi"
+        ]
+      },
+      "嵐の中で咲け": {
+        "c": [
+          "Tomoya Tabuchi"
+        ],
+        "a": [
+          "RON"
+        ]
+      },
+      "むすびめさがし": {
+        "c": [
+          "Sho Watanabe"
+        ],
+        "a": [
+          "Shunsuke Tsuri"
+        ]
+      },
+      "Introduction(あるいは光について)": {
+        "c": [
+          "Akki"
+        ],
+        "a": [
+          "Akki"
+        ]
+      }
+    },
+    "songOrigCats": {
+      "夏に重ねて": [
+        "other"
+      ]
     }
   },
   {
@@ -57166,146 +57412,6 @@
     },
     "songOrigCats": {
       "チェケラ": [
-        "other"
-      ]
-    }
-  },
-  {
-    "name": "DIALOGUE+",
-    "cat": 1,
-    "count": 5,
-    "reading": "dialogue+",
-    "kana": "",
-    "row": "",
-    "alpha": "D",
-    "img": "https://yt3.googleusercontent.com/5vzleUY8BHZ8Zz61Tw7pr8KtO_jHDkuw_LOPTNaG67c-q0quaAFmDEUMnJYtfNJLdR-3HE3-=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "奇跡は起きない",
-      "夏に重ねて",
-      "パジャマdeパーティー",
-      "ダイアローグ+インビテーション!",
-      "デネブとスピカ"
-    ],
-    "topSongs": [
-      "はじめてのかくめい!",
-      "人生イージー?",
-      "おもいでしりとり",
-      "デネブとスピカ",
-      "僕らが愚かだなんて誰が言った"
-    ],
-    "topStatus": "completed_5_songs",
-    "role": "音楽グループ",
-    "imgType": "youtube_official",
-    "sub": 80200,
-    "subBucket": "10kTo100k",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "90NEq0crq-Y",
-      "HkdlCumLSpg",
-      "1GMar6F_ovY",
-      "YjrYKwxZNbY",
-      "blgxfEUgvVU"
-    ],
-    "subDate": "2026-10-27",
-    "al": [],
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "音楽グループ(アニゲー関連)",
-    "roles": [
-      "音楽グループ"
-    ],
-    "profileBio": "DIALOGUE+（ダイアローグ）は、内山悠里菜・稗田寧々・守屋亨香・緒方佑奈・鷹村彩花・宮原颯希・飯塚麻結・村上まなつの女性声優8名によるアーティストユニット。田淵智也（UNISON SQUARE GARDEN）が音楽プロデュースを手がけ、2019年に『はじめてのかくめい！』でデビュー。緻密でハイテンションな楽曲と一糸乱れぬパフォーマンスで高い評価を得ている。",
-    "ytChannelUrl": "https://www.youtube.com/@DIALOGUE.Official",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/@DIALOGUE.Official",
-    "aid": "a_e87df19d",
-    "sc": {
-      "奇跡は起きない": {
-        "c": [
-          "田淵智也"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "夏に重ねて": {
-        "c": [
-          "田淵智也"
-        ],
-        "a": [
-          "伊藤翼"
-        ]
-      },
-      "パジャマdeパーティー": {
-        "c": [
-          "田淵智也"
-        ],
-        "a": [
-          "やしきん"
-        ]
-      },
-      "ダイアローグ+インビテーション!": {
-        "c": [
-          "田淵智也"
-        ],
-        "a": [
-          "睦月周平"
-        ]
-      },
-      "デネブとスピカ": {
-        "c": [
-          "田淵智也"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "はじめてのかくめい!": {
-        "c": [
-          "田淵智也"
-        ],
-        "a": [
-          "田中秀和(MONACA)"
-        ]
-      },
-      "人生イージー?": {
-        "c": [
-          "田淵智也"
-        ],
-        "a": [
-          "田中秀和(MONACA)"
-        ]
-      },
-      "おもいでしりとり": {
-        "c": [
-          "田淵智也"
-        ],
-        "a": [
-          "睦月周平"
-        ]
-      },
-      "僕らが愚かだなんて誰が言った": {
-        "c": [
-          "田淵智也"
-        ],
-        "a": [
-          "kz(livetune)"
-        ]
-      }
-    },
-    "songOrigCats": {
-      "夏に重ねて": [
         "other"
       ]
     }
