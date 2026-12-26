@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-26",
+    "timestamp": "2026-12-26T00:47:08Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_676f816e",
+    "artist": "カグラナナ",
+    "song": "メモリーズ・ラスト",
+    "type": "cover",
+    "confidence": 0.95,
+    "videoId": "kHYGw_6SZog",
+    "reason": "既存名義「カグラナナ」と照合一致（チャンネル・動画メタデータで根拠確認済み）",
+    "status": "success"
+  },
+  {
     "date": "2026-12-24",
     "timestamp": "2026-12-24T01:03:14Z",
     "action": "auto_added_song",

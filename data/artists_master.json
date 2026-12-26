@@ -49674,6 +49674,149 @@
     }
   },
   {
+    "name": "カグラナナ",
+    "cat": 1,
+    "count": 7,
+    "reading": "かぐらなな",
+    "kana": "か",
+    "row": "か",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/dCXwljRGiYz58SFF6HKiKzqYpaPYh-Kwk-jNReJOCtDlCFGUrYLW_r0hE-UopeEql9ihNxykkQ=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "鼓動",
+      "Burn Ash",
+      "恋ひ渡る雨粒",
+      "君がくれた音",
+      "白昼夢 (TV size)",
+      "鈴々- PEOPLE1",
+      "メモリーズ・ラスト"
+    ],
+    "topSongs": [
+      "鼓動",
+      "ないないばかり",
+      "トリノコシティ",
+      "恋ひ渡る雨粒",
+      "白昼夢"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "kaguranana",
+      "INCS toenter (インクストゥエンター)"
+    ],
+    "role": "Vtuber",
+    "imgType": "youtube_official",
+    "sub": 496000,
+    "subBucket": "100kTo1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "WAjXT8Q109U",
+      "topRZz4cy5I",
+      "nYxuxiEWK38",
+      "oMHH_iNXUNo",
+      "fBiaEaAJ6vQ"
+    ],
+    "subDate": "2026-10-27",
+    "agency": "INCS toenter (インクストゥエンター)",
+    "agencyGroup": "INCS toenter (インクストゥエンター)",
+    "vocalParts": [],
+    "agencyGroupCount": 1,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "Vtuber",
+      "歌い手"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/channel/UCbfv8uuUXt3RSJGEwxny5Rw",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UCbfv8uuUXt3RSJGEwxny5Rw",
+    "aid": "a_676f816e",
+    "sc": {
+      "鼓動": {
+        "c": [
+          "ざらめ"
+        ],
+        "a": []
+      },
+      "Burn Ash": {
+        "c": [
+          "石濱翔(MONACA)"
+        ],
+        "a": []
+      },
+      "恋ひ渡る雨粒": {
+        "c": [
+          "香椎モイミ"
+        ],
+        "a": []
+      },
+      "君がくれた音": {
+        "c": [
+          "40mP"
+        ],
+        "a": []
+      },
+      "白昼夢 (TV size)": {
+        "c": [
+          "大沼パセリ"
+        ],
+        "a": [
+          "大沼パセリ"
+        ]
+      },
+      "鈴々- PEOPLE1": {
+        "c": [
+          "Deu"
+        ],
+        "a": [
+          "Deu",
+          "Hajime Taguchi"
+        ]
+      },
+      "ないないばかり": {
+        "c": [
+          "カグラナナ"
+        ],
+        "a": [
+          "カグラナナ"
+        ]
+      },
+      "トリノコシティ": {
+        "c": [
+          "40mP"
+        ],
+        "a": [
+          "40mP"
+        ]
+      },
+      "白昼夢": {
+        "c": [
+          "大沼パセリ"
+        ],
+        "a": [
+          "大沼パセリ"
+        ]
+      },
+      "メモリーズ・ラスト": {
+        "c": [
+          "中沢伴行"
+        ],
+        "a": [
+          "尾崎武士",
+          "中沢伴行"
+        ]
+      }
+    }
+  },
+  {
     "name": "風真いろは",
     "cat": 1,
     "count": 7,
@@ -54572,139 +54715,6 @@
       "フローリア": [
         "other"
       ]
-    }
-  },
-  {
-    "name": "カグラナナ",
-    "cat": 1,
-    "count": 6,
-    "reading": "かぐらなな",
-    "kana": "か",
-    "row": "か",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/dCXwljRGiYz58SFF6HKiKzqYpaPYh-Kwk-jNReJOCtDlCFGUrYLW_r0hE-UopeEql9ihNxykkQ=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "鼓動",
-      "Burn Ash",
-      "恋ひ渡る雨粒",
-      "君がくれた音",
-      "白昼夢 (TV size)",
-      "鈴々- PEOPLE1"
-    ],
-    "topSongs": [
-      "鼓動",
-      "ないないばかり",
-      "トリノコシティ",
-      "恋ひ渡る雨粒",
-      "白昼夢"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "kaguranana",
-      "INCS toenter (インクストゥエンター)"
-    ],
-    "role": "Vtuber",
-    "imgType": "youtube_official",
-    "sub": 496000,
-    "subBucket": "100kTo1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "WAjXT8Q109U",
-      "topRZz4cy5I",
-      "nYxuxiEWK38",
-      "oMHH_iNXUNo",
-      "fBiaEaAJ6vQ"
-    ],
-    "subDate": "2026-10-27",
-    "agency": "INCS toenter (インクストゥエンター)",
-    "agencyGroup": "INCS toenter (インクストゥエンター)",
-    "vocalParts": [],
-    "agencyGroupCount": 1,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "Vtuber",
-      "歌い手"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/channel/UCbfv8uuUXt3RSJGEwxny5Rw",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UCbfv8uuUXt3RSJGEwxny5Rw",
-    "aid": "a_676f816e",
-    "sc": {
-      "鼓動": {
-        "c": [
-          "ざらめ"
-        ],
-        "a": []
-      },
-      "Burn Ash": {
-        "c": [
-          "石濱翔(MONACA)"
-        ],
-        "a": []
-      },
-      "恋ひ渡る雨粒": {
-        "c": [
-          "香椎モイミ"
-        ],
-        "a": []
-      },
-      "君がくれた音": {
-        "c": [
-          "40mP"
-        ],
-        "a": []
-      },
-      "白昼夢 (TV size)": {
-        "c": [
-          "大沼パセリ"
-        ],
-        "a": [
-          "大沼パセリ"
-        ]
-      },
-      "鈴々- PEOPLE1": {
-        "c": [
-          "Deu"
-        ],
-        "a": [
-          "Deu",
-          "Hajime Taguchi"
-        ]
-      },
-      "ないないばかり": {
-        "c": [
-          "カグラナナ"
-        ],
-        "a": [
-          "カグラナナ"
-        ]
-      },
-      "トリノコシティ": {
-        "c": [
-          "40mP"
-        ],
-        "a": [
-          "40mP"
-        ]
-      },
-      "白昼夢": {
-        "c": [
-          "大沼パセリ"
-        ],
-        "a": [
-          "大沼パセリ"
-        ]
-      }
     }
   },
   {
