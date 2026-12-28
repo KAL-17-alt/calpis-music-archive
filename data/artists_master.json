@@ -15170,370 +15170,6 @@
     }
   },
   {
-    "name": "黄桜ひかり",
-    "cat": 1,
-    "count": 30,
-    "reading": "きざくらひかり",
-    "kana": "き",
-    "row": "か",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/iKw636upjXeSsGhlSnDyckP8RKI89510K8PASmmp_n-Rw1s3_BjJ6qWHJSvx7Ll_A4U_khmJDQE=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "ノマド/バルーン",
-      "Sleepwalk/なとり",
-      "渇愛論Ⅱ/平田義久",
-      "レトロポリス/R Sound Design",
-      "デビル/てにをは",
-      "ハルノ寂寞/稲葉曇",
-      "ラヴィ/すりぃ",
-      "アイディスマイル/とあ",
-      "きみに回帰線",
-      "Sunflower/Orangestar",
-      "シスター/ヒツジ",
-      "生きる/水野あつ",
-      "ばらの花",
-      "紗痲/煮ル果実",
-      "アルルの花/傘村トータ",
-      "霽れを待つ/Orangestar",
-      "自堕楽/こめだわら",
-      "うっせぇわ/Ado",
-      "孤独の宗教/syudou",
-      "金木犀/くじら",
-      "my crush/香椎モイミ",
-      "あれほど欲した幸せを、手放す勇気を僕にくれ/傘村トータ",
-      "Booo!/TOKOTOKO（西沢さんP）",
-      "水星",
-      "逃避行",
-      "はこゆめ",
-      "デビデビデビット",
-      "いらないもの/キタニタツヤ×なとり",
-      "Fall in Love",
-      "私は雨/稲葉曇"
-    ],
-    "topSongs": [
-      "生きる",
-      "ラヴィ",
-      "Sleepwalk",
-      "ばらの花",
-      "おひさまペイント"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "kizakurahikari",
-      "黄桜日花里",
-      "ひかり",
-      "hikari"
-    ],
-    "role": "Vsinger",
-    "imgType": "youtube_official",
-    "sub": 2730,
-    "subBucket": "under10k",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "lCkkfS5ePnA",
-      "NqqZu8AkRxs",
-      "CQ78P1uxm-A",
-      "FdpUJ-IVZ0k",
-      "zcvNnJdFOsM"
-    ],
-    "subDate": "2026-10-28",
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "Vsinger"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/channel/UCL6c4vl7ctsy6Hw_RbVTeyA",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UCL6c4vl7ctsy6Hw_RbVTeyA",
-    "aid": "a_1d4261d3",
-    "sc": {
-      "ノマド/バルーン": {
-        "c": [
-          "バルーン"
-        ],
-        "a": [
-          "バルーン"
-        ]
-      },
-      "Sleepwalk/なとり": {
-        "c": [
-          "なとり"
-        ],
-        "a": [
-          "なとり"
-        ]
-      },
-      "渇愛論Ⅱ/平田義久": {
-        "c": [
-          "平田義久"
-        ],
-        "a": [
-          "平田義久"
-        ]
-      },
-      "レトロポリス/R Sound Design": {
-        "c": [
-          "R Sound Design"
-        ],
-        "a": [
-          "R Sound Design"
-        ]
-      },
-      "デビル/てにをは": {
-        "c": [
-          "てにをは"
-        ],
-        "a": [
-          "てにをは"
-        ]
-      },
-      "ハルノ寂寞/稲葉曇": {
-        "c": [
-          "稲葉曇"
-        ],
-        "a": [
-          "稲葉曇"
-        ]
-      },
-      "ラヴィ/すりぃ": {
-        "c": [
-          "すりぃ"
-        ],
-        "a": [
-          "すりぃ"
-        ]
-      },
-      "アイディスマイル/とあ": {
-        "c": [
-          "とあ"
-        ],
-        "a": [
-          "とあ"
-        ]
-      },
-      "きみに回帰線": {
-        "c": [
-          "稲葉曇"
-        ],
-        "a": [
-          "稲葉曇"
-        ]
-      },
-      "Sunflower/Orangestar": {
-        "c": [
-          "Orangestar"
-        ],
-        "a": [
-          "Orangestar"
-        ]
-      },
-      "シスター/ヒツジ": {
-        "c": [
-          "ヒツジ"
-        ],
-        "a": [
-          "ヒツジ"
-        ]
-      },
-      "生きる/水野あつ": {
-        "c": [
-          "水野あつ"
-        ],
-        "a": [
-          "水野あつ"
-        ]
-      },
-      "ばらの花": {
-        "c": [
-          "岸田繁"
-        ],
-        "a": [
-          "くるり"
-        ]
-      },
-      "紗痲/煮ル果実": {
-        "c": [
-          "煮ル果実"
-        ],
-        "a": [
-          "煮ル果実"
-        ]
-      },
-      "アルルの花/傘村トータ": {
-        "c": [
-          "傘村トータ"
-        ],
-        "a": [
-          "傘村トータ"
-        ]
-      },
-      "霽れを待つ/Orangestar": {
-        "c": [
-          "Orangestar"
-        ],
-        "a": [
-          "Orangestar"
-        ]
-      },
-      "自堕楽/こめだわら": {
-        "c": [
-          "こめだわら"
-        ],
-        "a": [
-          "こめだわら"
-        ]
-      },
-      "うっせぇわ/Ado": {
-        "c": [
-          "syudou"
-        ],
-        "a": [
-          "syudou"
-        ]
-      },
-      "孤独の宗教/syudou": {
-        "c": [
-          "syudou"
-        ],
-        "a": [
-          "syudou"
-        ]
-      },
-      "金木犀/くじら": {
-        "c": [
-          "くじら"
-        ],
-        "a": [
-          "くじら"
-        ]
-      },
-      "my crush/香椎モイミ": {
-        "c": [
-          "香椎モイミ"
-        ],
-        "a": [
-          "香椎モイミ"
-        ]
-      },
-      "あれほど欲した幸せを、手放す勇気を僕にくれ/傘村トータ": {
-        "c": [
-          "傘村トータ"
-        ],
-        "a": [
-          "傘村トータ"
-        ]
-      },
-      "Booo!/TOKOTOKO（西沢さんP）": {
-        "c": [
-          "TOKOTOKO(西沢さんP)"
-        ],
-        "a": [
-          "TOKOTOKO(西沢さんP)"
-        ]
-      },
-      "水星": {
-        "c": [
-          "tofubeats"
-        ],
-        "a": [
-          "tofubeats"
-        ]
-      },
-      "逃避行": {
-        "c": [
-          "Eve"
-        ],
-        "a": [
-          "Numa",
-          "Zingai"
-        ]
-      },
-      "はこゆめ": {
-        "c": [
-          "つかもともく"
-        ],
-        "a": []
-      },
-      "デビデビデビット": {
-        "c": [
-          "すりぃ"
-        ],
-        "a": [
-          "すりぃ"
-        ]
-      },
-      "いらないもの/キタニタツヤ×なとり": {
-        "c": [
-          "キタニタツヤ",
-          "なとり"
-        ],
-        "a": [
-          "キタニタツヤ",
-          "なとり"
-        ]
-      },
-      "Fall in Love": {
-        "c": [
-          "Suiet"
-        ],
-        "a": []
-      },
-      "私は雨/稲葉曇": {
-        "c": [
-          "稲葉曇"
-        ],
-        "a": [
-          "稲葉曇"
-        ]
-      },
-      "生きる": {
-        "c": [
-          "水野あつ"
-        ],
-        "a": [
-          "水野あつ"
-        ]
-      },
-      "ラヴィ": {
-        "c": [
-          "すりぃ"
-        ],
-        "a": [
-          "すりぃ"
-        ]
-      },
-      "Sleepwalk": {
-        "c": [
-          "なとり"
-        ],
-        "a": [
-          "なとり"
-        ]
-      },
-      "おひさまペイント": {
-        "c": [
-          "teruny"
-        ],
-        "a": [
-          "teruny"
-        ]
-      }
-    }
-  },
-  {
     "name": "LiSA",
     "cat": 1,
     "count": 29,
@@ -15901,6 +15537,373 @@
         ]
       }
     }
+  },
+  {
+    "name": "黄桜ひかり",
+    "cat": 1,
+    "count": 29,
+    "reading": "きざくらひかり",
+    "kana": "き",
+    "row": "か",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/iKw636upjXeSsGhlSnDyckP8RKI89510K8PASmmp_n-Rw1s3_BjJ6qWHJSvx7Ll_A4U_khmJDQE=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "ノマド/バルーン",
+      "Sleepwalk/なとり",
+      "渇愛論Ⅱ/平田義久",
+      "レトロポリス/R Sound Design",
+      "デビル/てにをは",
+      "ハルノ寂寞/稲葉曇",
+      "ラヴィ/すりぃ",
+      "アイディスマイル/とあ",
+      "きみに回帰線",
+      "Sunflower/Orangestar",
+      "シスター/ヒツジ",
+      "生きる/水野あつ",
+      "ばらの花",
+      "紗痲/煮ル果実",
+      "アルルの花/傘村トータ",
+      "霽れを待つ/Orangestar",
+      "自堕楽/こめだわら",
+      "うっせぇわ/Ado",
+      "孤独の宗教/syudou",
+      "金木犀/くじら",
+      "my crush/香椎モイミ",
+      "あれほど欲した幸せを、手放す勇気を僕にくれ/傘村トータ",
+      "Booo!/TOKOTOKO（西沢さんP）",
+      "水星",
+      "逃避行",
+      "はこゆめ",
+      "デビデビデビット",
+      "いらないもの/キタニタツヤ×なとり",
+      "Fall in Love",
+      "私は雨/稲葉曇"
+    ],
+    "topSongs": [
+      "生きる",
+      "ラヴィ",
+      "Sleepwalk",
+      "ばらの花",
+      "おひさまペイント"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "kizakurahikari",
+      "黄桜日花里",
+      "ひかり",
+      "hikari"
+    ],
+    "role": "Vsinger",
+    "imgType": "youtube_official",
+    "sub": 2730,
+    "subBucket": "under10k",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "lCkkfS5ePnA",
+      "NqqZu8AkRxs",
+      "CQ78P1uxm-A",
+      "FdpUJ-IVZ0k",
+      "zcvNnJdFOsM"
+    ],
+    "subDate": "2026-10-28",
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "Vsinger"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/channel/UCL6c4vl7ctsy6Hw_RbVTeyA",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UCL6c4vl7ctsy6Hw_RbVTeyA",
+    "aid": "a_1d4261d3",
+    "sc": {
+      "ノマド/バルーン": {
+        "c": [
+          "バルーン"
+        ],
+        "a": [
+          "バルーン"
+        ]
+      },
+      "Sleepwalk/なとり": {
+        "c": [
+          "なとり"
+        ],
+        "a": [
+          "なとり"
+        ]
+      },
+      "渇愛論Ⅱ/平田義久": {
+        "c": [
+          "平田義久"
+        ],
+        "a": [
+          "平田義久"
+        ]
+      },
+      "レトロポリス/R Sound Design": {
+        "c": [
+          "R Sound Design"
+        ],
+        "a": [
+          "R Sound Design"
+        ]
+      },
+      "デビル/てにをは": {
+        "c": [
+          "てにをは"
+        ],
+        "a": [
+          "てにをは"
+        ]
+      },
+      "ハルノ寂寞/稲葉曇": {
+        "c": [
+          "稲葉曇"
+        ],
+        "a": [
+          "稲葉曇"
+        ]
+      },
+      "ラヴィ/すりぃ": {
+        "c": [
+          "すりぃ"
+        ],
+        "a": [
+          "すりぃ"
+        ]
+      },
+      "アイディスマイル/とあ": {
+        "c": [
+          "とあ"
+        ],
+        "a": [
+          "とあ"
+        ]
+      },
+      "きみに回帰線": {
+        "c": [
+          "稲葉曇"
+        ],
+        "a": [
+          "稲葉曇"
+        ]
+      },
+      "Sunflower/Orangestar": {
+        "c": [
+          "Orangestar"
+        ],
+        "a": [
+          "Orangestar"
+        ]
+      },
+      "シスター/ヒツジ": {
+        "c": [
+          "ヒツジ"
+        ],
+        "a": [
+          "ヒツジ"
+        ]
+      },
+      "生きる/水野あつ": {
+        "c": [
+          "水野あつ"
+        ],
+        "a": [
+          "水野あつ"
+        ]
+      },
+      "ばらの花": {
+        "c": [
+          "岸田繁"
+        ],
+        "a": [
+          "くるり"
+        ]
+      },
+      "紗痲/煮ル果実": {
+        "c": [
+          "煮ル果実"
+        ],
+        "a": [
+          "煮ル果実"
+        ]
+      },
+      "アルルの花/傘村トータ": {
+        "c": [
+          "傘村トータ"
+        ],
+        "a": [
+          "傘村トータ"
+        ]
+      },
+      "霽れを待つ/Orangestar": {
+        "c": [
+          "Orangestar"
+        ],
+        "a": [
+          "Orangestar"
+        ]
+      },
+      "自堕楽/こめだわら": {
+        "c": [
+          "こめだわら"
+        ],
+        "a": [
+          "こめだわら"
+        ]
+      },
+      "うっせぇわ/Ado": {
+        "c": [
+          "syudou"
+        ],
+        "a": [
+          "syudou"
+        ]
+      },
+      "孤独の宗教/syudou": {
+        "c": [
+          "syudou"
+        ],
+        "a": [
+          "syudou"
+        ]
+      },
+      "金木犀/くじら": {
+        "c": [
+          "くじら"
+        ],
+        "a": [
+          "くじら"
+        ]
+      },
+      "my crush/香椎モイミ": {
+        "c": [
+          "香椎モイミ"
+        ],
+        "a": [
+          "香椎モイミ"
+        ]
+      },
+      "あれほど欲した幸せを、手放す勇気を僕にくれ/傘村トータ": {
+        "c": [
+          "傘村トータ"
+        ],
+        "a": [
+          "傘村トータ"
+        ]
+      },
+      "Booo!/TOKOTOKO（西沢さんP）": {
+        "c": [
+          "TOKOTOKO(西沢さんP)"
+        ],
+        "a": [
+          "TOKOTOKO(西沢さんP)"
+        ]
+      },
+      "水星": {
+        "c": [
+          "tofubeats"
+        ],
+        "a": [
+          "tofubeats"
+        ]
+      },
+      "逃避行": {
+        "c": [
+          "Eve"
+        ],
+        "a": [
+          "Numa",
+          "Zingai"
+        ]
+      },
+      "はこゆめ": {
+        "c": [
+          "つかもともく"
+        ],
+        "a": []
+      },
+      "デビデビデビット": {
+        "c": [
+          "すりぃ"
+        ],
+        "a": [
+          "すりぃ"
+        ]
+      },
+      "いらないもの/キタニタツヤ×なとり": {
+        "c": [
+          "キタニタツヤ",
+          "なとり"
+        ],
+        "a": [
+          "キタニタツヤ",
+          "なとり"
+        ]
+      },
+      "Fall in Love": {
+        "c": [
+          "Suiet"
+        ],
+        "a": []
+      },
+      "私は雨/稲葉曇": {
+        "c": [
+          "稲葉曇"
+        ],
+        "a": [
+          "稲葉曇"
+        ]
+      },
+      "生きる": {
+        "c": [
+          "水野あつ"
+        ],
+        "a": [
+          "水野あつ"
+        ]
+      },
+      "ラヴィ": {
+        "c": [
+          "すりぃ"
+        ],
+        "a": [
+          "すりぃ"
+        ]
+      },
+      "Sleepwalk": {
+        "c": [
+          "なとり"
+        ],
+        "a": [
+          "なとり"
+        ]
+      },
+      "おひさまペイント": {
+        "c": [
+          "teruny"
+        ],
+        "a": [
+          "teruny"
+        ]
+      }
+    },
+    "mugen2HiddenSongs": [
+      "デビル/てにをは"
+    ]
   },
   {
     "name": "棗いつき",
