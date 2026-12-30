@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-30",
+    "timestamp": "2026-12-30T01:44:38Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_e3cf9140",
+    "artist": "くろくも",
+    "song": "unlasting",
+    "type": "cover",
+    "confidence": 0.99,
+    "videoId": "7BaQpOQEI5Q",
+    "reason": "既存名義「くろくも」と照合一致（チャンネル・動画メタデータで根拠確認済み）",
+    "status": "success"
+  },
+  {
     "date": "2026-12-28",
     "timestamp": "2026-12-28T00:28:22Z",
     "action": "hidden_by_mugen2_deletion",
