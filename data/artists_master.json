@@ -14114,6 +14114,384 @@
     }
   },
   {
+    "name": "LiSA",
+    "cat": 1,
+    "count": 30,
+    "reading": "lisa",
+    "kana": "",
+    "row": "",
+    "alpha": "L",
+    "img": "https://yt3.googleusercontent.com/PMntJR_RXWQZ3NvqT08ELAjI_Ib2kRQGjXteOupuvx7IatWtOCnDEWhgR5Ca5w4VmwRojNUqkw=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "SWEET MAGIC",
+      "往け",
+      "ブラックボックス",
+      "ハルシネイト",
+      "23:50",
+      "Alchemy (Yui Ver.)",
+      "Little Braver",
+      "Brave Freak Out",
+      "YES",
+      "Rain Song",
+      "Shine Days",
+      "dis/connect",
+      "Patch Walk",
+      "赤い罠(who loves it?)",
+      "unlasting",
+      "WiLL〜無色透明〜",
+      "エレクトリリカル",
+      "ONLY≠LONELY",
+      "キモチファクトリー",
+      "虚無",
+      "Psychedelic Drive",
+      "Shouted Serenade",
+      "Thrill, Risk, Heartless",
+      "dawn",
+      "ハローグッデイ",
+      "Believe in ourselves",
+      "蜜",
+      "rapid lady ハレーション",
+      "ラブリーデイ",
+      "誰我為"
+    ],
+    "topSongs": [
+      "紅蓮華",
+      "炎",
+      "Catch the Moment",
+      "crossing field",
+      "Rising Hope"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "りさ",
+      "リサ"
+    ],
+    "role": "歌手",
+    "imgType": "youtube_official",
+    "sub": 2970000,
+    "subBucket": "over1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "x1FV6IrjZCY",
+      "4Q9DWZLaY2U",
+      "GWysc_zFTIA",
+      "MH5tHxOrGe8",
+      "IzhMzY5avLI"
+    ],
+    "subDate": "2026-10-27",
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [
+      "FictionJunction",
+      "Girls Dead Monster"
+    ],
+    "groupSubRole": "",
+    "roles": [
+      "歌手"
+    ],
+    "profileBio": "透明感と芯のある表現力を兼ね備えた女性シンガー。『紅蓮華』や『炎』をはじめ、楽曲の情景を鮮やかに浮かび上がらせる丁寧なボーカルワークが持ち味。繊細な息遣いから伸びやかな高音まで自在に操り、聴き手の心に深く寄り添う音楽を届けている。",
+    "ytChannelUrl": "https://www.youtube.com/channel/UCqEfdEvLG5oQWNYlDQrGlKw",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UCqEfdEvLG5oQWNYlDQrGlKw",
+    "aid": "a_389af5e1",
+    "sc": {
+      "SWEET MAGIC": {
+        "c": [
+          "田淵智也"
+        ],
+        "a": [
+          "江口亮"
+        ]
+      },
+      "往け": {
+        "c": [
+          "Ayase"
+        ],
+        "a": [
+          "江口亮"
+        ]
+      },
+      "ブラックボックス": {
+        "c": [
+          "秋田ひろむ(amazarashi)"
+        ],
+        "a": [
+          "出羽良彰"
+        ]
+      },
+      "ハルシネイト": {
+        "c": [
+          "ツミキ"
+        ],
+        "a": [
+          "ツミキ"
+        ]
+      },
+      "23:50": {
+        "c": [
+          "堀江晶太"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "Alchemy (Yui Ver.)": {
+        "c": [
+          "麻枝准"
+        ],
+        "a": [
+          "光収容"
+        ]
+      },
+      "Little Braver": {
+        "c": [
+          "麻枝准"
+        ],
+        "a": [
+          "光収容"
+        ]
+      },
+      "Brave Freak Out": {
+        "c": [
+          "高橋浩一郎"
+        ],
+        "a": [
+          "高橋浩一郎"
+        ]
+      },
+      "YES": {
+        "c": [
+          "伊澤一葉"
+        ],
+        "a": [
+          "江口亮"
+        ]
+      },
+      "Rain Song": {
+        "c": [
+          "小南泰葉"
+        ],
+        "a": [
+          "江口亮"
+        ]
+      },
+      "Shine Days": {
+        "c": [
+          "麻枝准"
+        ],
+        "a": [
+          "光収容"
+        ]
+      },
+      "dis/connect": {
+        "c": [
+          "堀江晶太"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "Patch Walk": {
+        "c": [
+          "小南泰葉"
+        ],
+        "a": [
+          "江口亮"
+        ]
+      },
+      "赤い罠(who loves it?)": {
+        "c": [
+          "田淵智也"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "unlasting": {
+        "c": [
+          "草野華余子"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "WiLL〜無色透明〜": {
+        "c": [
+          "小南泰葉"
+        ],
+        "a": [
+          "江口亮"
+        ]
+      },
+      "エレクトリリカル": {
+        "c": [
+          "渡辺翔"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "ONLY≠LONELY": {
+        "c": [
+          "BIGMAMA"
+        ],
+        "a": [
+          "BIGMAMA"
+        ]
+      },
+      "キモチファクトリー": {
+        "c": [
+          "渡辺翔"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "虚無": {
+        "c": [
+          "カヨコ"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "Psychedelic Drive": {
+        "c": [
+          "横山直弘(感覚ピエロ)"
+        ],
+        "a": [
+          "感覚ピエロ"
+        ]
+      },
+      "Shouted Serenade": {
+        "c": [
+          "田淵智也"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "Thrill, Risk, Heartless": {
+        "c": [
+          "田淵智也"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "dawn": {
+        "c": [
+          "草野華余子",
+          "堀江晶太"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "ハローグッデイ": {
+        "c": [
+          "LiSA",
+          "PABLO"
+        ],
+        "a": [
+          "PABLO"
+        ]
+      },
+      "Believe in ourselves": {
+        "c": [
+          "LiSA",
+          "田淵智也"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "蜜": {
+        "c": [
+          "女王蜂"
+        ],
+        "a": [
+          "女王蜂",
+          "塚田耕平"
+        ]
+      },
+      "rapid lady ハレーション": {
+        "c": [
+          "田淵智也"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "ラブリーデイ": {
+        "c": [
+          "野間康介"
+        ],
+        "a": [
+          "野間康介"
+        ]
+      },
+      "紅蓮華": {
+        "c": [
+          "草野華余子"
+        ],
+        "a": [
+          "江口亮"
+        ]
+      },
+      "炎": {
+        "c": [
+          "梶浦由記"
+        ],
+        "a": [
+          "梶浦由記"
+        ]
+      },
+      "Catch the Moment": {
+        "c": [
+          "田淵智也"
+        ],
+        "a": [
+          "江口亮"
+        ]
+      },
+      "crossing field": {
+        "c": [
+          "渡辺翔"
+        ],
+        "a": [
+          "とく"
+        ]
+      },
+      "Rising Hope": {
+        "c": [
+          "田淵智也"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "誰我為": {
+        "c": [
+          "TK"
+        ],
+        "a": [
+          "Ryo Eguchi"
+        ]
+      }
+    }
+  },
+  {
     "name": "藍璃かんな",
     "cat": 1,
     "count": 30,
@@ -15167,375 +15545,6 @@
       "約束": [
         "other"
       ]
-    }
-  },
-  {
-    "name": "LiSA",
-    "cat": 1,
-    "count": 29,
-    "reading": "lisa",
-    "kana": "",
-    "row": "",
-    "alpha": "L",
-    "img": "https://yt3.googleusercontent.com/PMntJR_RXWQZ3NvqT08ELAjI_Ib2kRQGjXteOupuvx7IatWtOCnDEWhgR5Ca5w4VmwRojNUqkw=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "SWEET MAGIC",
-      "往け",
-      "ブラックボックス",
-      "ハルシネイト",
-      "23:50",
-      "Alchemy (Yui Ver.)",
-      "Little Braver",
-      "Brave Freak Out",
-      "YES",
-      "Rain Song",
-      "Shine Days",
-      "dis/connect",
-      "Patch Walk",
-      "赤い罠(who loves it?)",
-      "unlasting",
-      "WiLL〜無色透明〜",
-      "エレクトリリカル",
-      "ONLY≠LONELY",
-      "キモチファクトリー",
-      "虚無",
-      "Psychedelic Drive",
-      "Shouted Serenade",
-      "Thrill, Risk, Heartless",
-      "dawn",
-      "ハローグッデイ",
-      "Believe in ourselves",
-      "蜜",
-      "rapid lady ハレーション",
-      "ラブリーデイ"
-    ],
-    "topSongs": [
-      "紅蓮華",
-      "炎",
-      "Catch the Moment",
-      "crossing field",
-      "Rising Hope"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "りさ",
-      "リサ"
-    ],
-    "role": "歌手",
-    "imgType": "youtube_official",
-    "sub": 2970000,
-    "subBucket": "over1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "x1FV6IrjZCY",
-      "4Q9DWZLaY2U",
-      "GWysc_zFTIA",
-      "MH5tHxOrGe8",
-      "IzhMzY5avLI"
-    ],
-    "subDate": "2026-10-27",
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [
-      "FictionJunction",
-      "Girls Dead Monster"
-    ],
-    "groupSubRole": "",
-    "roles": [
-      "歌手"
-    ],
-    "profileBio": "透明感と芯のある表現力を兼ね備えた女性シンガー。『紅蓮華』や『炎』をはじめ、楽曲の情景を鮮やかに浮かび上がらせる丁寧なボーカルワークが持ち味。繊細な息遣いから伸びやかな高音まで自在に操り、聴き手の心に深く寄り添う音楽を届けている。",
-    "ytChannelUrl": "https://www.youtube.com/channel/UCqEfdEvLG5oQWNYlDQrGlKw",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/channel/UCqEfdEvLG5oQWNYlDQrGlKw",
-    "aid": "a_389af5e1",
-    "sc": {
-      "SWEET MAGIC": {
-        "c": [
-          "田淵智也"
-        ],
-        "a": [
-          "江口亮"
-        ]
-      },
-      "往け": {
-        "c": [
-          "Ayase"
-        ],
-        "a": [
-          "江口亮"
-        ]
-      },
-      "ブラックボックス": {
-        "c": [
-          "秋田ひろむ(amazarashi)"
-        ],
-        "a": [
-          "出羽良彰"
-        ]
-      },
-      "ハルシネイト": {
-        "c": [
-          "ツミキ"
-        ],
-        "a": [
-          "ツミキ"
-        ]
-      },
-      "23:50": {
-        "c": [
-          "堀江晶太"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "Alchemy (Yui Ver.)": {
-        "c": [
-          "麻枝准"
-        ],
-        "a": [
-          "光収容"
-        ]
-      },
-      "Little Braver": {
-        "c": [
-          "麻枝准"
-        ],
-        "a": [
-          "光収容"
-        ]
-      },
-      "Brave Freak Out": {
-        "c": [
-          "高橋浩一郎"
-        ],
-        "a": [
-          "高橋浩一郎"
-        ]
-      },
-      "YES": {
-        "c": [
-          "伊澤一葉"
-        ],
-        "a": [
-          "江口亮"
-        ]
-      },
-      "Rain Song": {
-        "c": [
-          "小南泰葉"
-        ],
-        "a": [
-          "江口亮"
-        ]
-      },
-      "Shine Days": {
-        "c": [
-          "麻枝准"
-        ],
-        "a": [
-          "光収容"
-        ]
-      },
-      "dis/connect": {
-        "c": [
-          "堀江晶太"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "Patch Walk": {
-        "c": [
-          "小南泰葉"
-        ],
-        "a": [
-          "江口亮"
-        ]
-      },
-      "赤い罠(who loves it?)": {
-        "c": [
-          "田淵智也"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "unlasting": {
-        "c": [
-          "草野華余子"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "WiLL〜無色透明〜": {
-        "c": [
-          "小南泰葉"
-        ],
-        "a": [
-          "江口亮"
-        ]
-      },
-      "エレクトリリカル": {
-        "c": [
-          "渡辺翔"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "ONLY≠LONELY": {
-        "c": [
-          "BIGMAMA"
-        ],
-        "a": [
-          "BIGMAMA"
-        ]
-      },
-      "キモチファクトリー": {
-        "c": [
-          "渡辺翔"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "虚無": {
-        "c": [
-          "カヨコ"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "Psychedelic Drive": {
-        "c": [
-          "横山直弘(感覚ピエロ)"
-        ],
-        "a": [
-          "感覚ピエロ"
-        ]
-      },
-      "Shouted Serenade": {
-        "c": [
-          "田淵智也"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "Thrill, Risk, Heartless": {
-        "c": [
-          "田淵智也"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "dawn": {
-        "c": [
-          "草野華余子",
-          "堀江晶太"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "ハローグッデイ": {
-        "c": [
-          "LiSA",
-          "PABLO"
-        ],
-        "a": [
-          "PABLO"
-        ]
-      },
-      "Believe in ourselves": {
-        "c": [
-          "LiSA",
-          "田淵智也"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "蜜": {
-        "c": [
-          "女王蜂"
-        ],
-        "a": [
-          "女王蜂",
-          "塚田耕平"
-        ]
-      },
-      "rapid lady ハレーション": {
-        "c": [
-          "田淵智也"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "ラブリーデイ": {
-        "c": [
-          "野間康介"
-        ],
-        "a": [
-          "野間康介"
-        ]
-      },
-      "紅蓮華": {
-        "c": [
-          "草野華余子"
-        ],
-        "a": [
-          "江口亮"
-        ]
-      },
-      "炎": {
-        "c": [
-          "梶浦由記"
-        ],
-        "a": [
-          "梶浦由記"
-        ]
-      },
-      "Catch the Moment": {
-        "c": [
-          "田淵智也"
-        ],
-        "a": [
-          "江口亮"
-        ]
-      },
-      "crossing field": {
-        "c": [
-          "渡辺翔"
-        ],
-        "a": [
-          "とく"
-        ]
-      },
-      "Rising Hope": {
-        "c": [
-          "田淵智也"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      }
     }
   },
   {
@@ -65425,6 +65434,120 @@
     }
   },
   {
+    "name": "眠雲ツクリ",
+    "cat": 1,
+    "count": 4,
+    "reading": "ねむくもつくり",
+    "kana": "ね",
+    "row": "な",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/BdDiFgWqsdy-xopINofLF3pfT79R9BAB8LPV3zrPCW3ZsFLiWD6EEete_QUEPClzmvND8RRfWg=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "snooze",
+      "magnet",
+      "Ready Steady",
+      "雲上の花"
+    ],
+    "topSongs": [
+      "snooze",
+      "magnet",
+      "Ready Steady",
+      "スピカ",
+      "妄想感傷代償連盟"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "nemukumotsukuri",
+      "nemukumotukuri",
+      "ミリプロ"
+    ],
+    "role": "Vtuber",
+    "imgType": "youtube_official",
+    "sub": 280000,
+    "subBucket": "100kTo1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "ZhLVhkaT8TY",
+      "",
+      "",
+      "9GHSdahDMe0",
+      "8FchJH33Gm0"
+    ],
+    "subDate": "2026-10-28",
+    "youtubeChannelUrl": "https://www.youtube.com/@NemukumoTsukuri",
+    "agency": "ミリプロ",
+    "agencyGroup": "ミリプロ",
+    "vocalParts": [],
+    "agencyGroupCount": 10,
+    "agencyClickable": true,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "Vtuber"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/@NemukumoTsukuri",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "aid": "a_06cc8268",
+    "sc": {
+      "snooze": {
+        "c": [
+          "wotaku"
+        ],
+        "a": [
+          "wotaku"
+        ]
+      },
+      "magnet": {
+        "c": [
+          "minato(流星P)"
+        ],
+        "a": [
+          "minato(流星P)"
+        ]
+      },
+      "Ready Steady": {
+        "c": [
+          "Giga"
+        ],
+        "a": [
+          "Giga"
+        ]
+      },
+      "スピカ": {
+        "c": [
+          "ナユタン星人"
+        ],
+        "a": [
+          "ナユタン星人"
+        ]
+      },
+      "妄想感傷代償連盟": {
+        "c": [
+          "DECO*27"
+        ],
+        "a": [
+          "emon(Tes.)"
+        ]
+      },
+      "雲上の花": {
+        "c": [
+          "黒うさぎ"
+        ],
+        "a": [
+          "黒うさぎ"
+        ]
+      }
+    }
+  },
+  {
     "name": "葉月ゆら",
     "cat": 1,
     "count": 4,
@@ -71927,111 +72050,6 @@
         ],
         "a": [
           "照井順政"
-        ]
-      }
-    }
-  },
-  {
-    "name": "眠雲ツクリ",
-    "cat": 1,
-    "count": 3,
-    "reading": "ねむくもつくり",
-    "kana": "ね",
-    "row": "な",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/BdDiFgWqsdy-xopINofLF3pfT79R9BAB8LPV3zrPCW3ZsFLiWD6EEete_QUEPClzmvND8RRfWg=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "snooze",
-      "magnet",
-      "Ready Steady"
-    ],
-    "topSongs": [
-      "snooze",
-      "magnet",
-      "Ready Steady",
-      "スピカ",
-      "妄想感傷代償連盟"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "nemukumotsukuri",
-      "nemukumotukuri",
-      "ミリプロ"
-    ],
-    "role": "Vtuber",
-    "imgType": "youtube_official",
-    "sub": 280000,
-    "subBucket": "100kTo1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "ZhLVhkaT8TY",
-      "",
-      "",
-      "9GHSdahDMe0",
-      "8FchJH33Gm0"
-    ],
-    "subDate": "2026-10-28",
-    "youtubeChannelUrl": "https://www.youtube.com/@NemukumoTsukuri",
-    "agency": "ミリプロ",
-    "agencyGroup": "ミリプロ",
-    "vocalParts": [],
-    "agencyGroupCount": 10,
-    "agencyClickable": true,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "Vtuber"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/@NemukumoTsukuri",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "aid": "a_06cc8268",
-    "sc": {
-      "snooze": {
-        "c": [
-          "wotaku"
-        ],
-        "a": [
-          "wotaku"
-        ]
-      },
-      "magnet": {
-        "c": [
-          "minato(流星P)"
-        ],
-        "a": [
-          "minato(流星P)"
-        ]
-      },
-      "Ready Steady": {
-        "c": [
-          "Giga"
-        ],
-        "a": [
-          "Giga"
-        ]
-      },
-      "スピカ": {
-        "c": [
-          "ナユタン星人"
-        ],
-        "a": [
-          "ナユタン星人"
-        ]
-      },
-      "妄想感傷代償連盟": {
-        "c": [
-          "DECO*27"
-        ],
-        "a": [
-          "emon(Tes.)"
         ]
       }
     }

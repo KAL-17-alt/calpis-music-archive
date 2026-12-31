@@ -12775,5 +12775,35 @@
     "img": "https://yt3.googleusercontent.com/dZ7b1GnuX_PmB3NLfYVCNUGsTePf2RmGdSM-FOuqkR6al5n9STNUp5GNWM1xYI_MJiJ0Vf5N6g=s240-c-k-c0x00ffffff-no-rj",
     "profileBio": "",
     "reason": "動画タイトル・概要欄・チャンネル情報に名義（あかつきるき）の明示的な根拠が確認できないため要確認（作曲者・原曲者・同名異人の取り違え防止） (YouTube自動生成トピックチャンネルのクレジット情報および動画タイトルから、歌唱者および作詞作曲者が「あかつきるき」であると特定しました。)"
+  },
+  {
+    "approved": false,
+    "skip": false,
+    "date": "2026-12-31",
+    "isNewArtist": true,
+    "confidence": 0.95,
+    "videoId": "zw10BEThLIo",
+    "videoUrl": "https://www.youtube.com/watch?v=zw10BEThLIo",
+    "rawVideoTitle": "Your Star",
+    "rawChannelTitle": "Monster Siren Records - Topic",
+    "artistName": "DJ OKAWARI & Stephanie",
+    "vocalists": [
+      "DJ OKAWARI",
+      "Stephanie"
+    ],
+    "songTitle": "Your Star",
+    "songType": "orig",
+    "role": "歌手",
+    "groupSubRole": "",
+    "agency": "Monster Siren Records",
+    "agencyGroup": "Monster Siren Records",
+    "reading": "すてふぁにー",
+    "kana": "す",
+    "alpha": "S",
+    "ytChannelUrl": "",
+    "sub": null,
+    "img": "https://i.ytimg.com/vi/zw10BEThLIo/hqdefault.jpg",
+    "profileBio": "アークナイツの音楽レーベル「Monster Siren Records」よりリリースされた楽曲。DJ OKAWARIとボーカリストStephanieによるコラボレーション作品。",
+    "reason": "サイト未登録の新規名義候補（Stephanie）のため要確認 (YouTube自動生成トピックチャンネルのタイトルおよび提供クレジット（DJ OKAWARI · Stephanie）より、女性ボーカルとしてStephanieが参加していることを確認。)"
   }
 ]

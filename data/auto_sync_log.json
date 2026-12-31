@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-31",
+    "timestamp": "2026-12-31T01:27:14Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_06cc8268",
+    "artist": "眠雲ツクリ",
+    "song": "雲上の花",
+    "type": "orig",
+    "confidence": 0.95,
+    "videoId": "gQapEKDQxC0",
+    "reason": "既存名義「眠雲ツクリ」と照合一致（チャンネル・動画メタデータで根拠確認済み）",
+    "status": "success"
+  },
+  {
+    "date": "2026-12-31",
+    "timestamp": "2026-12-31T01:27:14Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_389af5e1",
+    "artist": "LiSA",
+    "song": "誰我為",
+    "type": "orig",
+    "confidence": 0.99,
+    "videoId": "Vy5T9Zdhlhk",
+    "reason": "既存名義「LiSA」と照合一致（チャンネル・動画メタデータで根拠確認済み）",
+    "status": "success"
+  },
+  {
     "date": "2026-12-30",
     "timestamp": "2026-12-30T01:44:38Z",
     "action": "auto_added_song",
