@@ -24845,6 +24845,256 @@
     }
   },
   {
+    "name": "七海うらら",
+    "cat": 1,
+    "count": 19,
+    "reading": "ななみうらら",
+    "kana": "な",
+    "row": "な",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/g1ynmV9FZ_KAbA-MQfyujDvzL7zoxWLKgGUzJLWmgEEwqdBr-xs_0GepFQWQ9foRg0KCNMvK6g=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "Infinity karat",
+      "Trigger",
+      "ダイヤノカガヤキ",
+      "Love and Hate",
+      "茜光",
+      "感情革命ロックンロール",
+      "Luv Rendezvous",
+      "それはうららか？",
+      "蒼のカケラ",
+      "赤い風船",
+      "光のみちしるべ",
+      "Rhapsody",
+      "あたしワールド",
+      "ハッピーアイスクリン",
+      "Kiss and Cry",
+      "Umbrella",
+      "キワメテカワイイ",
+      "ファイアダンス",
+      "???"
+    ],
+    "topSongs": [
+      "ダイヤノカガヤキ",
+      "Seventh Heaven",
+      "感情革命ロックンロール",
+      "茜光",
+      "Infinity karat"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "Nanami Urara",
+      "Urara Nanami",
+      "nanamiurara",
+      "ナナミウララ",
+      "muchoo (avex)"
+    ],
+    "role": "Vsinger",
+    "imgType": "youtube_official",
+    "sub": 509000,
+    "subBucket": "100kTo1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "V5ts_cYW_h4",
+      "fsmcr06zc4Y",
+      "v5A6NR6r7r8",
+      "1ZSdRaMm3zM",
+      "UrAGLQr2G9A"
+    ],
+    "subDate": "2026-10-27",
+    "agency": "muchoo (avex)",
+    "agencyGroup": "muchoo (avex)",
+    "vocalParts": [],
+    "agencyGroupCount": 1,
+    "agencyClickable": false,
+    "memberOf": [],
+    "groupSubRole": "",
+    "roles": [
+      "Vsinger",
+      "歌い手"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/@773urara",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "youtubeChannelUrl": "https://www.youtube.com/@773urara",
+    "aid": "a_13ae23b0",
+    "sc": {
+      "Infinity karat": {
+        "c": [
+          "田淵智也"
+        ],
+        "a": [
+          "堀江晶太"
+        ]
+      },
+      "Trigger": {
+        "c": [
+          "FAKE TYPE."
+        ],
+        "a": [
+          "DYES IWASAKI"
+        ]
+      },
+      "ダイヤノカガヤキ": {
+        "c": [
+          "草野華余子"
+        ],
+        "a": [
+          "eba"
+        ]
+      },
+      "Love and Hate": {
+        "c": [
+          "ゆよゆっぺ"
+        ],
+        "a": [
+          "ゆよゆっぺ"
+        ]
+      },
+      "茜光": {
+        "c": [
+          "umigame"
+        ],
+        "a": [
+          "umigame"
+        ]
+      },
+      "感情革命ロックンロール": {
+        "c": [
+          "Tomato Factory"
+        ],
+        "a": [
+          "Tomato Factory"
+        ]
+      },
+      "Luv Rendezvous": {
+        "c": [
+          "KOTONOHOUSE"
+        ],
+        "a": [
+          "KOTONOHOUSE"
+        ]
+      },
+      "それはうららか？": {
+        "c": [
+          "やしきん"
+        ],
+        "a": [
+          "やしきん"
+        ]
+      },
+      "蒼のカケラ": {
+        "c": [
+          "本多友紀(Arte Refact)"
+        ],
+        "a": [
+          "本多友紀(Arte Refact)"
+        ]
+      },
+      "赤い風船": {
+        "c": [
+          "みきとP"
+        ],
+        "a": [
+          "みきとP"
+        ]
+      },
+      "光のみちしるべ": {
+        "c": [
+          "やしきん"
+        ],
+        "a": [
+          "やしきん"
+        ]
+      },
+      "Rhapsody": {
+        "c": [
+          "Neuron"
+        ],
+        "a": [
+          "Neuron"
+        ]
+      },
+      "あたしワールド": {
+        "c": [
+          "キノシタ"
+        ],
+        "a": [
+          "キノシタ"
+        ]
+      },
+      "ハッピーアイスクリン": {
+        "c": [
+          "やしきん"
+        ],
+        "a": [
+          "やしきん"
+        ]
+      },
+      "Kiss and Cry": {
+        "c": [
+          "本多友紀(Arte Refact)"
+        ],
+        "a": [
+          "脇眞富(Arte Refact)"
+        ]
+      },
+      "Umbrella": {
+        "c": [
+          "重永亮介"
+        ],
+        "a": [
+          "重永亮介"
+        ]
+      },
+      "キワメテカワイイ": {
+        "c": [
+          "HoneyWorks"
+        ],
+        "a": [
+          "HoneyWorks"
+        ]
+      },
+      "ファイアダンス": {
+        "c": [
+          "DECO*27"
+        ],
+        "a": [
+          "Giga"
+        ]
+      },
+      "Seventh Heaven": {
+        "c": [
+          "やしきん"
+        ],
+        "a": [
+          "やしきん"
+        ]
+      },
+      "???": {
+        "c": [
+          "???"
+        ],
+        "a": []
+      }
+    },
+    "songOrigCats": {
+      "Love and Hate": [
+        "other"
+      ],
+      "感情革命ロックンロール": [
+        "other"
+      ]
+    }
+  },
+  {
     "name": "8歳。",
     "cat": 1,
     "count": 19,
@@ -26845,249 +27095,6 @@
           "hidë"
         ]
       }
-    }
-  },
-  {
-    "name": "七海うらら",
-    "cat": 1,
-    "count": 18,
-    "reading": "ななみうらら",
-    "kana": "な",
-    "row": "な",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/g1ynmV9FZ_KAbA-MQfyujDvzL7zoxWLKgGUzJLWmgEEwqdBr-xs_0GepFQWQ9foRg0KCNMvK6g=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "Infinity karat",
-      "Trigger",
-      "ダイヤノカガヤキ",
-      "Love and Hate",
-      "茜光",
-      "感情革命ロックンロール",
-      "Luv Rendezvous",
-      "それはうららか？",
-      "蒼のカケラ",
-      "赤い風船",
-      "光のみちしるべ",
-      "Rhapsody",
-      "あたしワールド",
-      "ハッピーアイスクリン",
-      "Kiss and Cry",
-      "Umbrella",
-      "キワメテカワイイ",
-      "ファイアダンス"
-    ],
-    "topSongs": [
-      "ダイヤノカガヤキ",
-      "Seventh Heaven",
-      "感情革命ロックンロール",
-      "茜光",
-      "Infinity karat"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "Nanami Urara",
-      "Urara Nanami",
-      "nanamiurara",
-      "ナナミウララ",
-      "muchoo (avex)"
-    ],
-    "role": "Vsinger",
-    "imgType": "youtube_official",
-    "sub": 509000,
-    "subBucket": "100kTo1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "V5ts_cYW_h4",
-      "fsmcr06zc4Y",
-      "v5A6NR6r7r8",
-      "1ZSdRaMm3zM",
-      "UrAGLQr2G9A"
-    ],
-    "subDate": "2026-10-27",
-    "agency": "muchoo (avex)",
-    "agencyGroup": "muchoo (avex)",
-    "vocalParts": [],
-    "agencyGroupCount": 1,
-    "agencyClickable": false,
-    "memberOf": [],
-    "groupSubRole": "",
-    "roles": [
-      "Vsinger",
-      "歌い手"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/@773urara",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "youtubeChannelUrl": "https://www.youtube.com/@773urara",
-    "aid": "a_13ae23b0",
-    "sc": {
-      "Infinity karat": {
-        "c": [
-          "田淵智也"
-        ],
-        "a": [
-          "堀江晶太"
-        ]
-      },
-      "Trigger": {
-        "c": [
-          "FAKE TYPE."
-        ],
-        "a": [
-          "DYES IWASAKI"
-        ]
-      },
-      "ダイヤノカガヤキ": {
-        "c": [
-          "草野華余子"
-        ],
-        "a": [
-          "eba"
-        ]
-      },
-      "Love and Hate": {
-        "c": [
-          "ゆよゆっぺ"
-        ],
-        "a": [
-          "ゆよゆっぺ"
-        ]
-      },
-      "茜光": {
-        "c": [
-          "umigame"
-        ],
-        "a": [
-          "umigame"
-        ]
-      },
-      "感情革命ロックンロール": {
-        "c": [
-          "Tomato Factory"
-        ],
-        "a": [
-          "Tomato Factory"
-        ]
-      },
-      "Luv Rendezvous": {
-        "c": [
-          "KOTONOHOUSE"
-        ],
-        "a": [
-          "KOTONOHOUSE"
-        ]
-      },
-      "それはうららか？": {
-        "c": [
-          "やしきん"
-        ],
-        "a": [
-          "やしきん"
-        ]
-      },
-      "蒼のカケラ": {
-        "c": [
-          "本多友紀(Arte Refact)"
-        ],
-        "a": [
-          "本多友紀(Arte Refact)"
-        ]
-      },
-      "赤い風船": {
-        "c": [
-          "みきとP"
-        ],
-        "a": [
-          "みきとP"
-        ]
-      },
-      "光のみちしるべ": {
-        "c": [
-          "やしきん"
-        ],
-        "a": [
-          "やしきん"
-        ]
-      },
-      "Rhapsody": {
-        "c": [
-          "Neuron"
-        ],
-        "a": [
-          "Neuron"
-        ]
-      },
-      "あたしワールド": {
-        "c": [
-          "キノシタ"
-        ],
-        "a": [
-          "キノシタ"
-        ]
-      },
-      "ハッピーアイスクリン": {
-        "c": [
-          "やしきん"
-        ],
-        "a": [
-          "やしきん"
-        ]
-      },
-      "Kiss and Cry": {
-        "c": [
-          "本多友紀(Arte Refact)"
-        ],
-        "a": [
-          "脇眞富(Arte Refact)"
-        ]
-      },
-      "Umbrella": {
-        "c": [
-          "重永亮介"
-        ],
-        "a": [
-          "重永亮介"
-        ]
-      },
-      "キワメテカワイイ": {
-        "c": [
-          "HoneyWorks"
-        ],
-        "a": [
-          "HoneyWorks"
-        ]
-      },
-      "ファイアダンス": {
-        "c": [
-          "DECO*27"
-        ],
-        "a": [
-          "Giga"
-        ]
-      },
-      "Seventh Heaven": {
-        "c": [
-          "やしきん"
-        ],
-        "a": [
-          "やしきん"
-        ]
-      }
-    },
-    "songOrigCats": {
-      "Love and Hate": [
-        "other"
-      ],
-      "感情革命ロックンロール": [
-        "other"
-      ]
     }
   },
   {
@@ -43866,6 +43873,132 @@
     }
   },
   {
+    "name": "むﾄ",
+    "cat": 1,
+    "count": 9,
+    "reading": "むと",
+    "kana": "む",
+    "row": "ま",
+    "alpha": "",
+    "img": "https://yt3.googleusercontent.com/ZpL7alCwq17koUYljDjU1jfRKo6jSdvo3YmupXRtMFfTtm3AAaIA7J2fPRW0gOUvPCXU0RcrjQf4cXI=s240-c-k-c0x00ffffff-no-rj",
+    "songs": [
+      "ひみつのいのち",
+      "硝子細工",
+      "愛故",
+      "レブル",
+      "silence",
+      "無知",
+      "分かっちゃいないね",
+      "遠く、遠く、遠く。",
+      "???"
+    ],
+    "topSongs": [
+      "ひみつのいのち",
+      "硝子細工",
+      "愛故",
+      "レブル",
+      "silence"
+    ],
+    "topStatus": "completed_5_songs",
+    "al": [
+      "muto"
+    ],
+    "role": "歌い手",
+    "imgType": "youtube_official",
+    "sub": 114000,
+    "subBucket": "100kTo1m",
+    "topTypes": [
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル",
+      "オリジナル"
+    ],
+    "topLinks": [
+      "LYU3QCJmG9U",
+      "zXERBqev__w",
+      "OYaDx07wD5Q",
+      "Q-9hvrdXTYU",
+      "QOljWxPF8xE"
+    ],
+    "subDate": "2026-10-28",
+    "youtubeChannelUrl": "https://www.youtube.com/@temnemsui",
+    "agency": "",
+    "agencyGroup": "",
+    "vocalParts": [],
+    "agencyGroupCount": 0,
+    "agencyClickable": false,
+    "memberOf": [
+      "酔シグレ",
+      "月が綺麗じゃなくたって。"
+    ],
+    "groupSubRole": "",
+    "roles": [
+      "歌い手"
+    ],
+    "profileBio": "",
+    "ytChannelUrl": "https://www.youtube.com/@temnemsui",
+    "ytChannelLabel": "YouTubeチャンネル →",
+    "ytChannelType": "official",
+    "aid": "a_2ce39887",
+    "sc": {
+      "ひみつのいのち": {
+        "c": [
+          "むト"
+        ],
+        "a": []
+      },
+      "硝子細工": {
+        "c": [
+          "むト"
+        ],
+        "a": []
+      },
+      "愛故": {
+        "c": [
+          "むト"
+        ],
+        "a": []
+      },
+      "レブル": {
+        "c": [
+          "むト"
+        ],
+        "a": []
+      },
+      "silence": {
+        "c": [
+          "むト"
+        ],
+        "a": []
+      },
+      "無知": {
+        "c": [
+          "むト"
+        ],
+        "a": []
+      },
+      "分かっちゃいないね": {
+        "c": [
+          "むト"
+        ],
+        "a": []
+      },
+      "遠く、遠く、遠く。": {
+        "c": [
+          "むト"
+        ],
+        "a": []
+      },
+      "???": {
+        "c": [
+          "???"
+        ],
+        "a": []
+      }
+    }
+  },
+  {
     "name": "吉乃",
     "cat": 1,
     "count": 9,
@@ -48212,125 +48345,6 @@
         "a": [
           "澤野弘之"
         ]
-      }
-    }
-  },
-  {
-    "name": "むﾄ",
-    "cat": 1,
-    "count": 8,
-    "reading": "むと",
-    "kana": "む",
-    "row": "ま",
-    "alpha": "",
-    "img": "https://yt3.googleusercontent.com/ZpL7alCwq17koUYljDjU1jfRKo6jSdvo3YmupXRtMFfTtm3AAaIA7J2fPRW0gOUvPCXU0RcrjQf4cXI=s240-c-k-c0x00ffffff-no-rj",
-    "songs": [
-      "ひみつのいのち",
-      "硝子細工",
-      "愛故",
-      "レブル",
-      "silence",
-      "無知",
-      "分かっちゃいないね",
-      "遠く、遠く、遠く。"
-    ],
-    "topSongs": [
-      "ひみつのいのち",
-      "硝子細工",
-      "愛故",
-      "レブル",
-      "silence"
-    ],
-    "topStatus": "completed_5_songs",
-    "al": [
-      "muto"
-    ],
-    "role": "歌い手",
-    "imgType": "youtube_official",
-    "sub": 114000,
-    "subBucket": "100kTo1m",
-    "topTypes": [
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル",
-      "オリジナル"
-    ],
-    "topLinks": [
-      "LYU3QCJmG9U",
-      "zXERBqev__w",
-      "OYaDx07wD5Q",
-      "Q-9hvrdXTYU",
-      "QOljWxPF8xE"
-    ],
-    "subDate": "2026-10-28",
-    "youtubeChannelUrl": "https://www.youtube.com/@temnemsui",
-    "agency": "",
-    "agencyGroup": "",
-    "vocalParts": [],
-    "agencyGroupCount": 0,
-    "agencyClickable": false,
-    "memberOf": [
-      "酔シグレ",
-      "月が綺麗じゃなくたって。"
-    ],
-    "groupSubRole": "",
-    "roles": [
-      "歌い手"
-    ],
-    "profileBio": "",
-    "ytChannelUrl": "https://www.youtube.com/@temnemsui",
-    "ytChannelLabel": "YouTubeチャンネル →",
-    "ytChannelType": "official",
-    "aid": "a_2ce39887",
-    "sc": {
-      "ひみつのいのち": {
-        "c": [
-          "むト"
-        ],
-        "a": []
-      },
-      "硝子細工": {
-        "c": [
-          "むト"
-        ],
-        "a": []
-      },
-      "愛故": {
-        "c": [
-          "むト"
-        ],
-        "a": []
-      },
-      "レブル": {
-        "c": [
-          "むト"
-        ],
-        "a": []
-      },
-      "silence": {
-        "c": [
-          "むト"
-        ],
-        "a": []
-      },
-      "無知": {
-        "c": [
-          "むト"
-        ],
-        "a": []
-      },
-      "分かっちゃいないね": {
-        "c": [
-          "むト"
-        ],
-        "a": []
-      },
-      "遠く、遠く、遠く。": {
-        "c": [
-          "むト"
-        ],
-        "a": []
       }
     }
   },

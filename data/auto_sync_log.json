@@ -1,5 +1,46 @@
 [
   {
+    "date": "2027-01-02",
+    "timestamp": "2027-01-02T01:47:09Z",
+    "action": "linked_existing_song_to_mugen2",
+    "registrationType": "linked_existing_song",
+    "aid": "a_887f14aa",
+    "artist": "陽月るるふ",
+    "song": "クラルテ",
+    "type": "orig",
+    "videoId": "jkj9ev81r9E",
+    "reason": "既存名義「陽月るるふ」と照合一致（チャンネル・動画メタデータで根拠確認済み）",
+    "status": "success"
+  },
+  {
+    "date": "2027-01-02",
+    "timestamp": "2027-01-02T01:47:09Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_2ce39887",
+    "artist": "むﾄ",
+    "song": "???",
+    "type": "cover",
+    "confidence": 0.95,
+    "videoId": "sDytoev1YoY",
+    "reason": "既存名義（むﾄ、七海うらら）へのコラボ曲追加として自動確定",
+    "status": "success"
+  },
+  {
+    "date": "2027-01-02",
+    "timestamp": "2027-01-02T01:47:09Z",
+    "action": "auto_added_song",
+    "registrationType": "newly_added_song",
+    "aid": "a_13ae23b0",
+    "artist": "七海うらら",
+    "song": "???",
+    "type": "cover",
+    "confidence": 0.95,
+    "videoId": "sDytoev1YoY",
+    "reason": "既存名義（むﾄ、七海うらら）へのコラボ曲追加として自動確定",
+    "status": "success"
+  },
+  {
     "date": "2026-12-31",
     "timestamp": "2026-12-31T01:27:14Z",
     "action": "auto_added_song",
